@@ -52,8 +52,10 @@ because they use standard MIBs. Exceptions are in the last column.
 | **Arista** EOS | ✅ | ✅ | |
 | **Aruba** CX switches | ✅ | ✅ | |
 | **Aruba** wireless controllers (ArubaOS) | ✅ | ✅ | |
+| **Barracuda** | ✅ | ✅ | |
 | **Brocade** Fabric OS, MEOS | ✅ | ✅ | |
 | **Check Point**: Firewall-1, Gaia, VSX, management | ✅ | ✅ | |
+| **Dell EMC** OS10 | ✅ | ✅ | |
 | **F5** BIG-IP, VELOS (F5OS) | ✅ | ✅ | |
 | **Fortinet** FortiGate, FortiMail | ✅ | ✅ | |
 | **HP Comware**, H3C | ✅ | ✅ | |
@@ -65,14 +67,12 @@ because they use standard MIBs. Exceptions are in the last column.
 | Local server with `--servertype` | ✅ | 🟡 | Windows, Solaris |
 | AudioCodes | ✅ | ❌ | hardware, CPU, memory, disks, HA, SBC, config |
 | Avocent ACS 8000 | ✅ | ❌ | hardware, CPU, memory |
-| Barracuda | ✅ | ❌ | hardware, CPU, memory, HA, firewall connections, routes |
 | Bintec | ✅ | ❌ | hardware, CPU, memory |
 | Blue Coat ProxyAV | ✅ | ❌ | CPU, memory, security status, licenses, connections |
 | Blue Coat ProxySG | ✅ | ❌ | hardware, CPU, memory, security status |
 | Bluecat | ✅ | ❌ | hardware, CPU, memory, HA, management, processes |
 | Clavister | ✅ | ❌ | hardware, CPU, memory |
 | Cumulus Linux | ✅ | ❌ | hardware, CPU, memory |
-| Dell EMC OS10 | ✅ | ❌ | hardware, CPU, memory, BGP |
 | DrayTek Vigor | ✅ | ❌ | hardware, CPU, memory |
 | Edgecore SONiC | ✅ | ❌ | hardware, CPU, memory |
 | Eltex | ✅ | ❌ | hardware, CPU, HA |
@@ -104,8 +104,9 @@ are supported.
 
 ### Not yet tested on real devices
 
-These checks were only compared with the Perl plugin on synthetic data. Compare them with the Perl plugin on your own devices
-first, and please report differences.
+These checks were only compared with the Perl plugin on synthetic data. Compare
+them with the Perl plugin on your own devices first, and please report
+differences.
 
 * Arista: BGP, err-disabled ports
 * Brocade: Fabric OS interfaces, everything of MEOS
@@ -114,8 +115,8 @@ first, and please report differences.
 * F5 VELOS (F5OS): everything
 * Fortinet: FortiGate VRRP, everything of FortiMail
 * Foundry, Brocade IronWare: everything
-* Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba:
-  everything
+* Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba,
+  Barracuda, Dell EMC OS10: everything
 
 ## Benchmark
 
@@ -158,6 +159,8 @@ with both plugins were left out. Measure it yourself with `tools/bench.py`, see
   for a table which does not exist, checks nothing and always says OK.
 * Aruba wireless controllers without alarm statistics and Juniper devices with a
   redundant power system: `hardware-health` works. The original stops with an error.
+* Dell EMC OS10: `bgp-peer-status --name2` works. The original loses the AS numbers
+  and does not find any peer.
 * Check Point VSX without virtual systems: `fw-connections` reports 0 connections,
   the original an empty value.
 * Switches whose description begins with FS or GS (for example FS.COM) are taken

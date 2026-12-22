@@ -1,5 +1,5 @@
 //! Find out what kind of device it is, and the modes which every device has.
-use super::{arista, brocade, checkpoint, cisco, f5, fortinet, foundry, host, hp, huawei, ifmib, juniper, paloalto, peers, routing};
+use super::{arista, brocade, checkpoint, cisco, f5, fortinet, barracuda, dell, foundry, host, hp, huawei, ifmib, juniper, paloalto, peers, routing};
 use crate::item::Item;
 use crate::mib;
 use crate::plugin::{self, out, perf, Cx, CRITICAL, OK};
@@ -15,11 +15,13 @@ pub enum Kind {
     Arista,
     ArubaCx,
     ArubaOs,
+    Barracuda,
     Brocade,
     CheckPoint,
     Cisco,
     F5,
     Fortinet,
+    Dell,
     Foundry,
     Hh3c,
     Huawei,
@@ -128,7 +130,7 @@ fn find(cx: &mut Cx) -> Kind {
     } else if cx.implements("ARUBAWIRED-CHASSIS-MIB") {
         return ArubaCx;
     } else if cx.implements("DELLEMC-OS10-CHASSIS-MIB") {
-        return Other("Dell OS10", &[HARDWARE, BGP]);
+        return Dell;
     } else if n("Procurve") || cx.implements("HP-ICF-CHASSIS") && cx.implements("NETSWITCH-MIB") {
         return Procurve;
     } else if n(r"((cpx86_64)|(Check\s*Point)|(IPSO)|(Linux.*\dcp) )") || cx.implements("CHECKPOINT-MIB") {
@@ -169,7 +171,7 @@ fn find(cx: &mut Cx) -> Kind {
     } else if cx.implements("LCOS-MIB") {
         return Other("Lancom", &[HARDWARE, IFS]);
     } else if cx.implements("PHION-MIB") || re::is("Barracuda", &name) {
-        return Other("Barracuda", &[HARDWARE, "device::routes"]);
+        return Barracuda;
     } else if cx.implements("VORMETRIC-MIB") {
         return Other("Vormetric", HW);
     } else if cx.implements("AC-SYSTEM-MIB") {
@@ -208,6 +210,8 @@ pub fn init(cx: &mut Cx, kind: Kind) {
         Foundry => foundry::init(cx),
         CheckPoint => checkpoint::init(cx),
         ArubaCx => hp::aruba_cx(cx),
+        Barracuda => barracuda::init(cx),
+        Dell => dell::init(cx),
         ArubaOs => hp::aruba_os(cx),
         Procurve => hp::procurve(cx),
         Hh3c => huawei::hh3c(cx),

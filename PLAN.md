@@ -27,8 +27,8 @@ Last comparison:
 
 | | Cases | Same | Perl died or timed out | Different |
 |---|---|---|---|---|
-| Walk files, all devices | 1864 | 1844 | 20 | 0 |
-| Network, SNMP v2c, all devices | 626 | 618 | 5 | 3 |
+| Walk files, all devices | 1957 | 1937 | 20 | 0 |
+| Network, SNMP v2c, all devices | 684 | 676 | 5 | 3 |
 
 "Same" includes cases with another order of messages, which is random in Perl.
 
@@ -72,6 +72,7 @@ Later:
 - [x] Foundry/IronWare without load balancer
 - [x] F5 load balancer, HA and config modes, F5 VELOS
 - [x] Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba
+- [x] Barracuda, Dell EMC OS10
 - [ ] Test the checks of all vendors added since 0.3.0 on real devices
 - [ ] Find out why Perl loses Fabric OS ports over the network
 - [ ] Foundry load balancer

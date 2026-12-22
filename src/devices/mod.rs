@@ -1,7 +1,9 @@
+pub mod arista;
+pub mod barracuda;
+pub mod brocade;
 pub mod checkpoint;
 pub mod cisco;
-pub mod arista;
-pub mod brocade;
+pub mod dell;
 pub mod f5;
 pub mod fortinet;
 pub mod foundry;

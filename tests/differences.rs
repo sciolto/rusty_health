@@ -3,10 +3,14 @@
 use std::process::Command;
 
 fn run(walk: &str, mode: &str) -> (Option<i32>, String) {
+    run_with(walk, mode, &[])
+}
+fn run_with(walk: &str, mode: &str, args: &[&str]) -> (Option<i32>, String) {
     let state = std::env::temp_dir().join(format!("nwc-{mode}-{}", std::process::id()));
     let o = Command::new(env!("CARGO_BIN_EXE_check_nwc_health"))
         .args(["--mode", mode, "--snmpwalk"])
         .arg(format!("{}/tests/fixtures/{walk}.walk", env!("CARGO_MANIFEST_DIR")))
+        .args(args)
         .arg("--statefilesdir")
         .arg(&state)
         .output()
@@ -52,4 +56,16 @@ fn members_of_an_aruba_cx_stack() {
         "OK - member 1 memory usage is 50.00, member 2 memory usage is 50.00 | \
          'memory_1_usage'=50%;80;90;0;100 'memory_2_usage'=50%;80;90;0;100"
     );
+}
+
+/// The original loses the AS numbers if there is a --name2.
+#[test]
+fn dell_peers_by_as() {
+    let (code, text) = run_with("dell-bgp", "bgp-peer-status", &["--name2", "65001=provider,65002"]);
+    assert_eq!(code, Some(1));
+    assert!(text.contains("1 from 2 connections to provider are up (50.00%)"), "{text}");
+    assert!(text.contains("1 from 1 connections to AS65002 are up (100.00%)"), "{text}");
+    let (code, text) = run_with("dell-bgp", "bgp-peer-status", &["--name2", "65009"]);
+    assert_eq!(code, Some(2));
+    assert!(text.contains("found no peer for AS65009"), "{text}");
 }

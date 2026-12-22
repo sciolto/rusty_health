@@ -161,6 +161,7 @@ pub struct PeerKeys {
     pub remote_as: &'static str,
     pub state: &'static str,
     pub admin: &'static str,
+    /// empty: the MIB has no time and no last error
     pub since: &'static str,
     pub error: &'static str,
     pub local: Option<&'static str>,
@@ -235,8 +236,9 @@ pub fn check_peers(cx: &mut Cx, mut l: Vec<Item>, k: &PeerKeys) {
         cx.unknown("no peers");
         return;
     }
-    for i in &mut l {
-        check_peer(i, cx, k);
+    // Dell: the original shows every peer twice in this mode
+    for _ in 0..if k.since.is_empty() && cx.m("prefix::count") { 2 } else { 1 } {
+        l.iter_mut().for_each(|i| check_peer(i, cx, k));
     }
     if let Some(mut n2) = cx.o("name2") {
         cx.clear_ok();
@@ -297,7 +299,7 @@ fn check_peer(i: &mut Item, cx: &mut Cx, k: &PeerKeys) {
     let t = format!("peer {} (AS{asn}{name}) state is {state}", i.s(k.addr));
     if state == "established" {
         let s = i.s(k.since);
-        i.msg(cx, OK, format!("{t} since {s}"));
+        i.msg(cx, OK, if k.since.is_empty() { t } else { format!("{t} since {s}") });
     } else if i.is(k.admin, k.down) {
         let l = cx.mitigate(if important { WARNING } else { OK });
         i.msg(cx, l, format!("{t} (is admin down)"));
@@ -305,7 +307,8 @@ fn check_peer(i: &mut Item, cx: &mut Cx, k: &PeerKeys) {
     } else {
         let e = Some(i.s(k.error)).filter(|e| !e.is_empty() && e != "0").unwrap_or("no error".into());
         let local = k.local.map_or(String::new(), |l| format!(", local address: {}", i.s(l)));
-        i.msg(cx, if important { CRITICAL } else { OK }, format!("{t} (last error: {e}{local})"));
+        let t = if k.since.is_empty() { t } else { format!("{t} (last error: {e}{local})") };
+        i.msg(cx, if important { CRITICAL } else { OK }, t);
         i.set("bgpPeerFaulty", important as i32);
     }
 }

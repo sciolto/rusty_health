@@ -20116,5 +20116,1107 @@
   ],
   "order": true,
   "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - Fan 3 rpm is 6431.00, PSU 6 status is failed, partition /Boot usage is 86.00%, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Core 1 temperature is 35.60C, Temperature Board temperature is 29.84C, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00% | 'temp_core_1'=35.60;50;60;; 'temp_board'=29.84;50;60;; 'fan_3'=6431;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=86%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C, Temperature Board temperature is 54.58C, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00%, partition /Boot usage is 14.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=14%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C, Temperature Board temperature is 54.58C, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00%, partition /Boot usage is 20.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=20%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - Fan 3 rpm is 6431.00\nPSU 6 status is failed, partition /Boot usage is 86.00%\nlevel warning raid event: disk 1 event at 2033-05-18\nlevel unknown raid event: disk 2 event at 2033-05-18, Core 1 temperature is 35.60C\nTemperature Board temperature is 29.84C\nRear 4 rpm is 2821.00\nPSU 5 status is ok\npartition /Boot usage is 69.00% | 'temp_core_1'=35.60;50;60;; 'temp_board'=29.84;50;60;; 'fan_3'=6431;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=86%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C\nTemperature Board temperature is 54.58C\nlevel warning raid event: disk 1 event at 2033-05-18\nlevel unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00\nRear 4 rpm is 2821.00\nPSU 5 status is ok\npartition /Boot usage is 69.00%\npartition /Boot usage is 14.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=14%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C\nTemperature Board temperature is 54.58C\nlevel warning raid event: disk 1 event at 2033-05-18\nlevel unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00\nRear 4 rpm is 2821.00\nPSU 5 status is ok\npartition /Boot usage is 69.00%\npartition /Boot usage is 20.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=20%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode hardware-health --warningx temp_cpu=30",
+  "expect": [
+   [
+    "CRITICAL - Fan 3 rpm is 6431.00, PSU 6 status is failed, partition /Boot usage is 86.00%, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Core 1 temperature is 35.60C, Temperature Board temperature is 29.84C, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00% | 'temp_core_1'=35.60;50;60;; 'temp_board'=29.84;50;60;; 'fan_3'=6431;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=86%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C, Temperature Board temperature is 54.58C, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00%, partition /Boot usage is 14.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=14%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PSU 6 status is failed, Core 1 temperature is 58.65C, Temperature Board temperature is 54.58C, level warning raid event: disk 1 event at 2033-05-18, level unknown raid event: disk 2 event at 2033-05-18, Fan 3 rpm is 4831.00, Rear 4 rpm is 2821.00, PSU 5 status is ok, partition /Boot usage is 69.00%, partition /Boot usage is 20.00% | 'temp_core_1'=58.65;50;60;; 'temp_board'=54.58;50;60;; 'fan_3'=4831;1000:5500;100:6000;; 'fan_rear_4'=2821;1000:5500;100:6000;; '/boot_usage'=69%;80;90;0;100 '/boot_usage'=20%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "WARNING - cpu (total): 89.53%, user: 7.58%, system: 28.24%, nice: 3.98%, wait: 7.37%, kernel: 14.16%, interrupt: 28.21% | 'cpu_usage'=89.53%;80;90;0;100 'user_usage'=7.58%;80;90;0;100 'system_usage'=28.24%;80;90;0;100 'nice_usage'=3.98%;80;90;0;100 'wait_usage'=7.37%;10;25;0;100 'kernel_usage'=14.16%;80;90;0;100 'interrupt_usage'=28.21%;80;90;0;100\n",
+    1
+   ],
+   [
+    "OK - cpu (total): 7.06%, user: 2.83%, system: 3.38%, nice: 0.01%, wait: 0.76%, kernel: 0.00%, interrupt: 0.08% | 'cpu_usage'=7.06%;80;90;0;100 'user_usage'=2.83%;80;90;0;100 'system_usage'=3.38%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=0.76%;10;25;0;100 'kernel_usage'=0%;80;90;0;100 'interrupt_usage'=0.08%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu (total): 29.77%, user: 14.91%, system: 12.22%, nice: 0.03%, wait: 2.14%, kernel: 0.33%, interrupt: 0.14% | 'cpu_usage'=29.77%;80;90;0;100 'user_usage'=14.91%;80;90;0;100 'system_usage'=12.22%;80;90;0;100 'nice_usage'=0.03%;80;90;0;100 'wait_usage'=2.14%;10;25;0;100 'kernel_usage'=0.33%;80;90;0;100 'interrupt_usage'=0.14%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 71.73% | 'memory_usage'=71.73%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 29.33% | 'memory_usage'=29.33%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 71.56% | 'memory_usage'=71.56%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode fw-connections",
+  "expect": [
+   [
+    "OK - fw has 88652 open sessions | 'fw_sessions'=88652;300000;400000;;\n",
+    0
+   ],
+   [
+    "WARNING - fw has 318865 open sessions | 'fw_sessions'=318865;300000;400000;;\n",
+    1
+   ],
+   [
+    "OK - fw has 1080 open sessions | 'fw_sessions'=1080;300000;400000;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode fw-connections --warning 1000 --critical 2000",
+  "expect": [
+   [
+    "CRITICAL - fw has 88652 open sessions | 'fw_sessions'=88652;1000;2000;;\n",
+    2
+   ],
+   [
+    "CRITICAL - fw has 318865 open sessions | 'fw_sessions'=318865;1000;2000;;\n",
+    2
+   ],
+   [
+    "WARNING - fw has 1080 open sessions | 'fw_sessions'=1080;1000;2000;;\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode ha-role",
+  "expect": [
+   [
+    "UNKNOWN - service SE1FW VPN3 is removed, service SE1FW is started, active node\n",
+    3
+   ],
+   [
+    "UNKNOWN - service SE1FW VPN3 is removed, service SE1FW is started, active node\n",
+    3
+   ],
+   [
+    "UNKNOWN - service SE1FW VPN3 is removed, service SE1FW is started, active node\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode ha-role --role passive",
+  "expect": [
+   [
+    "WARNING - service SE1FW is started, service SE1FW VPN3 is removed, passive node\n",
+    1
+   ],
+   [
+    "WARNING - service SE1FW is started, service SE1FW VPN3 is removed, passive node\n",
+    1
+   ],
+   [
+    "WARNING - service SE1FW is started, service SE1FW VPN3 is removed, passive node\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode ha-status",
+  "expect": [
+   [
+    "OK - failover services are running, no blocked services found\n",
+    0
+   ],
+   [
+    "OK - failover services are running, no blocked services found\n",
+    0
+   ],
+   [
+    "OK - failover services are running, no blocked services found\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode list-routes",
+  "expect": [
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ],
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ],
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode count-routes",
+  "expect": [
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Barracuda CloudGen Firewall | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Barracuda CloudGen Firewall | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Barracuda CloudGen Firewall | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, Rear 3 rpm is 6349.00, PSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Temperature temperature is 40.46C, CPU Fan rpm is 2894.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 78.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=40.46;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=78%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, CPU Temperature temperature is 60.19C, Rear 3 rpm is 6349.00, PSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2557.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 46.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2557;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=46%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, CPU Temperature temperature is 60.19C, Rear 3 rpm is 6349.00, PSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2894.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 8.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=8%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - Core 1 temperature is 63.95C\nRear 3 rpm is 6349.00\nPSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Temperature temperature is 40.46C\nCPU Fan rpm is 2894.00\nPSU 5 status is ok\npartition / usage is 64.00%\npartition /phion0 usage is 78.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=40.46;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=78%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C\nCPU Temperature temperature is 60.19C\nRear 3 rpm is 6349.00\nPSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2557.00\nPSU 5 status is ok\npartition / usage is 64.00%\npartition /phion0 usage is 46.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2557;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=46%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C\nCPU Temperature temperature is 60.19C\nRear 3 rpm is 6349.00\nPSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2894.00\nPSU 5 status is ok\npartition / usage is 64.00%\npartition /phion0 usage is 8.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;50;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=8%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode hardware-health --warningx temp_cpu=30",
+  "expect": [
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, Rear 3 rpm is 6349.00, PSU 6 status is failed, CPU Temperature temperature is 40.46C, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2894.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 78.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=40.46;30;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=78%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, CPU Temperature temperature is 60.19C, Rear 3 rpm is 6349.00, PSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2557.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 46.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;30;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2557;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=46%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Core 1 temperature is 63.95C, CPU Temperature temperature is 60.19C, Rear 3 rpm is 6349.00, PSU 6 status is failed, level unknown raid event: disk 2 event at 2033-05-18, CPU Fan rpm is 2894.00, PSU 5 status is ok, partition / usage is 64.00%, partition /phion0 usage is 8.00% | 'temp_core_1'=63.95;50;60;; 'temp_cpu'=60.19;30;60;; 'fan_rear_3'=6349;1000:5500;100:6000;; 'fan_cpu'=2894;1000:5500;100:6000;; '/_usage'=64%;80;90;0;100 '/phion0_usage'=8%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu (total): 74.34%, user: 13.77%, system: 25.22%, nice: 18.70%, wait: 7.12%, kernel: 3.28%, interrupt: 6.25% | 'cpu_usage'=74.34%;80;90;0;100 'user_usage'=13.77%;80;90;0;100 'system_usage'=25.22%;80;90;0;100 'nice_usage'=18.70%;80;90;0;100 'wait_usage'=7.12%;10;25;0;100 'kernel_usage'=3.28%;80;90;0;100 'interrupt_usage'=6.25%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu (total): 7.55%, user: 4.61%, system: 1.39%, nice: 0.01%, wait: 1.42%, kernel: 0.04%, interrupt: 0.07% | 'cpu_usage'=7.55%;80;90;0;100 'user_usage'=4.61%;80;90;0;100 'system_usage'=1.39%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=1.42%;10;25;0;100 'kernel_usage'=0.04%;80;90;0;100 'interrupt_usage'=0.07%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu (total): 12.40%, user: 10.74%, system: 1.15%, nice: 0.01%, wait: 0.23%, kernel: 0.17%, interrupt: 0.10% | 'cpu_usage'=12.40%;80;90;0;100 'user_usage'=10.74%;80;90;0;100 'system_usage'=1.15%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=0.23%;10;25;0;100 'kernel_usage'=0.17%;80;90;0;100 'interrupt_usage'=0.10%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 58.65% | 'memory_usage'=58.65%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 67.90% | 'memory_usage'=67.90%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 68.26% | 'memory_usage'=68.26%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode fw-connections",
+  "expect": [
+   [
+    "OK - fw has 107283 open sessions | 'fw_sessions'=107283;300000;400000;;\n",
+    0
+   ],
+   [
+    "OK - fw has 107283 open sessions | 'fw_sessions'=107283;300000;400000;;\n",
+    0
+   ],
+   [
+    "OK - fw has 107283 open sessions | 'fw_sessions'=107283;300000;400000;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode fw-connections --warning 1000 --critical 2000",
+  "expect": [
+   [
+    "CRITICAL - fw has 107283 open sessions | 'fw_sessions'=107283;1000;2000;;\n",
+    2
+   ],
+   [
+    "CRITICAL - fw has 107283 open sessions | 'fw_sessions'=107283;1000;2000;;\n",
+    2
+   ],
+   [
+    "CRITICAL - fw has 107283 open sessions | 'fw_sessions'=107283;1000;2000;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode ha-role",
+  "expect": [
+   [
+    "CRITICAL - service SE1FW is blocked, service SE1FW VPN1 is started, service SE1FW is started, active node\n",
+    2
+   ],
+   [
+    "OK - service SE1FW VPN1 is started, service SE1FW is started, active node\n",
+    0
+   ],
+   [
+    "OK - service SE1FW is started, active node\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode ha-role --role passive",
+  "expect": [
+   [
+    "CRITICAL - service SE1FW is blocked, service SE1FW VPN1 is started, service SE1FW is started, passive node\n",
+    2
+   ],
+   [
+    "WARNING - service SE1FW VPN1 is started, service SE1FW is started, passive node\n",
+    1
+   ],
+   [
+    "WARNING - service SE1FW is started, passive node\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode ha-status",
+  "expect": [
+   [
+    "WARNING - no failover service found or blovked services found\n",
+    1
+   ],
+   [
+    "OK - failover services are running, no blocked services found\n",
+    0
+   ],
+   [
+    "OK - failover services are running, no blocked services found\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode list-routes",
+  "expect": [
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ],
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ],
+   [
+    "        10.0.0.0                8        192.0.2.1     netmgmt  remote\nOK - have fun\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode count-routes",
+  "expect": [
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 1 routes | 'routes'=1;1:;1:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "barracuda-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Barracuda CloudGen Firewall | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Barracuda CloudGen Firewall | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Barracuda CloudGen Firewall | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent, card 1.1 status is cardProblem (os10CardServiceTag=TAG1), fanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left, storage 2 (/disk2) has 66.30% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent, card 1.1 status is cardProblem (os10CardServiceTag=TAG1), fanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left, storage 2 (/disk2) has 66.30% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent, card 1.1 status is cardProblem (os10CardServiceTag=TAG1), fanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left, storage 2 (/disk2) has 66.30% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ]
+  ],
+  "order": false,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent\ncard 1.1 status is cardProblem (os10CardServiceTag=TAG1)\nfanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left\nstorage 2 (/disk2) has 66.30% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent\ncard 1.1 status is cardProblem (os10CardServiceTag=TAG1)\nfanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left\nstorage 2 (/disk2) has 66.30% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - ac power supply 1.1.1 status is notPresent\ncard 1.1 status is cardProblem (os10CardServiceTag=TAG1)\nfanTray fan 2 status is unknown (fan 2 is at fanTray slot 1 id 2), storage 1 (/disk1) has 79.80% free space left\nstorage 2 (/disk2) has 66.30% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.80%;10:;5:;0;100 '/disk2_free_pct'=66.30%;10:;5:;0;100 'chassis_1_temp'=22;;;;\n",
+    2
+   ]
+  ],
+  "order": false,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "CRITICAL - cpu (total): 90.19%, user: 15.17%, system: 6.92%, nice: 7.11%, wait: 9.04%, kernel: 19.34%, interrupt: 32.61% | 'cpu_usage'=90.19%;80;90;0;100 'user_usage'=15.17%;80;90;0;100 'system_usage'=6.92%;80;90;0;100 'nice_usage'=7.11%;80;90;0;100 'wait_usage'=9.04%;10;25;0;100 'kernel_usage'=19.34%;80;90;0;100 'interrupt_usage'=32.61%;80;90;0;100\n",
+    2
+   ],
+   [
+    "OK - cpu (total): 38.98%, user: 4.89%, system: 30.57%, nice: 0.03%, wait: 3.01%, kernel: 0.04%, interrupt: 0.43% | 'cpu_usage'=38.98%;80;90;0;100 'user_usage'=4.89%;80;90;0;100 'system_usage'=30.57%;80;90;0;100 'nice_usage'=0.03%;80;90;0;100 'wait_usage'=3.01%;10;25;0;100 'kernel_usage'=0.04%;80;90;0;100 'interrupt_usage'=0.43%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu (total): 20.09%, user: 14.48%, system: 3.54%, nice: 0.01%, wait: 1.84%, kernel: 0.03%, interrupt: 0.17% | 'cpu_usage'=20.09%;80;90;0;100 'user_usage'=14.48%;80;90;0;100 'system_usage'=3.54%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=1.84%;10;25;0;100 'kernel_usage'=0.03%;80;90;0;100 'interrupt_usage'=0.17%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 6.26% | 'memory_usage'=6.26%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 13.83% | 'memory_usage'=13.83%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 21.33% | 'memory_usage'=21.33%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode bgp-peer-status",
+  "expect": [
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode bgp-peer-status --name 192.0.2.3",
+  "expect": [
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode bgp-peer-status --name 2001:db8::1",
+  "expect": [
+   [
+    "OK - peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode bgp-peer-status --mitigation ok",
+  "expect": [
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode bgp-peer-status --report short",
+  "expect": [
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down)\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down)\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down)\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode count-bgp-peers",
+  "expect": [
+   [
+    "OK - found 5 peers | 'peers'=5;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 5 peers | 'peers'=5;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 4 peers | 'peers'=4;1:;1:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode count-bgp-prefixes",
+  "expect": [
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established, peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established, peer 192.0.2.3 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    2
+   ],
+   [
+    "CRITICAL - peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.4 (AS65002) state is idle, peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65002) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is idle (is admin down), peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.3 (AS65002) state is established\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode list-bgp-peers",
+  "expect": [
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\n2001:0db8:0000:0000:0000:0000:0000:0001\nOK - have fun\n",
+    0
+   ],
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\n2001:0db8:0000:0000:0000:0000:0000:0001\nOK - have fun\n",
+    0
+   ],
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\nOK - have fun\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode watch-bgp-peers",
+  "expect": [
+   [
+    "WARNING - 5 new bgp peers (192.0.2.1, 192.0.2.2, 192.0.2.3, 192.0.2.4, 2001:0db8:0000:0000:0000:0000:0000:0001), found 5 bgp peers | 'num_peers'=5;;;;\n",
+    1
+   ],
+   [
+    "OK - found 5 bgp peers | 'num_peers'=5;;;;\n",
+    0
+   ],
+   [
+    "CRITICAL - 1 bgp peers missing (2001:0db8:0000:0000:0000:0000:0000:0001), found 4 bgp peers | 'num_peers'=4;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent, card 1.1 status is offline (os10CardServiceTag=TAG1), fanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3), fanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4), chassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 90.70% free space left, storage 2 (/disk2) has 97.10% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=90.70%;10:;5:;0;100 '/disk2_free_pct'=97.10%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent, card 1.1 status is offline (os10CardServiceTag=TAG1), fanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3), fanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4), chassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 79.30% free space left, storage 2 (/disk2) has 93.70% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.30%;10:;5:;0;100 '/disk2_free_pct'=93.70%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent, card 1.1 status is offline (os10CardServiceTag=TAG1), fanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3), fanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4), chassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 90.70% free space left, storage 2 (/disk2) has 97.10% free space left, s5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=90.70%;10:;5:;0;100 '/disk2_free_pct'=97.10%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ]
+  ],
+  "order": false,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent\ncard 1.1 status is offline (os10CardServiceTag=TAG1)\nfanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3)\nfanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4)\nchassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 90.70% free space left\nstorage 2 (/disk2) has 97.10% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=90.70%;10:;5:;0;100 '/disk2_free_pct'=97.10%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent\ncard 1.1 status is offline (os10CardServiceTag=TAG1)\nfanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3)\nfanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4)\nchassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 79.30% free space left\nstorage 2 (/disk2) has 93.70% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=79.30%;10:;5:;0;100 '/disk2_free_pct'=93.70%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - dc power supply 1.1.2 status is notPresent\ncard 1.1 status is offline (os10CardServiceTag=TAG1)\nfanTray fan 3 status is down (fan 3 is at fanTray slot 1 id 3)\nfanTray fan 4 status is down (fan 4 is at fanTray slot 1 id 4)\nchassis fantray 1.1.2 status is failed, storage 1 (/disk1) has 90.70% free space left\nstorage 2 (/disk2) has 97.10% free space left\ns5248Fon chassis 1 with 4 fan trays and 2 power supplies | '/disk1_free_pct'=90.70%;10:;5:;0;100 '/disk2_free_pct'=97.10%;10:;5:;0;100 'chassis_1_temp'=39;;;;\n",
+    2
+   ]
+  ],
+  "order": false,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "WARNING - wait: 19.54%, cpu (total): 71.34%, user: 25.24%, system: 0.02%, nice: 19.44%, kernel: 6.68%, interrupt: 0.41% | 'cpu_usage'=71.34%;80;90;0;100 'user_usage'=25.24%;80;90;0;100 'system_usage'=0.02%;80;90;0;100 'nice_usage'=19.44%;80;90;0;100 'wait_usage'=19.54%;10;25;0;100 'kernel_usage'=6.68%;80;90;0;100 'interrupt_usage'=0.41%;80;90;0;100\n",
+    1
+   ],
+   [
+    "OK - cpu (total): 2.40%, user: 1.00%, system: 1.26%, nice: 0.01%, wait: 0.02%, kernel: 0.05%, interrupt: 0.05% | 'cpu_usage'=2.40%;80;90;0;100 'user_usage'=1.00%;80;90;0;100 'system_usage'=1.26%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=0.02%;10;25;0;100 'kernel_usage'=0.05%;80;90;0;100 'interrupt_usage'=0.05%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu (total): 12.94%, user: 9.86%, system: 2.68%, nice: 0.01%, wait: 0.21%, kernel: 0.13%, interrupt: 0.05% | 'cpu_usage'=12.94%;80;90;0;100 'user_usage'=9.86%;80;90;0;100 'system_usage'=2.68%;80;90;0;100 'nice_usage'=0.01%;80;90;0;100 'wait_usage'=0.21%;10;25;0;100 'kernel_usage'=0.13%;80;90;0;100 'interrupt_usage'=0.05%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 43.62% | 'memory_usage'=43.62%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 47.64% | 'memory_usage'=47.64%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 51.36% | 'memory_usage'=51.36%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode bgp-peer-status",
+  "expect": [
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode bgp-peer-status --name 192.0.2.3",
+  "expect": [
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.3 (AS65002) state is established\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode bgp-peer-status --name 2001:db8::1",
+  "expect": [
+   [
+    "OK - peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode bgp-peer-status --mitigation ok",
+  "expect": [
+   [
+    "OK - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ],
+   [
+    "OK - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode bgp-peer-status --report short",
+  "expect": [
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down)\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down)\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down)\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode count-bgp-peers",
+  "expect": [
+   [
+    "OK - found 5 peers | 'peers'=5;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 5 peers | 'peers'=5;1:;1:;;\n",
+    0
+   ],
+   [
+    "OK - found 5 peers | 'peers'=5;1:;1:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode count-bgp-prefixes",
+  "expect": [
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established, peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established, peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ],
+   [
+    "WARNING - peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.1 (AS65001) state is idle (is admin down), peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established, peer 192.0.2.2 (AS65001) state is established, peer 192.0.2.3 (AS65002) state is established, peer 192.0.2.4 (AS65002) state is established, peer 2001:0db8:0000:0000:0000:0000:0000:0001 (AS65003) state is established\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode list-bgp-peers",
+  "expect": [
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\n2001:0db8:0000:0000:0000:0000:0000:0001\nOK - have fun\n",
+    0
+   ],
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\n2001:0db8:0000:0000:0000:0000:0000:0001\nOK - have fun\n",
+    0
+   ],
+   [
+    "192.0.2.1\n192.0.2.2\n192.0.2.3\n192.0.2.4\n2001:0db8:0000:0000:0000:0000:0000:0001\nOK - have fun\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode watch-bgp-peers",
+  "expect": [
+   [
+    "WARNING - 5 new bgp peers (192.0.2.1, 192.0.2.2, 192.0.2.3, 192.0.2.4, 2001:0db8:0000:0000:0000:0000:0000:0001), found 5 bgp peers | 'num_peers'=5;;;;\n",
+    1
+   ],
+   [
+    "OK - found 5 bgp peers | 'num_peers'=5;;;;\n",
+    0
+   ],
+   [
+    "OK - found 5 bgp peers | 'num_peers'=5;;;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Dell EMC Networking OS10 Enterprise. OS Version: 10.5.2.3. System Type: S5248F-ON | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-nobgp-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=24;;;;\n",
+    0
+   ],
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=24;;;;\n",
+    0
+   ],
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=24;;;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-nobgp-1x3 --mode bgp-peer-status",
+  "expect": [
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ],
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ],
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-nobgp-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=49;;;;\n",
+    0
+   ],
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=49;;;;\n",
+    0
+   ],
+   [
+    "OK - unknown chassis 1 with 4 fan trays and 2 power supplies | 'chassis_1_temp'=31;;;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "dell-os10-nobgp-2x3 --mode bgp-peer-status",
+  "expect": [
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ],
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ],
+   [
+    "UNKNOWN - no peers\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
  }
 ]
