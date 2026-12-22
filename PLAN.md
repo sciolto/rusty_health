@@ -45,9 +45,13 @@ Milestone 2, real devices:
 - [x] First run of both plugins side by side on a monitoring satellite, without changes in Icinga
 - [x] Fix uptime for devices without a description and for Brocade switches
 - [x] Arista, Fortigate, F5 BIG-IP and Brocade FabOS: hardware, CPU, memory
-- [ ] Second run with these fixes
-- [ ] Find out the version of the installed Perl plugin, its default timeout is 15 instead of 60 seconds
-- [ ] Compare SNMP v3 with the Perl plugin
+- [x] Second run with these fixes: 112 commands, no unexplained difference. Arista could not be compared,
+      the installed Perl plugin cannot log in there
+- [x] Version of the installed Perl plugin: 12.4.0.3
+- [x] Arista returns plausible values on 14 switches, optical transceivers are fixed
+- [ ] Compare the values of one Arista switch with its command line
+- [x] SNMP v3 with SHA and AES-128 compared with the Perl plugin, SHA-256 with AES-256 works on Arista
+- [ ] Compare other SNMP v3 protocols with the Perl plugin
 - [ ] Fix the differences, add an anonymized test case for each
 
 ## Next

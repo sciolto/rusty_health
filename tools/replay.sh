@@ -9,7 +9,7 @@ cmds=$1 rust=$2 dir=${STATEDIR:-$PWD}
 mkdir -p "$dir/st_perl" "$dir/st_rust" || exit 1
 same=0 diff=0
 # seconds of an uptime differ, because one plugin runs after the other
-norm() { sed -E 's/(up since .*[0-9]+m )[0-9]+s/\1Xs/g' <<< "$1"; }
+norm() { sed -E 's/(up since [^,|]*[0-9]m )[0-9]+s/\1Xs/g' <<< "$1"; }
 while IFS= read -r line <&3; do
   [ -n "$line" ] || continue
   eval "a=($line)"

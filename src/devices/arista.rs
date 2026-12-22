@@ -130,6 +130,12 @@ fn powersupply_check(i: &mut Item, cx: &mut Cx) {
 }
 
 fn sensor_finish(i: &mut Item, _: &mut Cx) {
+    // The unit (mA, mW) and the thresholds belong to the value before it was
+    // scaled. The original compares amperes with milliamperes here.
+    let exp = crate::tc::exponent(&i.s("entPhySensorScale")).filter(|e| *e != 0 && *e != -24);
+    if let (Some(e), true) = (exp, i.t("entPhySensorValue")) {
+        i.set("entPhySensorValue", (i.n("entPhySensorValue") * 10f64.powi(-e)).round());
+    }
     let limit = |i: &Item, k: &str| i.n(k).abs() == 1e9;
     i.set("valid", !limit(i, "entPhySensorValue") as i32);
     for k in THRESHOLDS {

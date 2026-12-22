@@ -160,15 +160,10 @@ pub fn date_and_time(v: &str) -> i64 {
     now.timestamp()
 }
 
-fn scaled(value: &Val, scale: &str, typ: &str, special: bool) -> Val {
-    if typ == "truthvalue" {
-        return Val::from(if value.truthy() { "true" } else { "false" });
-    }
-    if special && typ == "specialEnum" {
-        return value.clone();
-    }
-    let exp = match scale {
-        "yocto" if special => -24,
+/// Power of ten of an EntitySensorDataScale
+pub fn exponent(scale: &str) -> Option<i32> {
+    Some(match scale {
+        "yocto" => -24,
         "zepto" => -21,
         "atto" => -18,
         "femto" => -15,
@@ -185,7 +180,21 @@ fn scaled(value: &Val, scale: &str, typ: &str, special: bool) -> Val {
         "peta" => 18,
         "zetta" => 21,
         "yotta" => 24,
-        _ => return value.clone(),
+        _ => return None,
+    })
+}
+
+fn scaled(value: &Val, scale: &str, typ: &str, special: bool) -> Val {
+    if typ == "truthvalue" {
+        return Val::from(if value.truthy() { "true" } else { "false" });
+    }
+    if special && typ == "specialEnum" {
+        return value.clone();
+    }
+    let exp = match exponent(scale) {
+        Some(-24) if !special => return value.clone(),
+        Some(e) => e,
+        None => return value.clone(),
     };
     if exp == 0 {
         // keeps integers integers

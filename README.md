@@ -45,6 +45,9 @@ ported for this type of device".
 * Where the original dies with a Perl error (division by zero, undefined
   values), you get a regular result.
 * Lists which are in random order in Perl have a fixed order.
+* Arista `hardware-health` shows the current and power of optical transceivers in
+  the unit of their thresholds (mA, mW). The original shows a thousandth of it,
+  and -100 for transceivers without a value, which are left out here.
 * `sdwan-session-availability` works. The Perl plugin always reports 0%, because
   CISCO-SDWAN-BFD-MIB is missing in its Makefile.
 * Switches whose description begins with FS or GS (for example FS.COM) are taken
