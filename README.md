@@ -16,6 +16,8 @@ not need Perl or any modules. It follows version 12.18 (commit 3325035).
 > * **Only some vendors are supported**, see [Supported devices](#supported-devices).
 > * It is in test on real devices. Compare it with the Perl plugin on your own
 >   devices before you rely on it. It comes without any warranty.
+> * **The checks added in version 0.3.0 have not been tested on real devices yet**,
+>   see [below](#not-yet-tested-on-real-devices).
 > * Please report problems with this port here, **not** to the original project.
 >   Do not post SNMP walks, communities, passwords or host names.
 > * It has the same name as the original and prints the same first line with `-V`.
@@ -48,10 +50,11 @@ because they use standard MIBs. Exceptions are in the last column.
 |---|:---:|:---:|---|
 | **Cisco**: IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, SD-WAN (Viptela), UCS, Firepower | ✅ | ✅ | |
 | **Linux and other servers** over SNMP | ✅ | ✅ | |
-| **Arista** EOS | ✅ | 🟡 | BGP, HA, err-disabled ports |
-| **Brocade** Fabric OS | ✅ | 🟡 | interfaces |
-| **F5** BIG-IP | ✅ | 🟡 | HA, load balancer pools, wide IPs, virtual servers, users, connections, config |
-| **Fortinet** FortiGate | ✅ | 🟡 | VRRP |
+| **Arista** EOS | ✅ | ✅ | |
+| **Brocade** Fabric OS, MEOS | ✅ | ✅ | |
+| **F5** BIG-IP, VELOS (F5OS) | ✅ | ✅ | |
+| **Fortinet** FortiGate, FortiMail | ✅ | ✅ | |
+| **Foundry**, Brocade IronWare | ✅ | 🟡 | load balancer |
 | Local server with `--servertype` | ✅ | 🟡 | Windows, Solaris |
 | Aruba (ArubaOS) | ✅ | ❌ | hardware, CPU, memory, access points, HA |
 | Aruba (wired, CX) | ✅ | ❌ | hardware, CPU, memory |
@@ -62,7 +65,6 @@ because they use standard MIBs. Exceptions are in the last column.
 | Blue Coat ProxyAV | ✅ | ❌ | CPU, memory, security status, licenses, connections |
 | Blue Coat ProxySG | ✅ | ❌ | hardware, CPU, memory, security status |
 | Bluecat | ✅ | ❌ | hardware, CPU, memory, HA, management, processes |
-| Brocade MEOS | ✅ | ❌ | everything except uptime |
 | Check Point | ✅ | ❌ | hardware, CPU, memory, HA, firewall policy and connections, SVN, management, VPN |
 | Clavister | ✅ | ❌ | hardware, CPU, memory |
 | Cumulus Linux | ✅ | ❌ | hardware, CPU, memory |
@@ -70,9 +72,6 @@ because they use standard MIBs. Exceptions are in the last column.
 | DrayTek Vigor | ✅ | ❌ | hardware, CPU, memory |
 | Edgecore SONiC | ✅ | ❌ | hardware, CPU, memory |
 | Eltex | ✅ | ❌ | hardware, CPU, HA |
-| F5 VELOS (F5OS) | ✅ | ❌ | hardware, CPU, memory |
-| Fortinet FortiMail | ✅ | ❌ | hardware, CPU, memory, HA |
-| Foundry, Brocade IronWare | ✅ | ❌ | hardware, CPU, memory, load balancer |
 | FRITZ!Box (UPnP) | ✅ | ❌ | everything |
 | HP Comware, H3C | ✅ | ❌ | hardware, CPU, memory |
 | HP ProCurve | ✅ | ❌ | hardware, CPU, memory |
@@ -95,13 +94,28 @@ because they use standard MIBs. Exceptions are in the last column.
 | Allied Telesyn, Netgear | ❌ | ❌ | |
 
 ✅ for Perl means that the check exists in its source code. The port was compared
-with it for the vendors with ✅ and 🟡, but not for the interfaces of a local server.
+with it for the vendors with ✅ and 🟡, but not for the interfaces of a local server
+and F5 `connect-vips`.
 
 A check which is missing in the port ends with UNKNOWN and "not yet ported" or
 "not implemented for this type of device".
 
 SNMP v1, v2c and v3 (MD5, SHA, SHA-2; DES, AES) and walk files (`--snmpwalk`)
 are supported.
+
+### Not yet tested on real devices
+
+These checks are new in version 0.3.0. They were only compared with the Perl
+plugin on synthetic data. Compare them with the Perl plugin on your own devices
+first, and please report differences.
+
+* Arista: BGP, err-disabled ports
+* Brocade: Fabric OS interfaces, everything of MEOS
+* F5 BIG-IP: HA, config, load balancer pools, wide IPs, virtual servers, users,
+  connections
+* F5 VELOS (F5OS): everything
+* Fortinet: FortiGate VRRP, everything of FortiMail
+* Foundry, Brocade IronWare: everything
 
 ## Benchmark
 
@@ -133,6 +147,13 @@ with both plugins were left out. Measure it yourself with `tools/bench.py`, see
   and -100 for transceivers without a value, which are left out here.
 * `sdwan-session-availability` works. The Perl plugin always reports 0%, because
   CISCO-SDWAN-BFD-MIB is missing in its Makefile.
+* Checks which never worked in the Perl plugin, because it stops with an error:
+  * F5 `connect-vips` works here, but not with walk files.
+  * F5 pools of BIG-IP 18 and later are found. The original looks for the tables
+    of version 4 and says "no pools".
+  * F5 pools of BIG-IP 4 report too few active members.
+  * F5 `ha-status`, Arista `ha-status` and `ha-role`, and `hardware-health` of
+    Brocade MEOS are "not implemented" here. For F5 use `ha-role`.
 * Switches whose description begins with FS or GS (for example FS.COM) are taken
   for Juniper devices by the original. It then checks nothing and always says OK.
   Here they are generic devices: uptime and interfaces work, other modes are

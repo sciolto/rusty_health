@@ -9,6 +9,7 @@ mod vpn;
 mod wlc;
 
 use super::generic::no_such_mode;
+use super::peers::implements_somewhere;
 use super::ifmib::cisco as interfaces;
 use crate::plugin::{Cx, WARNING};
 use crate::re;
@@ -97,23 +98,7 @@ pub fn init(cx: &mut Cx) {
 }
 
 fn bgp(cx: &mut Cx) {
-    const M: &str = "CISCO-BGP4-MIB";
-    if cx.implements_t(M, "cbgpPeer2Table") {
-        return peers::bgp(cx);
-    }
-    // maybe the other vrf/context knows more
-    let first = ["community", "authprotocol", "authpassword", "privprotocol", "privpassword", "username", "contextengineid", "contextname"]
-        .map(|k| (k, cx.opts.get(k).map(String::from)));
-    if cx.secondary_session() {
-        cx.implemented.clear();
-        if cx.implements_t(M, "cbgpPeer2Table") {
-            return peers::bgp(cx);
-        }
-        first.into_iter().for_each(|(k, v)| cx.opts.set(k, v));
-        cx.implemented.clear();
-        cx.switch_session();
-    }
-    no_such_mode(cx)
+    if implements_somewhere(cx, "CISCO-BGP4-MIB", "cbgpPeer2Table") { peers::bgp(cx) } else { no_such_mode(cx) }
 }
 
 /// Shorter text than sysDescr for the uptime mode

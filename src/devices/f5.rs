@@ -1,11 +1,16 @@
-//! F5 BIG-IP, without the load balancer modes
-use super::generic::{no_such_mode, not_ported};
+//! F5 BIG-IP and VELOS
+use super::generic::{no_such_mode, not_implemented};
 use super::host;
 use crate::class;
 use crate::item::{nop, Comp, Item};
 use crate::plugin::{f2, perf, Cx};
-use crate::plugin::{CRITICAL, WARNING};
+use crate::plugin::{CRITICAL, OK, WARNING};
 use crate::re;
+
+mod pools;
+mod velos;
+mod vips;
+pub use vips::resolve;
 
 const M: &str = "F5-BIGIP-SYSTEM-MIB";
 
@@ -15,19 +20,36 @@ class!(FAN, "Fan", nop, fan_check);
 class!(TEMPERATURE, "Temperature", nop, temperature_check);
 class!(POWERSUPPLY, "Powersupply", nop, powersupply_check);
 class!(DISK, "Disk", nop, disk_check);
+class!(FAILOVER, "FailoverStatusDetails", nop, failover_check);
+class!(TRAFFIC, "TrafficGroupStatus", nop, traffic_check);
+class!(DETAILS, "Details", nop, details_check);
 
 pub fn init(cx: &mut Cx) {
     let bigip = re::isi("Linux.*((el6.f5.x86_64)|(el5.1.0.f5app)) .*", &cx.productname)
         || cx.sysobjectid.contains("1.3.6.1.4.1.3375.");
-    let own = ["lb", "wideip", "users::count", "connections::count", "config", "ha::", "vip"];
-    if own.iter().any(|m| cx.m(&format!("device::{m}"))) || !bigip && cx.m("device::hardware") {
-        not_ported(cx, "F5");
+    if !bigip {
+        if cx.implements("F5-OS-SYSTEM-MIB") { velos::init(cx) } else { no_such_mode(cx) }
     } else if cx.m("device::hardware::health") {
         health(cx);
     } else if cx.m("device::hardware::load") {
         load(cx);
     } else if cx.m("device::hardware::memory") {
         memory(cx);
+    } else if cx.m("device::wideip") {
+        pools::wideips(cx);
+    } else if cx.m("device::lb") {
+        if cx.opts.get("role") == Some("gtm") { pools::gtm(cx) } else { pools::ltm(cx) }
+    } else if cx.m("device::users::count") || cx.m("device::connections::count") {
+        connections(cx);
+    } else if cx.m("device::config") {
+        config(cx);
+    } else if cx.m("device::ha::role") {
+        ha(cx);
+    } else if cx.m("device::ha::") {
+        // the original dies here
+        not_implemented(cx);
+    } else if cx.m("device::vip") {
+        vips::init(cx);
     } else {
         no_such_mode(cx);
     }
@@ -136,4 +158,98 @@ fn memory(cx: &mut Cx) {
         me.add(cx, l);
         cx.perf(perf(m, me.get(&k).clone()).pct());
     }
+}
+
+fn connections(cx: &mut Cx) {
+    let users = cx.m("device::users::count");
+    let mut me = Item::new(&SUB);
+    // thresholds of APM: https://support.f5.com/csp/article/K15032
+    let l = if users {
+        me.objs(cx, M, "sysStatClientCurConns sysStatServerCurConns");
+        cx.set_default_th(500000, 750000);
+        [
+            ("sysStatClientCurConns", "client connections in use", "client_cur_conns", 0, 0),
+            ("sysStatServerCurConns", "server connections in use", "server_cur_conns", 0, 0),
+        ]
+    } else {
+        me.objs(cx, "F5-BIGIP-APM-MIB", "apmAccessStatCurrentActiveSessions apmGlobalConnectivityStatCurConns");
+        [
+            ("apmAccessStatCurrentActiveSessions", "current access sessions", "apm_access_sessions", 2000, 2500),
+            ("apmGlobalConnectivityStatCurConns", "current connectivity sessions", "apm_ccu_sessions", 400, 500),
+        ]
+    };
+    for (key, text, label, warn, crit) in l {
+        if !users {
+            cx.set_th(label, warn, crit);
+        }
+        me.info(cx, format!("{} {text}", me.d(key)));
+        let l = cx.check_th(label, me.n(key));
+        me.add(cx, l);
+        cx.perf(perf(label, me.get(key).clone()));
+    }
+}
+
+fn role(cx: &mut Cx) -> String {
+    if cx.opts.t("role").is_none() {
+        cx.opts.set("role", Some("active".into()));
+    }
+    cx.o("role").unwrap_or_default()
+}
+
+fn config(cx: &mut Cx) {
+    let mut me = Item::new(&SUB);
+    me.objs(cx, M, "sysCmSyncStatusId sysCmSyncStatusColor sysCmSyncStatusSummary");
+    let details = cx.tab(M, "sysCmSyncStatusDetailsTable", &DETAILS);
+    let standalone = role(cx) == "standalone";
+    let (id, color) = (me.s("sysCmSyncStatusId"), me.s("sysCmSyncStatusColor"));
+    me.info(cx, format!("config sync state is {id} ({color})\n{}", me.s("sysCmSyncStatusSummary")));
+    if id == "inSync" && standalone {
+        me.msg(cx, WARNING, format!("Unexpected sync status for standalone node: {id} ({color})"));
+    } else if id == "inSync" || id == "standalone" && standalone {
+        me.ok(cx);
+    } else {
+        let l = cx.mitigate(CRITICAL);
+        me.add(cx, l);
+    }
+    details.into_iter().for_each(|mut i| i.check(cx));
+}
+fn details_check(i: &mut Item, cx: &mut Cx) {
+    let t = format!("{}: {}", i.d("sysCmSyncStatusDetailsIndex"), i.s("sysCmSyncStatusDetailsDetails"));
+    i.msg(cx, OK, t);
+}
+
+fn ha(cx: &mut Cx) {
+    let mut me = Item::new(&SUB);
+    me.objs(cx, M, "sysAttrFailoverIsRedundant sysCmFailoverStatusId sysCmFailoverStatusColor sysCmFailoverStatusSummary");
+    let failover = cx.tab(M, "sysCmFailoverStatusDetailsTable", &FAILOVER);
+    let traffic = cx.tab(M, "sysCmTrafficGroupStatusTable", &TRAFFIC);
+    let role = role(cx);
+    let (id, color) = (me.s("sysCmFailoverStatusId"), me.s("sysCmFailoverStatusColor"));
+    let not = if me.is("sysAttrFailoverIsRedundant", "true") { "" } else { "not " };
+    let t = format!("ha {not}started, role is {id} ({color})");
+    if !me.t("sysAttrFailoverIsRedundant") {
+        me.msg(cx, if role == "standalone" { OK } else { CRITICAL }, t);
+    } else if role == "standalone" {
+        me.msg(cx, WARNING, format!("Unexpected failover status for standalone node: {id} ({color})"));
+    } else if id == role {
+        me.msg(cx, OK, t);
+    } else {
+        let l = cx.mitigate(CRITICAL);
+        me.msg(cx, l, t);
+        let l = cx.mitigate(WARNING);
+        me.msg(cx, l, format!("{}, expected role {role}", me.s("sysCmFailoverStatusSummary")));
+    }
+    for (title, l) in [("Failover Status Details:", failover), ("Traffic Groups:", traffic)] {
+        if !l.is_empty() {
+            me.info(cx, title);
+            l.into_iter().for_each(|mut i| i.check(cx));
+        }
+    }
+}
+fn failover_check(i: &mut Item, cx: &mut Cx) {
+    i.info(cx, i.s("sysCmFailoverStatusDetailsDetails"));
+}
+fn traffic_check(i: &mut Item, cx: &mut Cx) {
+    let g = |k: &str| i.s(&format!("sysCmTrafficGroupStatus{k}"));
+    i.info(cx, format!("{}: {} -> {}", g("TrafficGroup"), g("DeviceName"), g("FailoverStatus")));
 }

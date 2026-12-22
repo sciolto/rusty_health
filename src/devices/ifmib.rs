@@ -68,6 +68,9 @@ impl Interfaces {
                 }
                 j.insert(i.flat(), J::Object(e));
             }
+            if cx.class == "FabOS" {
+                fc_names(cx, &mut j);
+            }
             cx.write_json(&file, &J::Object(j));
         }
         self.cache.clear();
@@ -95,6 +98,21 @@ impl Interfaces {
         let d = i.s("ifDescr");
         if self.dups.get(&d).is_some_and(|n| *n > 1) {
             i.set("ifDescr", format!("{d} {}", i.flat()));
+        }
+    }
+
+    /// Names of fibre channel ports, FabOS only
+    fn fc_attributes(&self, cx: &mut Cx, i: &mut Item) {
+        let e = i.flat().parse().ok().and_then(|n: u64| self.cache.get(&n));
+        let Some((name, index)) = e.and_then(|e| Some((e.get("swFCPortName")?, e.get("swFCPortIndex")?))) else { return };
+        i.set("swFCPortName", name.clone());
+        i.set("swFCPortIndex", index.clone());
+        if !i.t("ifAlias") || i.is("ifAlias", "________") {
+            i.set("ifAlias", name.clone());
+        }
+        if cx.m("device::interfaces::operstatus") {
+            let v = cx.obj_i("SW-MIB", "swFCPortPhyState", index);
+            i.set("swFCPortPhyState", v);
         }
     }
 
@@ -215,6 +233,7 @@ impl Interfaces {
                 it.flat = Some(i[0].clone());
                 it.idx = i;
                 it.finish(cx);
+                self.fc_attributes(cx, &mut it);
                 self.interfaces.push(it);
             }
         } else {
@@ -267,6 +286,7 @@ impl Interfaces {
                 continue;
             }
             self.unique(&mut i);
+            self.fc_attributes(cx, &mut i);
             i.class = &IF;
             i.finish(cx);
             i.set("columns", cols.iter().map(|c| c.to_string()).collect::<Vec<_>>());
@@ -598,6 +618,34 @@ fn address_finish(i: &mut Item, _: &mut Cx) {
 
 // ---------------------------------------------------------------- one interface
 
+fn fc_names(cx: &mut Cx, cache: &mut Map<String, J>) {
+    let ports = cx.table("SW-MIB", "swFCPortTable", Rows::All, &["swFCPortIndex", "swFCPortName", "swFCPortPhyState"]);
+    for e in cache.values_mut().filter_map(|e| e.as_object_mut()) {
+        let d = e.get("ifDescr").and_then(|d| d.as_str()).unwrap_or("");
+        let Some(c) = re::caps(r"FC port 0/(\d+)", d) else { continue };
+        let n = str_num(&c[1]) + 1.0;
+        let mine = || ports.iter().filter(|p| p.t("swFCPortName") && p.n("swFCPortIndex") == n);
+        // real names are better than port0
+        let named = mine().filter(|p| !p.re("swFCPortName", r"^port\d+$")).last();
+        let port = named.or_else(|| mine().filter(|p| p.is("swFCPortName", &format!("port{}", &c[1]))).last());
+        if let Some(p) = port {
+            for k in ["swFCPortName", "swFCPortIndex"] {
+                e.insert(k.into(), p.s(k).into());
+            }
+        }
+    }
+}
+
+fn fc_check(i: &mut Item, cx: &mut Cx) {
+    let st = i.s("swFCPortPhyState");
+    i.info(cx, format!("{} has physical status {st}", i.s("swFCPortName")));
+    if re::is("laserFault|noLight|portFault|diagFault|invalidModule", &st) {
+        i.critical(cx);
+    } else if re::is("noSync|noSigDet|unknown|noCard|noTransceiver", &st) {
+        i.warning(cx);
+    }
+}
+
 pub fn if_finish(i: &mut Item, cx: &mut Cx) {
     for (k, v) in i.a.iter_mut() {
         if k.starts_with("if") && !v.defined() {
@@ -915,6 +963,9 @@ pub fn if_check(i: &mut Item, cx: &mut Cx) {
         }
         if i.t("ifHighSpeed") {
             cx.perf(perf(format!("{descr}_ifspeed_mbps"), i.get("ifHighSpeed").clone()));
+        }
+        if i.has("swFCPortPhyState") {
+            fc_check(i, cx);
         }
     } else if is("availability") {
         i.set("ifStatusDuration", human(i.n("ifStatusDuration")));

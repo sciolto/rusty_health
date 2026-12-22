@@ -20,7 +20,11 @@ pub fn watch(cx: &mut Cx, names: Vec<String>, state: &str, what: &str, label: &s
     let mut me = Item::new(&SUB);
     let n = names.len();
     // the attribute names are part of the state file
-    let (kl, kn) = if what.ends_with("peers") { ("peerNameList", "numOfPeers") } else { ("neighborNameList", "numOfNeighbors") };
+    let (kl, kn) = match what {
+        "vips" => ("vipNameList", "numOfVips"),
+        w if w.ends_with("peers") => ("peerNameList", "numOfPeers"),
+        _ => ("neighborNameList", "numOfNeighbors"),
+    };
     me.set(kl, names);
     me.set(kn, n);
     if cx.opts.t("lookback").is_none() {
@@ -57,13 +61,21 @@ pub fn watch(cx: &mut Cx, names: Vec<String>, state: &str, what: &str, label: &s
             problem = 1;
         }
         if !lost.is_empty() {
-            me.msg(cx, CRITICAL, format!("{} {what} missing ({})", lost.len(), lost.join(", ")));
+            let names: Vec<String> = if what == "vips" { lost.iter().map(|v| with_host(v)).collect() } else { lost.clone() };
+            me.msg(cx, CRITICAL, format!("{} {what} missing ({})", lost.len(), names.join(", ")));
             problem = 2;
         }
         me.msg(cx, OK, format!("found {n} {what}"));
     }
     me.valdiff_x(cx, state, &[kl, kn], true, if problem > 0 { 1 } else { 2 });
     cx.perf(perf(label, n));
+}
+
+/// Virtual servers often have their address in the name.
+fn with_host(vip: &str) -> String {
+    let host = re::caps(r"(\d+)[.\-_](\d+)[.\-_](\d+)[.\-_](\d+)", vip)
+        .and_then(|c| super::f5::resolve(&format!("{}.{}.{}.{}", c[1], c[2], c[3], c[4])));
+    host.map_or(vip.to_string(), |h| format!("{vip} ({h})"))
 }
 
 // ---------------------------------------------------------------- BGP
@@ -131,6 +143,8 @@ pub struct PeerKeys {
     pub since: &'static str,
     pub error: &'static str,
     pub local: Option<&'static str>,
+    /// admin status of a peer which was switched off
+    pub down: &'static str,
 }
 const BGP4: PeerKeys = PeerKeys {
     addr: "bgpPeerRemoteAddr",
@@ -140,6 +154,7 @@ const BGP4: PeerKeys = PeerKeys {
     since: "bgpPeerFsmEstablishedTime",
     error: "bgpPeerLastError",
     local: None,
+    down: "stop",
 };
 
 pub fn bgp(cx: &mut Cx) {
@@ -155,6 +170,25 @@ pub fn bgp(cx: &mut Cx) {
         cx.filter_name(&i.s("bgpPeerRemoteAddr"))
     });
     check_peers(cx, l, &BGP4);
+}
+
+/// Is there a MIB (or a table of it)? Maybe the other vrf/context knows more.
+pub fn implements_somewhere(cx: &mut Cx, mib: &str, table: &str) -> bool {
+    if cx.implements_t(mib, table) {
+        return true;
+    }
+    let first = ["community", "authprotocol", "authpassword", "privprotocol", "privpassword", "username", "contextengineid", "contextname"]
+        .map(|k| (k, cx.opts.get(k).map(String::from)));
+    if cx.secondary_session() {
+        cx.implemented.clear();
+        if cx.implements_t(mib, table) {
+            return true;
+        }
+        first.into_iter().for_each(|(k, v)| cx.opts.set(k, v));
+        cx.implemented.clear();
+        cx.switch_session();
+    }
+    false
 }
 
 pub fn check_peers(cx: &mut Cx, mut l: Vec<Item>, k: &PeerKeys) {
@@ -199,7 +233,7 @@ pub fn check_peers(cx: &mut Cx, mut l: Vec<Item>, k: &PeerKeys) {
                 continue;
             }
             let ok = p.iter().filter(|i| i.n("bgpPeerFaulty") == 0.0).count();
-            let adm = p.iter().filter(|i| i.is(k.admin, "stop")).count();
+            let adm = p.iter().filter(|i| i.is(k.admin, k.down)).count();
             let av = 100.0 * ok as f64 / p.len() as f64;
             cx.set_default_th("100:", "50:");
             let but =
@@ -243,7 +277,7 @@ fn check_peer(i: &mut Item, cx: &mut Cx, k: &PeerKeys) {
     if state == "established" {
         let s = i.s(k.since);
         i.msg(cx, OK, format!("{t} since {s}"));
-    } else if i.is(k.admin, "stop") {
+    } else if i.is(k.admin, k.down) {
         let l = cx.mitigate(if important { WARNING } else { OK });
         i.msg(cx, l, format!("{t} (is admin down)"));
         i.set("bgpPeerFaulty", (important && cx.opts.get("mitigation") != Some("ok")) as i32);

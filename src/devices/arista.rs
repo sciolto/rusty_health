@@ -1,12 +1,13 @@
 //! Arista EOS
-use super::generic::{no_such_mode, not_ported};
-use super::host;
+use super::generic::{no_such_mode, not_implemented};
+use super::{host, ifmib, peers};
 use crate::class;
 use crate::item::{nop, Comp, Item, TABLEITEM};
 use crate::plugin::{perf, Cx};
 use crate::plugin::{CRITICAL, OK, UNKNOWN, WARNING};
 use crate::re;
-use crate::snmpglue::merge;
+use crate::snmpglue::{definition, merge};
+use crate::tc;
 use crate::value::Val;
 
 class!(ENV, "EnvironmentalSubsystem");
@@ -18,7 +19,20 @@ class!(MODULE, "Module");
 class!(PORT, "Port");
 class!(FAN, "Fan", nop, state);
 class!(POWERSUPPLY, "Powersupply", nop, powersupply_check);
+class!(PEER, "Peer2", peer_finish, nop);
 class!(SENSOR, "Sensor", sensor_finish, sensor_check);
+
+const BGP: &str = "ARISTA-BGP4V2-MIB";
+const KEYS: peers::PeerKeys = peers::PeerKeys {
+    addr: "aristaBgp4V2PeerRemoteAddr",
+    remote_as: "aristaBgp4V2PeerRemoteAs",
+    state: "aristaBgp4V2PeerState",
+    admin: "aristaBgp4V2PeerAdminStatus",
+    since: "aristaBgp4V2PeerFsmEstablishedTime",
+    error: "aristaBgp4V2PeerLastError",
+    local: Some("aristaBgp4V2PeerLocalAddr"),
+    down: "halted",
+};
 
 const THRESHOLDS: [&str; 4] = [
     "aristaEntSensorThresholdLowWarning",
@@ -39,8 +53,13 @@ pub fn init(cx: &mut Cx) {
         host::hr_cpu(cx);
     } else if cx.m("device::hardware::memory") {
         host::hr_mem(cx);
-    } else if cx.m("device::bgp") || cx.m("device::ha::") || cx.m("device::interfacex::errdisabled") {
-        not_ported(cx, "Arista");
+    } else if cx.m("device::ha::") {
+        // the original dies here, this check was never written
+        not_implemented(cx);
+    } else if cx.m("device::bgp") && peers::implements_somewhere(cx, BGP, "") {
+        bgp(cx);
+    } else if cx.m("device::interfacex::errdisabled") && cx.implements("ARISTA-IF-MIB") {
+        ifmib::cisco::arista_err_disabled(cx);
     } else {
         no_such_mode(cx);
     }
@@ -167,4 +186,27 @@ fn sensor_check(i: &mut Item, cx: &mut Cx) {
     };
     let label = format!("{}_{}", i.s("entPhysicalDescr"), i.s("entPhySensorUnitsDisplay"));
     cx.perf(perf(label, i.get("entPhySensorValue").clone()).wc(w, c));
+}
+
+fn bgp(cx: &mut Cx) {
+    let rows = [
+        "aristaBgp4V2PeerAdminStatus", "aristaBgp4V2PeerFsmEstablishedTime", "aristaBgp4V2PeerLocalAddr",
+        "aristaBgp4V2PeerLocalAddrType", "aristaBgp4V2PeerRemoteAs", "aristaBgp4V2PeerState",
+    ];
+    let l = cx.tab_x(BGP, "aristaBgp4V2PeerTable+aristaBgp4V2PeerEventTimesTable", &PEER, &rows, &[], &|i, cx| {
+        cx.opts.t("name").is_none() || cx.filter_name(&tc::compact_v6(&i.s(KEYS.addr)))
+    });
+    peers::check_peers(cx, l, &KEYS);
+}
+fn peer_finish(i: &mut Item, cx: &mut Cx) {
+    let typ = definition("INET-ADDRESS-MIB", "InetAddressType", &i.i(1));
+    let remote = tc::inet_address_maker(&typ.str(), i.idx.get(2..).unwrap_or(&[]));
+    let good = i.t("aristaBgp4V2PeerLocalAddr");
+    i.protect(cx, &format!("localaddr_{remote}"), "aristaBgp4V2PeerLocalAddr", good);
+    i.or_set("aristaBgp4V2PeerLocalAddr", "=empty=");
+    i.set(KEYS.addr, remote);
+    // the MIB has no such attribute, so it's always the same in the original, too
+    i.set(KEYS.error, "No Error");
+    i.set(KEYS.since, peers::since(i.n(KEYS.since)));
+    i.set("bgpPeerFaulty", 0);
 }

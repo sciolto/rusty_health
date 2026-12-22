@@ -66,8 +66,11 @@ Milestone 4, production:
 
 Later:
 
-- [ ] Rest of the new vendors: Arista BGP and err-disabled ports, F5 load balancer, HA and config modes,
-      Fortigate VRRP, Fortimail, Brocade interfaces
+- [x] Arista BGP and err-disabled ports, FortiGate VRRP, FortiMail, Brocade interfaces and MEOS
+- [x] Foundry/IronWare without load balancer
+- [x] F5 load balancer, HA and config modes, F5 VELOS
+- [ ] Test the checks added in 0.3.0 on real devices
+- [ ] Foundry load balancer
 - [ ] Other vendors
 - [ ] Follow new upstream releases
 - [ ] Extensions (`my-*` modes), only if somebody needs them

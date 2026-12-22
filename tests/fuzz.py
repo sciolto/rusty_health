@@ -9,7 +9,8 @@ values. The same seed always gives the same walk.
 
 values: a/b/c one of these, 5~99 a number from this range, +5~99 a counter which
 grows by this between two runs, x:.. hex string, o:.. oid, - column is missing.
-* in a value stands for the last number of the index, a? in an index list
+* in a value stands for the last number of the index, _ for a space and | for a
+slash, a? in an index list
 means that this row exists only sometimes.
 Without values the enumerations of the MIB are used, or a guess by the name.
 """
@@ -68,7 +69,7 @@ def pick(rnd, spec, idx, steps):
         typ, v = "h", " ".join(re.findall("..", v[2:]))
     elif v.startswith("o:"):
         typ, v = "o", v[2:]
-    return [(typ, v.replace("*", last).replace("_", " "))] * steps
+    return [(typ, v.replace("*", last).replace("_", " ").replace("|", "/"))] * steps
 
 
 def guess(rnd, enum, mib, col, idx, steps):

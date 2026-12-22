@@ -443,6 +443,11 @@ table HOST-RESOURCES-MIB hrStorageTable 3 hrStorageType=o:1.3.6.1.2.1.25.2.1.2 h
 table HOST-RESOURCES-MIB hrStorageTable {4~7} hrStorageType=o:1.3.6.1.2.1.25.2.1.4/o:1.3.6.1.2.1.25.2.1.1 hrStorageDescr=Core/Log/Flash*/Other hrStorageAllocationUnits=4096 hrStorageSize=100000/0 hrStorageUsed=0~100000
 drop ENTITY-STATE-MIB entStateTable 2
 drop ARISTA-ENTITY-SENSOR-MIB aristaEntSensorThresholdTable 2
+table ARISTA-BGP4V2-MIB aristaBgp4V2PeerTable 1.1.4.10.0.0.{1~4},1.2.16.32.1.13.184.0.0.0.0.0.0.0.0.0.0.0.1? aristaBgp4V2PeerRemoteAs=65001/65002 aristaBgp4V2PeerState=6/6/6/1/3 aristaBgp4V2PeerAdminStatus=2/2/1 aristaBgp4V2PeerLocalAddr=10.0.0.254/-
+table ARISTA-BGP4V2-MIB aristaBgp4V2PeerEventTimesTable 1.1.4.10.0.0.{1~4},1.2.16.32.1.13.184.0.0.0.0.0.0.0.0.0.0.0.1 aristaBgp4V2PeerFsmEstablishedTime=100~900000
+table IFMIB ifTable {1~4} ifIndex=* ifDescr=Ethernet* ifType=6 ifSpeed=1000000000 ifInOctets=+0~90000 ifOutOctets=+0~90000 ifInDiscards=0 ifOutDiscards=0 ifInErrors=0 ifOutErrors=0 ifLastChange=1000
+table IFMIB ifXTable {1~4} ifName=Ethernet* ifAlias=-/uplink*
+table ARISTA-IF-MIB aristaIfTable {1~4} aristaIfErrDisabledReason=-/bpduguard/link-flap/-
 mode hardware-health
 mode hardware-health --multiline
 mode hardware-health --mitigation ok
@@ -452,6 +457,20 @@ mode cpu-load --multiline --warning 70 --critical 90
 mode memory-usage
 mode memory-usage --multiline
 mode uptime
+mode interface-errdisabled
+mode interface-errdisabled --name Ethernet1
+mode interface-errdisabled --name _operup_
+mode interface-errdisabled --multiline
+mode bgp-peer-status
+mode bgp-peer-status --multiline
+mode bgp-peer-status --name 10.0.0.2
+mode bgp-peer-status --name2 65001=provider,65002
+mode bgp-peer-status --name2 _ALL_ --mitigation ok
+mode bgp-peer-status --report short
+mode count-bgp-peers
+mode watch-bgp-peers
+mode watch-bgp-peers --warning 0:0 --critical 1:1
+mode list-bgp-peers
 
 [fortigate] 1.3.6.1.4.1.12356.101.1.641 Site one
 scalar FORTINET-CORE-MIB fnSysSerial=FGT60F0001
@@ -460,6 +479,8 @@ table FORTINET-FORTIGATE-MIB fgHwSensorTable {1~12} fgHwSensorEntIndex=* fgHwSen
 table FORTINET-FORTIGATE-MIB fgHaStatsTable 1,2? fgHaStatsIndex=* fgHaStatsSerial=FGT60F000* fgHaStatsPrimarySerial=FGT60F0001/FGT60F0002 fgHaStatsSyncStatus=1/1/0
 table FORTINET-FORTIGATE-MIB fgVpnTunTable {1~3} fgVpnTunEntIndex=* fgVpnTunEntRemGwyIp=192.0.2.* fgVpnTunEntPhase2Name=p2-* fgVpnTunEntStatus=1/2/2
 drop FORTINET-FORTIGATE-MIB fgVpnTunTable 2
+table FORTINET-FORTIGATE-MIB fgIntfVrrpTable {1~3} fgIntfVrrpEntIndex=* fgIntfVrrpEntVrId=* fgIntfVrrpEntGrpId=1 fgIntfVrrpEntIfName=port* fgIntfVrrpEntVrIp=192.0.2.*
+drop FORTINET-FORTIGATE-MIB fgIntfVrrpTable 2
 mode hardware-health
 mode hardware-health --multiline
 mode cpu-load
@@ -476,12 +497,51 @@ mode vpn-sessions
 mode vpn-status
 mode vpn-status --name 192.0.2.2
 mode uptime
+mode vrrp-state
+mode vrrp-state --multiline
+mode vrrp-state --role backup
+mode vrrp-state --role primary,secondary
+mode vrrp-state --name port2
+mode vrrp-failover
+mode list-vrrp-groups
 
 [bigip-ve] 1.3.6.1.4.1.3375.2.1.3.4.43 BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16
-scalar F5-BIGIP-SYSTEM-MIB sysProductVersion=17.1.0/21.1.0 sysStatTmTotalCycles=+1000000~9000000 sysStatTmIdleCycles=+100~900000 sysStatTmSleepCycles=+0~90000 sysStatMemoryTotal=8000000000 sysStatMemoryUsed=1000000000~7900000000 sysHostMemoryTotal=16000000000 sysHostMemoryUsed=1000000000~15900000000 sysChassisFanNumber=0 sysChassisPowerSupplyNumber=0
+scalar F5-BIGIP-SYSTEM-MIB sysProductVersion=17.1.0/16.1.0 sysStatTmTotalCycles=+1000000~9000000 sysStatTmIdleCycles=+100~900000 sysStatTmSleepCycles=+0~90000 sysStatMemoryTotal=8000000000 sysStatMemoryUsed=1000000000~7900000000 sysHostMemoryTotal=16000000000 sysHostMemoryUsed=1000000000~15900000000 sysChassisFanNumber=0 sysChassisPowerSupplyNumber=0
 table F5-BIGIP-SYSTEM-MIB sysPhysicalDiskTable 1,2 sysPhysicalDiskName=HD*
 table HOST-RESOURCES-MIB hrStorageTable {1~6} hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=/usr/part*/dev/shm/image*.iso/var hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
 table HOST-RESOURCES-MIB hrDeviceTable {1~3} hrDeviceStatus=2/2/2/3
+scalar F5-BIGIP-SYSTEM-MIB sysPlatformInfoMarketingName=BIG-IP_4000/BIG-IP_10350/VIPRION_2400/BIG-IP_Virtual_Edition sysAttrFailoverIsRedundant=0/1/1 sysCmFailoverStatusId=3/4/4/1 sysCmFailoverStatusSummary=summary sysCmSyncStatusId=3/3/6/2 sysCmSyncStatusSummary=in_sync sysStatClientCurConns=0~900000 sysStatServerCurConns=0~900000
+scalar F5-BIGIP-SYSTEM-MIB sysCmFailoverStatusColor=0/1/3 sysCmSyncStatusColor=0/1/2
+scalar F5-BIGIP-APM-MIB apmAccessStatCurrentActiveSessions=0~3000 apmGlobalConnectivityStatCurConns=0~600
+table F5-BIGIP-SYSTEM-MIB sysCmFailoverStatusDetailsTable 1,2? sysCmFailoverStatusDetailsIndex=* sysCmFailoverStatusDetailsDetails=active_for_group_*
+table F5-BIGIP-SYSTEM-MIB sysCmTrafficGroupStatusTable 1,2? sysCmTrafficGroupStatusTrafficGroup=|Common|traffic-group-* sysCmTrafficGroupStatusDeviceName=|Common|bigip*
+table F5-BIGIP-SYSTEM-MIB sysCmSyncStatusDetailsTable 1,2? sysCmSyncStatusDetailsIndex=* sysCmSyncStatusDetailsDetails=connected_to_*
+table F5-BIGIP-LOCAL-MIB ltmVirtualServTable {1~3},4? ltmVirtualServName=|Common|vs* ltmVirtualServAddrType=1 ltmVirtualServAddr=x:7F000001 ltmVirtualServPort=1
+table F5-BIGIP-LOCAL-MIB ltmPoolTable {1~3} ltmPoolName=|Common|pool* ltmPoolActiveMemberCnt=0/1/2/2 ltmPoolMemberCnt=2/2/- ltmPoolMinActiveMembers=0/0/2 ltmPoolMonitorRule=|Common|http
+table F5-BIGIP-LOCAL-MIB ltmPoolStatusTable {1~3} ltmPoolStatusName=|Common|pool* ltmPoolStatusAvailState=1/1/3 ltmPoolStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolStatTable {1~3} ltmPoolStatName=|Common|pool* ltmPoolStatServerCurConns=0~9000
+table F5-BIGIP-GLOBAL-MIB gtmWideipStatusTable {1~3} gtmWideipStatusName=|Common|www*.example.com gtmWideipStatusAvailState=1/1/3/4/2 gtmWideipStatusEnabledState=1/1/1/2
+table F5-BIGIP-GLOBAL-MIB gtmPoolTable {1~3} gtmPoolName=|Common|gpool*
+table F5-BIGIP-GLOBAL-MIB gtmPoolStatusTable {1~3} gtmPoolStatusName=|Common|gpool* gtmPoolStatusAvailState=1/1/3 gtmPoolStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberTable 1.1,1.2 ltmPoolMemberPoolName=|Common|pool1 ltmPoolMemberAddrType=1 ltmPoolMemberAddr=x:0A000001 ltmPoolMemberPort=80* ltmPoolMemberNodeName=|Common|node*/10.0.0.1/- ltmPoolMemberConnLimit=0/0/1000/- ltmPoolMemberMonitorState=4/4/19
+table F5-BIGIP-LOCAL-MIB ltmPoolMbrStatusTable 1.1,1.2 ltmPoolMbrStatusPoolName=|Common|pool1 ltmPoolMbrStatusAddrType=1 ltmPoolMbrStatusAddr=x:0A000001 ltmPoolMbrStatusPort=80* ltmPoolMbrStatusNodeName=|Common|node*/- ltmPoolMbrStatusAvailState=1/1/3 ltmPoolMbrStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberStatTable 1.1,1.2? ltmPoolMemberStatPoolName=|Common|pool1 ltmPoolMemberStatAddrType=1 ltmPoolMemberStatAddr=x:0A000001 ltmPoolMemberStatPort=80* ltmPoolMemberStatNodeName=|Common|node*/- ltmPoolMemberStatServerCurConns=0~1200/-
+table F5-BIGIP-LOCAL-MIB ltmNodeAddrStatusTable 1 ltmNodeAddrStatusAddrType=1 ltmNodeAddrStatusAddr=x:0A000001 ltmNodeAddrStatusName=|Common|real*
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrTable 1.1,1.2 gtmPoolMbrPoolName=|Common|gpool1 gtmPoolMbrServerName=|Common|srv* gtmPoolMbrVsName=vs* gtmPoolMbrPort=443
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrStatusTable 1.1,1.2 gtmPoolMbrStatusPoolName=|Common|gpool1 gtmPoolMbrStatusServerName=|Common|srv* gtmPoolMbrStatusVsName=vs* gtmPoolMbrStatusAvailState=1/1/3 gtmPoolMbrStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberTable 2.1,2.2 ltmPoolMemberPoolName=|Common|pool2 ltmPoolMemberAddrType=1 ltmPoolMemberAddr=x:0A000002 ltmPoolMemberPort=80* ltmPoolMemberNodeName=|Common|node*/10.0.0.2/- ltmPoolMemberConnLimit=0/0/1000/- ltmPoolMemberMonitorState=4/4/19
+table F5-BIGIP-LOCAL-MIB ltmPoolMbrStatusTable 2.1,2.2 ltmPoolMbrStatusPoolName=|Common|pool2 ltmPoolMbrStatusAddrType=1 ltmPoolMbrStatusAddr=x:0A000002 ltmPoolMbrStatusPort=80* ltmPoolMbrStatusNodeName=|Common|node*/- ltmPoolMbrStatusAvailState=1/1/3 ltmPoolMbrStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberStatTable 2.1,2.2? ltmPoolMemberStatPoolName=|Common|pool2 ltmPoolMemberStatAddrType=1 ltmPoolMemberStatAddr=x:0A000002 ltmPoolMemberStatPort=80* ltmPoolMemberStatNodeName=|Common|node*/- ltmPoolMemberStatServerCurConns=0~1200/-
+table F5-BIGIP-LOCAL-MIB ltmNodeAddrStatusTable 2 ltmNodeAddrStatusAddrType=1 ltmNodeAddrStatusAddr=x:0A000002 ltmNodeAddrStatusName=|Common|real*
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrTable 2.1,2.2 gtmPoolMbrPoolName=|Common|gpool2 gtmPoolMbrServerName=|Common|srv* gtmPoolMbrVsName=vs* gtmPoolMbrPort=443
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrStatusTable 2.1,2.2 gtmPoolMbrStatusPoolName=|Common|gpool2 gtmPoolMbrStatusServerName=|Common|srv* gtmPoolMbrStatusVsName=vs* gtmPoolMbrStatusAvailState=1/1/3 gtmPoolMbrStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberTable 3.1,3.2 ltmPoolMemberPoolName=|Common|pool3 ltmPoolMemberAddrType=1 ltmPoolMemberAddr=x:0A000003 ltmPoolMemberPort=80* ltmPoolMemberNodeName=|Common|node*/10.0.0.3/- ltmPoolMemberConnLimit=0/0/1000/- ltmPoolMemberMonitorState=4/4/19
+table F5-BIGIP-LOCAL-MIB ltmPoolMbrStatusTable 3.1,3.2 ltmPoolMbrStatusPoolName=|Common|pool3 ltmPoolMbrStatusAddrType=1 ltmPoolMbrStatusAddr=x:0A000003 ltmPoolMbrStatusPort=80* ltmPoolMbrStatusNodeName=|Common|node*/- ltmPoolMbrStatusAvailState=1/1/3 ltmPoolMbrStatusEnabledState=1/1/2
+table F5-BIGIP-LOCAL-MIB ltmPoolMemberStatTable 3.1,3.2? ltmPoolMemberStatPoolName=|Common|pool3 ltmPoolMemberStatAddrType=1 ltmPoolMemberStatAddr=x:0A000003 ltmPoolMemberStatPort=80* ltmPoolMemberStatNodeName=|Common|node*/- ltmPoolMemberStatServerCurConns=0~1200/-
+table F5-BIGIP-LOCAL-MIB ltmNodeAddrStatusTable 3 ltmNodeAddrStatusAddrType=1 ltmNodeAddrStatusAddr=x:0A000003 ltmNodeAddrStatusName=|Common|real*
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrTable 3.1,3.2 gtmPoolMbrPoolName=|Common|gpool3 gtmPoolMbrServerName=|Common|srv* gtmPoolMbrVsName=vs* gtmPoolMbrPort=443
+table F5-BIGIP-GLOBAL-MIB gtmPoolMbrStatusTable 3.1,3.2 gtmPoolMbrStatusPoolName=|Common|gpool3 gtmPoolMbrStatusServerName=|Common|srv* gtmPoolMbrStatusVsName=vs* gtmPoolMbrStatusAvailState=1/1/3 gtmPoolMbrStatusEnabledState=1/1/2
+drop F5-BIGIP-GLOBAL-MIB gtmWideipStatusTable 2
 mode hardware-health
 mode hardware-health --multiline --warningx /usr_free_pct=0: --criticalx /usr_free_pct=0:
 mode cpu-load
@@ -489,6 +549,43 @@ mode cpu-load --multiline --warning 70 --critical 90
 mode memory-usage
 mode memory-usage --multiline
 mode uptime
+mode ha-role
+mode ha-role --multiline
+mode ha-role --role standby
+mode ha-role --role standalone
+mode ha-role --mitigation ok
+mode check-config
+mode check-config --multiline
+mode check-config --role standalone
+mode check-config --mitigation warning
+mode count-users
+mode count-users --warningx client_cur_conns=1000
+mode count-connections
+mode list-vips
+mode watch-vips
+mode watch-vips --warning 0:0 --critical 1:1
+mode wideip-status
+mode wideip-status --multiline
+mode wideip-status --report short
+mode list-pools
+mode list-pools --role gtm
+mode pool-completeness
+mode pool-completeness --multiline
+mode pool-completeness --report short
+mode pool-completeness --report html
+mode pool-completeness --name /Common/pool2
+mode pool-completeness --name /Common/nothing
+mode pool-completeness --mitigation ok
+mode pool-connections
+mode pool-connections --multiline
+mode pool-complections
+mode pool-complections --report html
+mode pool-completeness --role gtm
+mode pool-completeness --role gtm --multiline
+mode pool-completeness --role gtm --report html
+mode pool-complections --role gtm --report html
+mode pool-completeness --role gtm --name /Common/gpool1
+mode session-usage
 
 [bigip] 1.3.6.1.4.1.3375.2.1.3.4.20 Linux f5 2.6.32-431.56.1.el6.f5.x86_64 #1 SMP
 scalar F5-BIGIP-SYSTEM-MIB sysProductVersion=11.6.0 sysChassisFanNumber=4 sysChassisPowerSupplyNumber=2/0
@@ -505,10 +602,84 @@ scalar SW-MIB swFirmwareVersion=v9.1.1/v6.4.2 swCpuUsage=0~100 swCpuUsageLimit=0
 table SW-MIB swSensorTable {1~9} swSensorIndex=* swSensorType=1/1/2/3 swSensorInfo=SLOT_#0:_TEMP_#* swSensorValue=0~99 swSensorStatus=4/4/4/4/4/3/5/6/1/2
 drop SW-MIB swCpuUsage 2
 drop SW-MIB swMemUsage 2
+table IFMIB ifTable {1~5} ifIndex=* ifDescr=FC_port_0|* ifType=56 ifSpeed=4294967295 ifInOctets=+0~90000 ifOutOctets=+0~90000 ifInUcastPkts=+0~5000 ifOutUcastPkts=+0~5000 ifInDiscards=0 ifOutDiscards=0 ifInErrors=0 ifOutErrors=0 ifLastChange=1000
+table IFMIB ifXTable {1~5} ifName=- ifAlias=-/-/uplink* ifHighSpeed=8000
+table SW-MIB swFCPortTable {1~3} swFCPortIndex=* swFCPortName=port0/port1/disk_*/-
 mode hardware-health
 mode hardware-health --multiline
 mode cpu-load
 mode cpu-load --multiline --warning 70 --critical 90
 mode memory-usage
 mode memory-usage --multiline
+mode uptime
+mode list-interfaces
+mode interface-status
+mode interface-status --multiline
+mode interface-status --name3 uplink2
+mode interface-usage
+mode interface-errors
+mode interface-health
+mode interface-health --multiline
+
+[fabos-meos] 1.3.6.1.4.1.289.2.1 EMC DS-24M2
+scalar UCD-SNMP-MIB memTotalReal=8000000 memAvailReal=100000~7000000 memBuffer=0~1000 memCached=0~90000 ssCpuIdle=0~100 ssCpuUser=0~50 ssCpuSystem=0~50
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode uptime
+
+[fortimail] 1.3.6.1.4.1.12356.105 FortiMail one
+scalar FORTINET-FORTIMAIL-MIB fmlSysModel=FortiMail-VM fmlSysSerial=FE00000000000001 fmlSysCpuUsage=0~100 fmlSysMemUsage=0~100 fmlSysLoad=0~30/- fmlSysLogDiskUsage=0~100 fmlSysMailDiskUsage=0~100/- fmlHwSensorCount=12/12/0 fmlSysEventCode=-/-/1/6 fmlRAIDCode=-/-/1 fmlRAIDDevName=md0 fmlHAMode=0/1/2 fmlHAEffectiveMode=0/1/2 fmlHAEventId=-/-/1 fmlHAUnitIp=192.0.2.1 fmlHAEventReason=failover
+table FORTINET-FORTIMAIL-MIB fmlHwSensorTable {1~12} fmlHwSensorEntIndex=* fmlHwSensorEntName=Fan_*/CPU_ON-DIE_Temperature/PS1_Status/PSU_*/TD*/LM75_*/+3.3V/P1V8_*/VCC_*/sysfan*/MAC_* fmlHwSensorEntValue=0~99/63.19/-1/0/1.8 fmlHwSensorEntAlarmStatus=0/0/0/1/-
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --warning 50 --critical 70
+mode cpu-load
+mode cpu-load --multiline
+mode memory-usage
+mode ha-status
+mode ha-status --multiline
+mode ha-role
+mode uptime
+
+[foundry] 1.3.6.1.4.1.1991.1.3.48.2.1 Brocade Communications Systems, Inc. ICX6450-24, IronWare Version 08.0.30
+scalar FOUNDRY-SN-AGENT-MIB snAgGblCpuUtil1SecAvg=0~100 snAgGblCpuUtil5SecAvg=0~100 snAgGblCpuUtil1MinAvg=0~100 snAgGblDynMemUtil=0~100/- snAgGblDynMemTotal=1000 snAgGblDynMemFree=500 snChasActualTemperature=20~150/- snChasWarningTemperature=120 snChasShutdownTemperature=140
+table FOUNDRY-SN-AGENT-MIB snChasPwrSupplyTable 1,2 snChasPwrSupplyIndex=* snChasPwrSupplyDescription=Power_supply_*/Power_supply_*_not_present snChasPwrSupplyOperStatus=2/2/3/1
+table FOUNDRY-SN-AGENT-MIB snChasFanTable {1~3} snChasFanIndex=* snChasFanDescription=Fan_*/- snChasFanOperStatus=2/2/2/3/1
+table FOUNDRY-SN-AGENT-MIB snAgentTempTable 1.{1~3},2.1 snAgentTempSensorDescr=sensor_* snAgentTempValue=0~150/0
+table FOUNDRY-SN-AGENT-MIB snAgentBrdTable 1,2 snAgentBrdMainBrdDescription=board_*
+table FOUNDRY-SN-AGENT-MIB snAgentCpuUtilTable 1.1.1,1.1.5,1.1.60,1.1.300,2.1.60,2.1.300 snAgentCpuUtilSlotNum=1/2 snAgentCpuUtilCpuId=1 snAgentCpuUtilInterval=* snAgentCpuUtilValue=0~10000/0~100 snAgentCpuUtilPercent=0~100 snAgentCpuUtil100thPercent=-/0~10000
+drop FOUNDRY-SN-AGENT-MIB snAgentCpuUtilTable 2
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --multiline --lookback 60
+mode cpu-load --warning 70 --critical 80
+mode memory-usage
+mode memory-usage --multiline
+mode uptime
+
+[bigip4] 1.3.6.1.4.1.3375.1.1 BIG-IP 4
+table LOAD-BAL-SYSTEM-MIB poolTable {1~3} poolName=pool* poolActiveMemberCount=0/1/2/2 poolMemberQty=2/2/- poolMinActiveMembers=0
+table LOAD-BAL-SYSTEM-MIB poolMemberTable 1.1,1.2 poolMemberPoolName=pool1
+table LOAD-BAL-SYSTEM-MIB poolMemberTable 2.1,2.2 poolMemberPoolName=pool2
+mode pool-completeness
+mode pool-completeness --multiline
+mode pool-completeness --name pool2
+mode pool-connections --report short
+
+[velos] 1.3.6.1.4.1.12276.1.3.1.5 F5 VELOS-CX410 : Linux 3.10.0 : System controller services version 1.6.0
+table F5-PLATFORM-STATS-MIB cpuProcessorStatsTable 5.99.116.114.108.1.1,5.99.116.114.108.2.1 index=ctrl-1/ctrl-2/blade-1
+table F5-PLATFORM-STATS-MIB cpuUtilizationStatsTable 5.99.116.114.108.1,5.99.116.114.108.2? cpuCurrent=0~100
+table F5-PLATFORM-STATS-MIB memoryStatsTable 5.99.116.114.108.1,5.99.116.114.108.2 memPercentageUsed=0~100
+table F5-PLATFORM-STATS-MIB temperatureStatsTable 5.99.116.114.108.1,5.99.116.114.108.2 tempCurrent=20~95
+table F5-PLATFORM-STATS-MIB diskInfoTable 5.99.116.114.108.1.2.110.49,5.99.116.114.108.2.2.110.49 diskName=nvme0n1
+table F5-PLATFORM-STATS-MIB diskUtilizationStatsTable 5.99.116.114.108.1.2.110.49,5.99.116.114.108.2.2.110.49? diskPercentageUsed=0~100
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --report short
+mode hardware-health --report short --subsystem disk_subsystem
+mode hardware-health --subsystem fan_subsystem
+mode cpu-load
+mode memory-usage
 mode uptime

@@ -19,6 +19,7 @@ const KEYS: PeerKeys = PeerKeys {
     since: "cbgpPeer2FsmEstablishedTime",
     error: "cbgpPeer2LastError",
     local: Some("cbgpPeer2LocalAddr"),
+    down: "stop",
 };
 
 pub fn bgp(cx: &mut Cx) {

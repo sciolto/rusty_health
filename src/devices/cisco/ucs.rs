@@ -1,11 +1,11 @@
 //! Unified Computing System and Firepower appliances
 use super::{env, ios};
 use crate::class;
-use crate::devices::{generic::no_such_mode, host};
+use crate::devices::generic::{no_such_mode, wanted_subsystems};
+use crate::devices::host;
 use crate::item::{nop, Class, Comp, Item, TABLEITEM};
 use crate::plugin::{perf, Cx};
 use crate::plugin::{CRITICAL, OK, WARNING};
-use crate::re;
 
 class!(SUB, "Subsystem");
 class!(CPUTEMP, "CpuEnvStat", nop, cputemp_check);
@@ -50,18 +50,7 @@ pub fn init(cx: &mut Cx) {
             ("localraidbatteries", "cucsStorageRaidBatteryTable", &BATTERY, "raid batteries"),
         ]),
     ];
-    let wanted: Option<Vec<String>> =
-        cx.opts.t("subsystem").map(|s| s.split(',').map(|x| re::trim(x).to_string()).collect());
-    if let Some(w) = &wanted {
-        let bad: Vec<&str> =
-            w.iter().filter(|w| !subsystems.iter().any(|s| s.0 == w.as_str())).map(|w| w.as_str()).collect();
-        if !bad.is_empty() {
-            let known: Vec<&str> = subsystems.iter().map(|s| s.0).collect();
-            let s = if bad.len() == 1 { "" } else { "s" };
-            let t = format!("unknown subsystem{s} {}, implemented subsystems are: {}", bad.join(", "), known.join(", "));
-            cx.exit(3, &t);
-        }
-    }
+    let wanted = wanted_subsystems(cx, &subsystems.each_ref().map(|s| s.0));
     let mut summary = vec![];
     let mut all = vec![];
     for (name, mib, lists) in subsystems {

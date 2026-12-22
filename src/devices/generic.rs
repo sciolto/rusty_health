@@ -1,5 +1,5 @@
 //! Find out what kind of device it is, and the modes which every device has.
-use super::{arista, brocade, cisco, f5, fortinet, host, ifmib, peers, routing};
+use super::{arista, brocade, cisco, f5, fortinet, foundry, host, ifmib, peers, routing};
 use crate::item::Item;
 use crate::mib;
 use crate::plugin::{self, out, perf, Cx, CRITICAL, OK};
@@ -17,6 +17,7 @@ pub enum Kind {
     Cisco,
     F5,
     Fortinet,
+    Foundry,
     HostResources,
     Ucd,
     Linux,
@@ -84,7 +85,7 @@ fn find(cx: &mut Cx) -> Kind {
     } else if n(r"DS_4100|Connectrix DS_4900B|EMC\s*DS.*4700M|EMC\s*DS-24M2") {
         return Brocade;
     } else if n("Brocade.*IronWare") {
-        return Other("Foundry", HW);
+        return Foundry;
     } else if n("Brocade|Fibre Channel Switch") {
         return Brocade;
     } else if n("(Pulse Secure.*LLC|Ivanti.*Secure)") {
@@ -129,7 +130,7 @@ fn find(cx: &mut Cx) -> Kind {
     } else if n(r"Blue\s*Coat") {
         return Other("Blue Coat", HW);
     } else if n("Foundry|IronWare") {
-        return Other("Foundry", HW);
+        return Foundry;
     } else if name == "generic_hostresources" {
         return HostResources;
     } else if name == "generic_ucd" {
@@ -192,6 +193,7 @@ pub fn init(cx: &mut Cx, kind: Kind) {
         Cisco => cisco::init(cx),
         F5 => f5::init(cx),
         Fortinet => fortinet::init(cx),
+        Foundry => foundry::init(cx),
         HostResources => host::hostresources(cx),
         Ucd => host::ucdmib(cx),
         Linux => host::linux(cx),
@@ -262,6 +264,18 @@ fn base(cx: &mut Cx) {
     } else {
         not_implemented(cx)
     }
+}
+
+/// --subsystem, None if everything should be checked
+pub fn wanted_subsystems(cx: &Cx, known: &[&str]) -> Option<Vec<String>> {
+    let w: Vec<String> = cx.opts.t("subsystem")?.split(',').map(|x| re::trim(x).to_string()).collect();
+    let bad: Vec<&str> = w.iter().map(|w| w.as_str()).filter(|w| !known.contains(w)).collect();
+    if !bad.is_empty() {
+        let s = if bad.len() == 1 { "" } else { "s" };
+        let t = format!("unknown subsystem{s} {}, implemented subsystems are: {}", bad.join(", "), known.join(", "));
+        cx.exit(3, &t);
+    }
+    Some(w)
 }
 
 pub fn not_ported(cx: &Cx, vendor: &str) -> ! {

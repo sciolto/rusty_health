@@ -1,5 +1,5 @@
 //! Brocade fibre channel switches with FabOS
-use super::generic::{no_such_mode, not_ported};
+use super::generic::{no_such_mode, not_implemented};
 use crate::class;
 use crate::item::{nop, Comp, Item, TABLEITEM};
 use crate::plugin::{perf, Cx};
@@ -23,8 +23,10 @@ pub fn init(cx: &mut Cx) {
         .iter()
         .any(|i| i.re("entPhysicalDescr", "Brocade"))
         || old_firmware(cx);
-    if !fabos && (is(r"EMC\s*DS.*4700M|EMC\s*DS-24M2") || !is("FabOS") && is("ICX6|FastIron")) {
-        not_ported(cx, "Brocade");
+    if !fabos && is(r"EMC\s*DS.*4700M|EMC\s*DS-24M2") {
+        meos(cx);
+    } else if !fabos && !is("FabOS") && is("ICX6|FastIron") {
+        super::foundry::init(cx);
     } else if !fabos && !is("FabOS") && !cx.implements(M) {
         no_such_mode(cx);
     } else if cx.m("device::hardware::health") {
@@ -39,7 +41,21 @@ pub fn init(cx: &mut Cx) {
     } else if cx.m("device::hardware::memory") {
         usage(cx, "memory", "swMemUsage", ["swMemUsageLimit1", "swMemUsageLimit3"]);
     } else if cx.m("device::interfaces") {
-        not_ported(cx, "Brocade");
+        cx.class = "FabOS";
+        super::ifmib::run(cx);
+    } else {
+        no_such_mode(cx);
+    }
+}
+
+fn meos(cx: &mut Cx) {
+    if cx.m("device::hardware::health") {
+        // the original dies here
+        not_implemented(cx);
+    } else if cx.m("device::hardware::load") {
+        super::host::ucd_cpu(cx);
+    } else if cx.m("device::hardware::memory") {
+        super::host::ucd_mem(cx);
     } else {
         no_such_mode(cx);
     }

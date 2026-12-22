@@ -83,6 +83,15 @@ fn secure_check(i: &mut Item, cx: &mut Cx) {
 
 pub fn err_disabled(cx: &mut Cx) {
     let st = cx.tab("CISCO-ERR-DISABLE-MIB", "cErrDisableIfStatusTable", &TABLEITEM);
+    disabled(cx, st, "cErrDisableIfStatusCause", true);
+}
+pub fn arista_err_disabled(cx: &mut Cx) {
+    let reason = "aristaIfErrDisabledReason";
+    let mut st = cx.tab_r("ARISTA-IF-MIB", "aristaIfTable", &TABLEITEM, &[reason]);
+    st.retain(|i| i.t(reason));
+    disabled(cx, st, reason, false);
+}
+fn disabled(cx: &mut Cx, st: Vec<Item>, cause: &str, vlan: bool) {
     if st.is_empty() {
         cx.ok("no disabled interfaces on this device");
         return;
@@ -92,14 +101,17 @@ pub fn err_disabled(cx: &mut Cx) {
         i.class = &DISABLED;
         let index = i.flat();
         for s in st.iter().filter(|s| s.i(0) == index) {
-            i.set("_vlan", s.i(1));
-            i.set("_cause", s.get("cErrDisableIfStatusCause").clone());
+            if vlan {
+                i.set("_vlan", s.i(1));
+            }
+            i.set("_cause", s.get(cause).clone());
             i.check(cx);
         }
     }
 }
 fn disabled_check(i: &mut Item, cx: &mut Cx) {
-    let t = format!("{}/vlan {} is disabled, reason: {}", full_descr(i), i.d("_vlan"), i.s("_cause"));
+    let vlan = if i.has("_vlan") { format!("/vlan {}", i.d("_vlan")) } else { String::new() };
+    let t = format!("{}{vlan} is disabled, reason: {}", full_descr(i), i.s("_cause"));
     i.msg(cx, CRITICAL, t);
 }
 
