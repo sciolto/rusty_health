@@ -425,3 +425,90 @@ mode hsrp-state --role standby
 mode hsrp-state --name 1:10
 mode hsrp-failover
 mode list-hsrp-groups
+
+[nodescr] 1.3.6.1.4.1.99999.9 -
+mode uptime
+mode uptime --report short
+mode uptime --multiline
+
+[arista] 1.3.6.1.4.1.30065.1.3011.7050.3741.3.48.3328 Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8
+table ENTITY-MIB entPhysicalTable 1,100100000,100210000,100211000,100220000?,100710000,100720000?,100601110,100601120,{100701~100704},300 entPhysicalClass=3/7/7/6/6/6/8/8/8/8/9/10/5 entPhysicalDescr=Part_*/Temp_sensor_*/PowerSupply* entPhysicalName=n*
+table ENTITY-SENSOR-MIB entPhySensorTable 100601110,100601120,{100701~100704} entPhySensorType=8/10 entPhySensorScale=9 entPhySensorPrecision=1/0/2 entPhySensorValue=0~900/1000000000/-1000000000/0 entPhySensorOperStatus=1/1/2/3 entPhySensorUnitsDisplay=Celsius/RPM
+table ENTITY-STATE-MIB entStateTable 1,100100000,100210000,100211000,100220000,100710000,100720000,100601110,100601120,{100701~100704} entStateLastChanged=x:07E8021D050E1432 entStateAdmin=4/4/4/2/1/3 entStateOper=3/3/3/2/1/4 entStateUsage=2/3/3/4/1 entStateAlarm=x:00 entStateStandby=4/4/1/2
+table ARISTA-ENTITY-SENSOR-MIB aristaEntSensorThresholdTable 100601110,100601120,{100701~100704} aristaEntSensorThresholdLowWarning=-1000000000/100/0 aristaEntSensorThresholdHighWarning=1000000000/700/655 aristaEntSensorThresholdLowCritical=-1000000000/50 aristaEntSensorThresholdHighCritical=1000000000/800/755 aristaEntSensorStatusDescr=ok/no_thresholds/ok
+table HOST-RESOURCES-MIB hrProcessorTable {1~4} hrProcessorLoad=0~99
+table HOST-RESOURCES-MIB hrStorageTable 1 hrStorageType=o:1.3.6.1.2.1.25.2.1.2 hrStorageDescr=RAM hrStorageAllocationUnits=1024 hrStorageSize=8000000 hrStorageUsed=3000000~7900000
+table HOST-RESOURCES-MIB hrStorageTable 2 hrStorageType=o:1.3.6.1.2.1.25.2.1.2 hrStorageDescr=RAM_(Buffers) hrStorageAllocationUnits=1024 hrStorageSize=8000000 hrStorageUsed=100~90000
+table HOST-RESOURCES-MIB hrStorageTable 3 hrStorageType=o:1.3.6.1.2.1.25.2.1.2 hrStorageDescr=RAM_(Cache) hrStorageAllocationUnits=1024 hrStorageSize=8000000 hrStorageUsed=100~2900000
+table HOST-RESOURCES-MIB hrStorageTable {4~7} hrStorageType=o:1.3.6.1.2.1.25.2.1.4/o:1.3.6.1.2.1.25.2.1.1 hrStorageDescr=Core/Log/Flash*/Other hrStorageAllocationUnits=4096 hrStorageSize=100000/0 hrStorageUsed=0~100000
+drop ENTITY-STATE-MIB entStateTable 2
+drop ARISTA-ENTITY-SENSOR-MIB aristaEntSensorThresholdTable 2
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --mitigation ok
+mode hardware-health --lookback 100
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode memory-usage --multiline
+mode uptime
+
+[fortigate] 1.3.6.1.4.1.12356.101.1.641 Site one
+scalar FORTINET-CORE-MIB fnSysSerial=FGT60F0001
+scalar FORTINET-FORTIGATE-MIB fgSysCpuUsage=0~100 fgSysMemUsage=0~100 fgSysDiskUsage=0~30000 fgSysDiskCapacity=30000/0 fgSysSesCount=0~60000 fgHaSystemMode=1/2/3/3 fgVpnTunnelUpCount=2 fgHaGroupName=g
+table FORTINET-FORTIGATE-MIB fgHwSensorTable {1~12} fgHwSensorEntIndex=* fgHwSensorEntName=Fan_*/CPU_ON-DIE_Temperature/B50182_Temperature/PS1_Status/PSU_*/TD*/DTS*/LM75_*/+3.3V/P1V8_*/VCC_*/sysfan*/MAC_* fgHwSensorEntValue=0~99/63.19/57.17/-1/0/1.8 fgHwSensorEntAlarmStatus=0/0/0/1/-
+table FORTINET-FORTIGATE-MIB fgHaStatsTable 1,2? fgHaStatsIndex=* fgHaStatsSerial=FGT60F000* fgHaStatsPrimarySerial=FGT60F0001/FGT60F0002 fgHaStatsSyncStatus=1/1/0
+table FORTINET-FORTIGATE-MIB fgVpnTunTable {1~3} fgVpnTunEntIndex=* fgVpnTunEntRemGwyIp=192.0.2.* fgVpnTunEntPhase2Name=p2-* fgVpnTunEntStatus=1/2/2
+drop FORTINET-FORTIGATE-MIB fgVpnTunTable 2
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode memory-usage --warning 80 --critical 100
+mode ha-role
+mode ha-role --multiline
+mode ha-role --role slave
+mode ha-role --role other
+mode ha-status
+mode ha-status --mitigation ok --warning 1:
+mode vpn-sessions
+mode vpn-status
+mode vpn-status --name 192.0.2.2
+mode uptime
+
+[bigip-ve] 1.3.6.1.4.1.3375.2.1.3.4.43 BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16
+scalar F5-BIGIP-SYSTEM-MIB sysProductVersion=17.1.0/21.1.0 sysStatTmTotalCycles=+1000000~9000000 sysStatTmIdleCycles=+100~900000 sysStatTmSleepCycles=+0~90000 sysStatMemoryTotal=8000000000 sysStatMemoryUsed=1000000000~7900000000 sysHostMemoryTotal=16000000000 sysHostMemoryUsed=1000000000~15900000000 sysChassisFanNumber=0 sysChassisPowerSupplyNumber=0
+table F5-BIGIP-SYSTEM-MIB sysPhysicalDiskTable 1,2 sysPhysicalDiskName=HD*
+table HOST-RESOURCES-MIB hrStorageTable {1~6} hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=/usr/part*/dev/shm/image*.iso/var hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table HOST-RESOURCES-MIB hrDeviceTable {1~3} hrDeviceStatus=2/2/2/3
+mode hardware-health
+mode hardware-health --multiline --warningx /usr_free_pct=0: --criticalx /usr_free_pct=0:
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode memory-usage --multiline
+mode uptime
+
+[bigip] 1.3.6.1.4.1.3375.2.1.3.4.20 Linux f5 2.6.32-431.56.1.el6.f5.x86_64 #1 SMP
+scalar F5-BIGIP-SYSTEM-MIB sysProductVersion=11.6.0 sysChassisFanNumber=4 sysChassisPowerSupplyNumber=2/0
+table F5-BIGIP-SYSTEM-MIB sysCpuTable 1,2 sysCpuIndex=* sysCpuTemperature=20~90 sysCpuFanSpeed=0~9000
+table F5-BIGIP-SYSTEM-MIB sysChassisFanTable {1~4} sysChassisFanIndex=* sysChassisFanSpeed=0~9000
+table F5-BIGIP-SYSTEM-MIB sysChassisTempTable 1,2 sysChassisTempIndex=* sysChassisTempTemperature=20~90
+table F5-BIGIP-SYSTEM-MIB sysChassisPowerSupplyTable 1,2 sysChassisPowerSupplyIndex=*
+table F5-BIGIP-SYSTEM-MIB sysPhysicalDiskTable 1,2 sysPhysicalDiskName=HD*
+mode hardware-health
+mode hardware-health --multiline
+
+[fabos] 1.3.6.1.4.1.1588.2.1.1.1 Fibre Channel Switch.
+scalar SW-MIB swFirmwareVersion=v9.1.1/v6.4.2 swCpuUsage=0~100 swCpuUsageLimit=0/0/75 swMemUsage=0~100 swMemUsageLimit1=0/0/50 swMemUsageLimit3=0/0/70 swFwFabricWatchLicense=1/2
+table SW-MIB swSensorTable {1~9} swSensorIndex=* swSensorType=1/1/2/3 swSensorInfo=SLOT_#0:_TEMP_#* swSensorValue=0~99 swSensorStatus=4/4/4/4/4/3/5/6/1/2
+drop SW-MIB swCpuUsage 2
+drop SW-MIB swMemUsage 2
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode memory-usage --multiline
+mode uptime

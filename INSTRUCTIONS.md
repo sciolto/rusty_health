@@ -48,6 +48,11 @@ checks.
    labels and structure must not.
 4. Check different devices: small and big ones, SNMP v3, other vendors.
 
+`tools/replay.sh` does this for a list of commands and hides the credentials in
+its output:
+
+    tools/replay.sh commands.txt ~/nwc_test/check_nwc_health_rs > result.txt
+
 If they differ, `-vvv` shows the details. A walk file makes the difference
 reproducible without the device. It contains data of your network, so do not
 publish it:

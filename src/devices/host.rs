@@ -151,13 +151,14 @@ fn ram_check(i: &mut Item, cx: &mut Cx) {
     cx.perf(perf(m, used).pct());
 }
 
-pub fn uptime_message(cx: &mut Cx, up: f64) {
+pub fn uptime_message(cx: &mut Cx, up: f64) -> Item {
     let mut me = Item::new(&SUB);
     me.info(cx, format!("device is up since {}", human(up)));
     cx.set_default_th("15:", "5:");
     let l = cx.check_default(up / 60.0);
     me.add(cx, l);
     cx.perf(perf("uptime", up / 60.0).places(0));
+    me
 }
 pub fn hr_uptime(cx: &mut Cx) {
     let up = timeticks(&cx.obj("HOST-RESOURCES-MIB", "hrSystemUptime").str());

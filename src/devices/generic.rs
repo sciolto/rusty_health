@@ -1,8 +1,8 @@
 //! Find out what kind of device it is, and the modes which every device has.
-use super::{cisco, host, ifmib, peers, routing};
+use super::{arista, brocade, cisco, f5, fortinet, host, ifmib, peers, routing};
 use crate::item::Item;
 use crate::mib;
-use crate::plugin::{self, out, perf, Cx, CRITICAL};
+use crate::plugin::{self, out, perf, Cx, CRITICAL, OK};
 use crate::re;
 use crate::snmpglue::Rows;
 use crate::value::{looks_like_number, str_num, Val};
@@ -12,7 +12,11 @@ use std::collections::{BTreeMap, BTreeSet};
 /// the things in standard MIBs.
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum Kind {
+    Arista,
+    Brocade,
     Cisco,
+    F5,
+    Fortinet,
     HostResources,
     Ucd,
     Linux,
@@ -78,11 +82,11 @@ fn find(cx: &mut Cx) -> Kind {
     } else if n("MES") {
         return Other("Eltex", HW);
     } else if n(r"DS_4100|Connectrix DS_4900B|EMC\s*DS.*4700M|EMC\s*DS-24M2") {
-        return Other("Brocade", ALL);
+        return Brocade;
     } else if n("Brocade.*IronWare") {
         return Other("Foundry", HW);
     } else if n("Brocade|Fibre Channel Switch") {
-        return Other("Brocade", ALL);
+        return Brocade;
     } else if n("(Pulse Secure.*LLC|Ivanti.*Secure)") {
         return Other("Pulse Secure", HW);
     } else if cx.implements("LCOS-SX-MIB") {
@@ -91,6 +95,12 @@ fn find(cx: &mut Cx) -> Kind {
         || cx.implements("JUNIPER-MIB")
         || cx.implements("NETSCREEN-PRODUCTS-MIB")
     {
+        let junos = n(r"srx|NetScreen|JunOS|Juniper.*MAG-(SM)?\d+");
+        if n("^(GS|FS)") && !junos && !cx.implements("JUNIPER-MIB") && !cx.implements("NETSCREEN-PRODUCTS-MIB") {
+            // Switches of other vendors. The original checks nothing at all
+            // and always says OK.
+            return Generic;
+        }
         return Other("Juniper", &[HARDWARE, BGP]);
     } else if n("DrayTek.*Vigor") {
         return Other("DrayTek", HW);
@@ -101,7 +111,7 @@ fn find(cx: &mut Cx) -> Kind {
     } else if n("SecureOS") {
         return Other("SecureOS", HW);
     } else if n("Linux.*((el6.f5.x86_64)|(el5.1.0.f5app)) .*") || ent("3375") || ent("12276.1.3.1") {
-        return Other("F5", HW);
+        return F5;
     } else if n("(H?H3C|HP Comware|HPE Comware)") {
         return Other("HH3C", HW);
     } else if n("Huawei") || ent("2011.2") {
@@ -130,7 +140,7 @@ fn find(cx: &mut Cx) -> Kind {
         || cx.implements("FORTINET-FORTIGATE-MIB")
         || cx.implements("FORTINET-FORTIMAIL-MIB")
     {
-        return Other("Fortinet", &[HARDWARE, "device::vrrp"]);
+        return Fortinet;
     } else if cx.implements("WLSX-SYSTEMEXT-MIB") {
         return Other("Aruba", HW);
     } else if re::is(r"^\.?1\.3\.6\.1\.4\.1\.13191\.1\.1\.", &so) || cx.implements("ONEACCESS-SYS-MIB") || n("^OneOS") {
@@ -138,11 +148,11 @@ fn find(cx: &mut Cx) -> Kind {
     } else if name == "ifmib" {
         return Generic;
     } else if cx.implements("SW-MIB") {
-        return Other("Brocade", ALL);
+        return Brocade;
     } else if cx.implements("VIPTELA-OPER-SYSTEM") || ent("9") {
         return Cisco;
     } else if re::is("Arista.*EOS.*", &name) {
-        return Other("Arista", &[HARDWARE, BGP]);
+        return Arista;
     } else if ent("272") {
         return Other("Bintec", HW);
     } else if cx.implements("STEELHEAD-MIB") || cx.implements("STEELHEAD-EX-MIB") {
@@ -177,7 +187,11 @@ fn find(cx: &mut Cx) -> Kind {
 
 pub fn init(cx: &mut Cx, kind: Kind) {
     match kind {
+        Arista => arista::init(cx),
+        Brocade => brocade::init(cx),
         Cisco => cisco::init(cx),
+        F5 => f5::init(cx),
+        Fortinet => fortinet::init(cx),
         HostResources => host::hostresources(cx),
         Ucd => host::ucdmib(cx),
         Linux => host::linux(cx),
@@ -191,8 +205,7 @@ pub fn init(cx: &mut Cx, kind: Kind) {
             if own.iter().any(|p| cx.m(p)) && !STANDARD[7..].iter().any(|p| cx.m(p))
                 || !STANDARD.iter().any(|p| cx.m(p))
             {
-                let m = cx.opts.get("mode").unwrap_or("").to_string();
-                cx.exit(3, &format!("Mode {m} is not yet ported for this type of device ({vendor})"));
+                not_ported(cx, vendor);
             }
             generic(cx)
         }
@@ -230,11 +243,12 @@ fn base(cx: &mut Cx) {
     if re::is("device::(bulk)*walk", &cx.mode) {
         walk(cx)
     } else if cx.m("device::uptime") {
-        host::uptime_message(cx, cx.uptime);
+        let mut up = host::uptime_message(cx, cx.uptime);
         if cx.opts.get("report") != Some("short") {
             let d = if cx.class.starts_with("Cisco") { cisco::pretty_sysdesc(cx) } else { None };
             let d = d.filter(|d| !d.is_empty()).unwrap_or(cx.productname.clone());
-            cx.ok(d);
+            // without a description the message is repeated, like in the original
+            up.msg(cx, OK, d);
         }
         cx.exit_now()
     } else if cx.m("device::snmpget") {
@@ -248,6 +262,11 @@ fn base(cx: &mut Cx) {
     } else {
         not_implemented(cx)
     }
+}
+
+pub fn not_ported(cx: &Cx, vendor: &str) -> ! {
+    let m = cx.opts.get("mode").unwrap_or("");
+    cx.exit(3, &format!("Mode {m} is not yet ported for this type of device ({vendor})"))
 }
 
 pub fn not_implemented(cx: &Cx) -> ! {

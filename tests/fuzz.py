@@ -1,7 +1,7 @@
 """Makes walks from tests/devices.txt: tables filled with random, but plausible
 values. The same seed always gives the same walk.
 
-  [name] sysObjectID sysDescr     a new device
+  [name] sysObjectID sysDescr     a new device, - is an empty description
   scalar MIB sym[=values] ...
   table MIB fooTable index,index [column=values] ...
   drop MIB fooTable n             the table exists only in every n-th seed
@@ -97,7 +97,7 @@ def devices():
         line = line.rstrip("\n")
         m = re.match(r"^\[([\w-]+)\] (\S+) (.*)$", line)
         if m:
-            l.append((m[1], m[2], m[3], [], []))
+            l.append((m[1], m[2], "" if m[3] == "-" else m[3], [], []))
         elif line.startswith("mode "):
             l[-1][4].append(line[5:])
         elif line.strip() and not line.startswith("#"):

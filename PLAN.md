@@ -27,8 +27,10 @@ Last comparison:
 
 | | Cases | Same | Perl died or timed out | Different |
 |---|---|---|---|---|
-| Walk files | 729 | 712 | 17 | 0 |
-| Network, SNMP v2c | 311 | 308 | 3 | 0 |
+| Walk files, milestone 1 | 729 | 712 | 17 | 0 |
+| Network, SNMP v2c, milestone 1 | 311 | 308 | 3 | 0 |
+| Walk files, new vendors | 220 | 220 | 0 | 0 |
+| Network, new vendors | 44 | 42 | 2 | 0 |
 
 "Same" includes 19 cases with another order of messages, which is random in Perl.
 
@@ -40,7 +42,11 @@ because the Perl module Crypt::DES was missing. AES-192 is not tested.
 
 Milestone 2, real devices:
 
-- [ ] Run both plugins side by side on a monitoring satellite, without changes in Icinga
+- [x] First run of both plugins side by side on a monitoring satellite, without changes in Icinga
+- [x] Fix uptime for devices without a description and for Brocade switches
+- [x] Arista, Fortigate, F5 BIG-IP and Brocade FabOS: hardware, CPU, memory
+- [ ] Second run with these fixes
+- [ ] Find out the version of the installed Perl plugin, its default timeout is 15 instead of 60 seconds
 - [ ] Compare SNMP v3 with the Perl plugin
 - [ ] Fix the differences, add an anonymized test case for each
 
@@ -59,6 +65,8 @@ Milestone 4, production:
 
 Later:
 
-- [ ] Other vendors, most used ones first (list needed)
+- [ ] Rest of the new vendors: Arista BGP and err-disabled ports, F5 load balancer, HA and config modes,
+      Fortigate VRRP, Fortimail, Brocade interfaces
+- [ ] Other vendors
 - [ ] Follow new upstream releases
 - [ ] Extensions (`my-*` modes), only if somebody needs them

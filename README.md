@@ -9,8 +9,8 @@ It is meant as a drop-in replacement for the Perl plugin: same options, mode
 names, messages, performance data and exit codes, but a single binary which does
 not need Perl or any modules. It follows version 12.18 (commit 3325035).
 
-**Status:** first milestone, tested with synthetic data only. Compare it with the
-Perl plugin on your own devices before you rely on it.
+**Status:** in test on real devices. Compare it with the Perl plugin on your own
+devices before you rely on it.
 
 * [INSTRUCTIONS.md](INSTRUCTIONS.md): build, use, compare with Perl, test
 * [PLAN.md](PLAN.md): what is done, what is next
@@ -31,6 +31,10 @@ Perl plugin on your own devices before you rely on it.
 | Routing | routes, ARP, BGP, OSPF v2/v3, VRRP, HSRP, EIGRP |
 | Servers | Linux (net-snmp), HOST-RESOURCES-MIB, UCD-SNMP-MIB, LM-SENSORS-MIB |
 | Cisco | IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, Viptela/SD-WAN, UCS, Firepower |
+| Arista | hardware, CPU, memory |
+| Fortinet | Fortigate: hardware, CPU, memory, HA, VPN |
+| F5 | BIG-IP: hardware, CPU, memory |
+| Brocade | FabOS: hardware, CPU, memory |
 
 Devices of other vendors are recognized, but only modes which use standard MIBs
 (interfaces, uptime, routing) work. The others end with UNKNOWN and "not yet
@@ -43,6 +47,10 @@ ported for this type of device".
 * Lists which are in random order in Perl have a fixed order.
 * `sdwan-session-availability` works. The Perl plugin always reports 0%, because
   CISCO-SDWAN-BFD-MIB is missing in its Makefile.
+* Switches whose description begins with FS or GS (for example FS.COM) are taken
+  for Juniper devices by the original. It then checks nothing and always says OK.
+  Here they are generic devices: uptime and interfaces work, other modes are
+  UNKNOWN.
 * `-V` prints an additional line with the version of the port.
 * `--mode walk` with both `--hostname` and `--snmpwalk` prints a command with
   working credentials.
@@ -61,7 +69,7 @@ of the failure rate in `vpn-sessions`.
 | `src/plugin.rs`, `src/item.rs` | thresholds, messages, performance data, state files |
 | `src/snmpglue.rs`, `src/mib.rs` | tables and values by MIB name |
 | `src/devices` | the checks, `generic.rs` recognizes the device |
-| `src/devices/cisco` | Cisco devices |
+| `src/devices/cisco` | Cisco devices, the other vendors have one file each |
 | `data/mibs` | MIB data of all vendors, exported from the Perl plugin, compiled into the binary |
 | `tests` | recorded results of the original, test data, comparison script |
 | `tools` | MIB export, builder for the Perl reference, simulator starter |

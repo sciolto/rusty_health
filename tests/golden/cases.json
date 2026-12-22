@@ -9058,5 +9058,1677 @@
   ],
   "order": true,
   "ok": true
+ },
+ {
+  "case": "nodescr-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "nodescr-1x3 --mode uptime --report short",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "nodescr-1x3 --mode uptime --multiline",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "nodescr-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "nodescr-2x3 --mode uptime --report short",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "nodescr-2x3 --mode uptime --multiline",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, device is up since 23d 23h 31m 12s | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, device is up since 23d 23h 36m 12s | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, device is up since 23d 23h 41m 12s | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode hardware-health --mitigation ok",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode hardware-health --lookback 100",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'Part 100211000_'=0;;;; 'Temp sensor 100220000_'=0;;;; 'Core_free_pct'=100%;0:;0:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Core_free_pct'=100%;0:;0:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu 0 is 31.00%, cpu 1 is 27.00%, cpu 2 is 28.00%, cpu 3 is 2.00% | 'cpu_0_usage'=31%;80;90;0;100 'cpu_1_usage'=27%;80;90;0;100 'cpu_2_usage'=28%;80;90;0;100 'cpu_3_usage'=2%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu 0 is 31.00%, cpu 1 is 27.00%, cpu 2 is 28.00%, cpu 3 is 23.00% | 'cpu_0_usage'=31%;80;90;0;100 'cpu_1_usage'=27%;80;90;0;100 'cpu_2_usage'=28%;80;90;0;100 'cpu_3_usage'=23%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu 0 is 55.00%, cpu 1 is 27.00%, cpu 2 is 28.00%, cpu 3 is 2.00% | 'cpu_0_usage'=55%;80;90;0;100 'cpu_1_usage'=27%;80;90;0;100 'cpu_2_usage'=28%;80;90;0;100 'cpu_3_usage'=2%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - cpu 0 is 31.00%\ncpu 1 is 27.00%\ncpu 2 is 28.00%\ncpu 3 is 2.00% | 'cpu_0_usage'=31%;70;90;0;100 'cpu_1_usage'=27%;70;90;0;100 'cpu_2_usage'=28%;70;90;0;100 'cpu_3_usage'=2%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu 0 is 31.00%\ncpu 1 is 27.00%\ncpu 2 is 28.00%\ncpu 3 is 23.00% | 'cpu_0_usage'=31%;70;90;0;100 'cpu_1_usage'=27%;70;90;0;100 'cpu_2_usage'=28%;70;90;0;100 'cpu_3_usage'=23%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu 0 is 55.00%\ncpu 1 is 27.00%\ncpu 2 is 28.00%\ncpu 3 is 2.00% | 'cpu_0_usage'=55%;70;90;0;100 'cpu_1_usage'=27%;70;90;0;100 'cpu_2_usage'=28%;70;90;0;100 'cpu_3_usage'=2%;70;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 62.12% | 'memory_usage'=62.12%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 49.67% | 'memory_usage'=49.67%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 50.98% | 'memory_usage'=50.98%;90;95;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "OK - memory usage is 62.12% | 'memory_usage'=62.12%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 49.67% | 'memory_usage'=49.67%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 50.98% | 'memory_usage'=50.98%;90;95;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), Part 100720000 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=79;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Part 100720000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=82.13%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=74.30;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=29.96%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=72;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=15.16%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled)\nPowerSupply100601110 is unknown (admin unlocked, oper disabled)\nPart 100702 is busy (admin shuttingDown, oper unknown)\nTemp sensor 100704 is active (admin unlocked, oper disabled)\nPart 100720000 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=79;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Part 100720000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=82.13%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled)\nPowerSupply100601110 is unknown (admin unlocked, oper disabled)\nPart 100702 is busy (admin shuttingDown, oper unknown)\nTemp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=74.30;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=29.96%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled)\nPowerSupply100601110 is unknown (admin unlocked, oper disabled)\nPart 100702 is busy (admin shuttingDown, oper unknown)\nTemp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=72;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=15.16%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode hardware-health --mitigation ok",
+  "expect": [
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), Part 100720000 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=79;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Part 100720000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=82.13%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=74.30;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=29.96%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=72;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=15.16%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode hardware-health --lookback 100",
+  "expect": [
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), Part 100720000 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=79;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Part 100720000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=82.13%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=74.30;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=73.21%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=29.96%;10:;5:;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - Temp sensor 100100000 is idle (admin unlocked, oper disabled), PowerSupply100601110 is unknown (admin unlocked, oper disabled), Part 100702 is busy (admin shuttingDown, oper unknown), Temp sensor 100704 is active (admin unlocked, oper disabled), PowerSupply100710000 is idle (admin unlocked, oper testing) | 'Part 1_'=0;;;; 'Part 100211000_'=0;;;; 'Temp sensor 100601120_RPM'=0;1:7;:8;; 'Part 100702_Celsius'=72;:70;5:75.5;; 'Temp sensor 100704_Celsius'=0;;50:755;; 'PowerSupply100710000_'=0;;;; 'Flash4_free_pct'=15.16%;10:;5:;0;100 'Flash5_free_pct'=14.64%;10:;5:;0;100 'Other_free_pct'=100%;0:;0:;0;100 'Flash7_free_pct'=38.85%;10:;5:;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu 0 is 72.00%, cpu 1 is 38.00%, cpu 2 is 70.00%, cpu 3 is 16.00% | 'cpu_0_usage'=72%;80;90;0;100 'cpu_1_usage'=38%;80;90;0;100 'cpu_2_usage'=70%;80;90;0;100 'cpu_3_usage'=16%;80;90;0;100\n",
+    0
+   ],
+   [
+    "WARNING - cpu 0 is 84.00%, cpu 2 is 84.00%, cpu 3 is 81.00%, cpu 1 is 38.00% | 'cpu_0_usage'=84%;80;90;0;100 'cpu_1_usage'=38%;80;90;0;100 'cpu_2_usage'=84%;80;90;0;100 'cpu_3_usage'=81%;80;90;0;100\n",
+    1
+   ],
+   [
+    "WARNING - cpu 0 is 82.00%, cpu 3 is 81.00%, cpu 1 is 38.00%, cpu 2 is 78.00% | 'cpu_0_usage'=82%;80;90;0;100 'cpu_1_usage'=38%;80;90;0;100 'cpu_2_usage'=78%;80;90;0;100 'cpu_3_usage'=81%;80;90;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "WARNING - cpu 0 is 72.00%, cpu 1 is 38.00%\ncpu 2 is 70.00%\ncpu 3 is 16.00% | 'cpu_0_usage'=72%;70;90;0;100 'cpu_1_usage'=38%;70;90;0;100 'cpu_2_usage'=70%;70;90;0;100 'cpu_3_usage'=16%;70;90;0;100\n",
+    1
+   ],
+   [
+    "WARNING - cpu 0 is 84.00%\ncpu 2 is 84.00%\ncpu 3 is 81.00%, cpu 1 is 38.00% | 'cpu_0_usage'=84%;70;90;0;100 'cpu_1_usage'=38%;70;90;0;100 'cpu_2_usage'=84%;70;90;0;100 'cpu_3_usage'=81%;70;90;0;100\n",
+    1
+   ],
+   [
+    "WARNING - cpu 0 is 82.00%\ncpu 2 is 78.00%\ncpu 3 is 81.00%, cpu 1 is 38.00% | 'cpu_0_usage'=82%;70;90;0;100 'cpu_1_usage'=38%;70;90;0;100 'cpu_2_usage'=78%;70;90;0;100 'cpu_3_usage'=81%;70;90;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 47.88% | 'memory_usage'=47.88%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 47.88% | 'memory_usage'=47.88%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 18.77% | 'memory_usage'=18.77%;90;95;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "OK - memory usage is 47.88% | 'memory_usage'=47.88%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 47.88% | 'memory_usage'=47.88%;90;95;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 18.77% | 'memory_usage'=18.77%;90;95;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "arista-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Arista Networks EOS version 4.28.3M running on an Arista Networks DCS-7050SX3-48YC8 | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - PS1 Status alarm status is true, Temp DTS7 alarm status is true, disk is 24.44% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=24.44%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PS1 Status alarm status is true, Temp DTS7 alarm status is true, disk is 95.24% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=95.24%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PS1 Status alarm status is true, Temp DTS7 alarm status is true, disk is 83.64% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=83.64%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - PS1 Status alarm status is true\nTemp DTS7 alarm status is true, disk is 24.44% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=24.44%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PS1 Status alarm status is true\nTemp DTS7 alarm status is true\ndisk is 95.24% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=95.24%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - PS1 Status alarm status is true\nTemp DTS7 alarm status is true, disk is 83.64% full | 'temp_DTS1'=57.17;;;; 'temp_DTS11'=67;;;; 'sensor_sysfan4'=30;;;; 'volt_VCC 6'=63.19;;;; 'temp_DTS7'=0;;;; 'temp_B50182 Temperature'=57.17;;;; 'temp_LM75 9'=63.19;;;; 'disk_usage'=83.64%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 53.00% | 'cpu_usage'=53%;70;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "CRITICAL - memory usage is 91.00% | 'memory_usage'=91%;80;90;0;100\n",
+    2
+   ],
+   [
+    "OK - memory usage is 28.00% | 'memory_usage'=28%;80;90;0;100\n",
+    0
+   ],
+   [
+    "CRITICAL - memory usage is 91.00% | 'memory_usage'=91%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode memory-usage --warning 80 --critical 100",
+  "expect": [
+   [
+    "WARNING - memory usage is 91.00% | 'memory_usage'=91%;80;100;0;100\n",
+    1
+   ],
+   [
+    "OK - memory usage is 28.00% | 'memory_usage'=28%;80;100;0;100\n",
+    0
+   ],
+   [
+    "WARNING - memory usage is 91.00% | 'memory_usage'=91%;80;100;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-role",
+  "expect": [
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 2 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-role --multiline",
+  "expect": [
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 2 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a slave node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-role --role slave",
+  "expect": [
+   [
+    "OK - this is a slave node in a activePassive setup, cluster has 2 nodes\n",
+    0
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a slave node in a activePassive setup\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a slave node in a activePassive setup\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-role --role other",
+  "expect": [
+   [
+    "UNKNOWN - role must be master or slave, cluster has 2 nodes\n",
+    3
+   ],
+   [
+    "WARNING - cluster has 1 nodes, role must be master or slave\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, role must be master or slave\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-status",
+  "expect": [
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 2 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode ha-status --mitigation ok --warning 1:",
+  "expect": [
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 2 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode vpn-sessions",
+  "expect": [
+   [
+    "CRITICAL - 51543 vpn sessions | 'vpn_session_count'=51543;25000;50000;;\n",
+    2
+   ],
+   [
+    "OK - 12620 vpn sessions | 'vpn_session_count'=12620;25000;50000;;\n",
+    0
+   ],
+   [
+    "CRITICAL - 51543 vpn sessions | 'vpn_session_count'=51543;25000;50000;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode vpn-status",
+  "expect": [
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ],
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ],
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode vpn-status --name 192.0.2.2",
+  "expect": [
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ],
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ],
+   [
+    "UNKNOWN - no tunnels found\n",
+    3
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Site one | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Site one | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Site one | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=58;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=20;;;; 'volt_P1V8 8'=23;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=58;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=69;;;; 'volt_P1V8 8'=75;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=67;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=69;;;; 'volt_P1V8 8'=4;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=58;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=20;;;; 'volt_P1V8 8'=23;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=58;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=69;;;; 'volt_P1V8 8'=75;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - Fan 4 alarm status is true | 'temp_CPU ON-DIE Temperature'=67;;;; 'temp_TD10'=0;;;; 'temp_TD2'=63.19;;;; 'rpm_Fan 3'=0;;;; 'rpm_Fan 4'=57.17;;;; 'temp_B50182 Temperature'=69;;;; 'volt_P1V8 8'=4;;;; 'temp_B50182 Temperature'=0;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu usage is 57.00% | 'cpu_usage'=57%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 7.00% | 'cpu_usage'=7%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 64.00% | 'cpu_usage'=64%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - cpu usage is 57.00% | 'cpu_usage'=57%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 7.00% | 'cpu_usage'=7%;70;90;0;100\n",
+    0
+   ],
+   [
+    "OK - cpu usage is 64.00% | 'cpu_usage'=64%;70;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 17.00% | 'memory_usage'=17%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 17.00% | 'memory_usage'=17%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 22.00% | 'memory_usage'=22%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode memory-usage --warning 80 --critical 100",
+  "expect": [
+   [
+    "OK - memory usage is 17.00% | 'memory_usage'=17%;80;100;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 17.00% | 'memory_usage'=17%;80;100;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 22.00% | 'memory_usage'=22%;80;100;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-role",
+  "expect": [
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-role --multiline",
+  "expect": [
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, this is a master node in a activePassive setup\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-role --role slave",
+  "expect": [
+   [
+    "CRITICAL - this is a master node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a master node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - this is a master node in a activePassive setup, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-role --role other",
+  "expect": [
+   [
+    "WARNING - cluster has 1 nodes, role must be master or slave\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, role must be master or slave\n",
+    1
+   ],
+   [
+    "WARNING - cluster has 1 nodes, role must be master or slave\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-status",
+  "expect": [
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode ha-status --mitigation ok --warning 1:",
+  "expect": [
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ],
+   [
+    "CRITICAL - ha sync status is unsynchronized, cluster has 1 nodes\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode vpn-sessions",
+  "expect": [
+   [
+    "OK - 24697 vpn sessions | 'vpn_session_count'=24697;25000;50000;;\n",
+    0
+   ],
+   [
+    "OK - 24697 vpn sessions | 'vpn_session_count'=24697;25000;50000;;\n",
+    0
+   ],
+   [
+    "OK - 24697 vpn sessions | 'vpn_session_count'=24697;25000;50000;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode vpn-status",
+  "expect": [
+   [
+    "CRITICAL - tunnel to 192.0.2.1 (p2-1) is down, tunnel to 192.0.2.2 (p2-2) is up, tunnel to 192.0.2.3 (p2-3) is up\n",
+    2
+   ],
+   [
+    "CRITICAL - tunnel to 192.0.2.1 (p2-1) is down, tunnel to 192.0.2.2 (p2-2) is up, tunnel to 192.0.2.3 (p2-3) is up\n",
+    2
+   ],
+   [
+    "CRITICAL - tunnel to 192.0.2.1 (p2-1) is down, tunnel to 192.0.2.2 (p2-2) is up, tunnel to 192.0.2.3 (p2-3) is up\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode vpn-status --name 192.0.2.2",
+  "expect": [
+   [
+    "OK - tunnel to 192.0.2.2 (p2-2) is up\n",
+    0
+   ],
+   [
+    "OK - tunnel to 192.0.2.2 (p2-2) is up\n",
+    0
+   ],
+   [
+    "OK - tunnel to 192.0.2.2 (p2-2) is up\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fortigate-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Site one | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Site one | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Site one | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "WARNING - storage 23 (var) has 8.03% free space left, unknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=94.57%;10:;5:;0;100 'dev_free_pct'=98.13%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=8.03%;10:;5:;0;100\n",
+    1
+   ],
+   [
+    "WARNING - unknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=75.01%;10:;5:;0;100 'dev_free_pct'=27.11%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=38.21%;10:;5:;0;100\n",
+    1
+   ],
+   [
+    "WARNING - unknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=94.57%;10:;5:;0;100 'dev_free_pct'=98.13%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=27.72%;10:;5:;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode hardware-health --multiline --warningx /usr_free_pct=0: --criticalx /usr_free_pct=0:",
+  "expect": [
+   [
+    "WARNING - storage 23 (var) has 8.03% free space left\nunknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=94.57%;10:;5:;0;100 'dev_free_pct'=98.13%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=8.03%;10:;5:;0;100\n",
+    1
+   ],
+   [
+    "WARNING - unknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=75.01%;10:;5:;0;100 'dev_free_pct'=27.11%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=38.21%;10:;5:;0;100\n",
+    1
+   ],
+   [
+    "WARNING - unknown_100 (DeviceDescr-2) has status warning | 'dev_free_pct'=94.57%;10:;5:;0;100 'dev_free_pct'=98.13%;10:;5:;0;100 '_free_pct'=54.34%;10:;5:;0;100 'shm_free_pct'=84.57%;10:;5:;0;100 'usr_free_pct'=83.17%;10:;5:;0;100 'var_free_pct'=27.72%;10:;5:;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - tmm cpu usage is 0.00% | 'cpu_tmm_usage'=0%;80;90;0;100\n",
+    0
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 95.34% | 'cpu_tmm_usage'=95.34%;80;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 94.38% | 'cpu_tmm_usage'=94.38%;80;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - tmm cpu usage is 0.00% | 'cpu_tmm_usage'=0%;70;90;0;100\n",
+    0
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 95.34% | 'cpu_tmm_usage'=95.34%;70;90;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 94.38% | 'cpu_tmm_usage'=94.38%;70;90;0;100\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 48.44% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=48.44%;100;100;0;100\n",
+    1
+   ],
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 55.47% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=55.47%;100;100;0;100\n",
+    1
+   ],
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 55.47% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=55.47%;100;100;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 48.44% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=48.44%;100;100;0;100\n",
+    1
+   ],
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 55.47% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=55.47%;100;100;0;100\n",
+    1
+   ],
+   [
+    "WARNING - tmm memory usage is 87.08%, host memory usage is 55.47% | 'tmm_usage'=87.08%;80;90;0;100 'host_usage'=55.47%;100;100;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=11.54%;0:;0:;0;100 'image2.iso_free_pct'=22.57%;0:;0:;0;100 'dev_free_pct'=61.22%;10:;5:;0;100 'dev_free_pct'=13.06%;10:;5:;0;100 'var_free_pct'=37.44%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=77.18%;0:;0:;0;100 'image2.iso_free_pct'=24.37%;0:;0:;0;100 'dev_free_pct'=49.68%;10:;5:;0;100 'dev_free_pct'=69.33%;10:;5:;0;100 'var_free_pct'=37.44%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=15.97%;0:;0:;0;100 'image2.iso_free_pct'=24.37%;0:;0:;0;100 'dev_free_pct'=49.68%;10:;5:;0;100 'dev_free_pct'=15.06%;10:;5:;0;100 'var_free_pct'=64.22%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode hardware-health --multiline --warningx /usr_free_pct=0: --criticalx /usr_free_pct=0:",
+  "expect": [
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=11.54%;0:;0:;0;100 'image2.iso_free_pct'=22.57%;0:;0:;0;100 'dev_free_pct'=61.22%;10:;5:;0;100 'dev_free_pct'=13.06%;10:;5:;0;100 'var_free_pct'=37.44%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=77.18%;0:;0:;0;100 'image2.iso_free_pct'=24.37%;0:;0:;0;100 'dev_free_pct'=49.68%;10:;5:;0;100 'dev_free_pct'=69.33%;10:;5:;0;100 'var_free_pct'=37.44%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ],
+   [
+    "OK - environmental hardware working fine | 'image1.iso_free_pct'=15.97%;0:;0:;0;100 'image2.iso_free_pct'=24.37%;0:;0:;0;100 'dev_free_pct'=49.68%;10:;5:;0;100 'dev_free_pct'=15.06%;10:;5:;0;100 'var_free_pct'=64.22%;10:;5:;0;100 'shm_free_pct'=44.54%;10:;5:;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - tmm cpu usage is 0.00% | 'cpu_tmm_usage'=0%;80;90;0;100\n",
+    0
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 93.43% | 'cpu_tmm_usage'=93.43%;80;90;0;100\n",
+    2
+   ],
+   [
+    "OK - tmm cpu usage is 78.47% | 'cpu_tmm_usage'=78.47%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - tmm cpu usage is 0.00% | 'cpu_tmm_usage'=0%;70;90;0;100\n",
+    0
+   ],
+   [
+    "CRITICAL - tmm cpu usage is 93.43% | 'cpu_tmm_usage'=93.43%;70;90;0;100\n",
+    2
+   ],
+   [
+    "WARNING - tmm cpu usage is 78.47% | 'cpu_tmm_usage'=78.47%;70;90;0;100\n",
+    1
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - tmm memory usage is 64.68%, host memory usage is 15.30% | 'tmm_usage'=64.68%;80;90;0;100 'host_usage'=15.30%;100;100;0;100\n",
+    0
+   ],
+   [
+    "OK - tmm memory usage is 64.68%, host memory usage is 15.30% | 'tmm_usage'=64.68%;80;90;0;100 'host_usage'=15.30%;100;100;0;100\n",
+    0
+   ],
+   [
+    "OK - tmm memory usage is 27.61%, host memory usage is 50.40% | 'tmm_usage'=27.61%;80;90;0;100 'host_usage'=50.40%;100;100;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "OK - tmm memory usage is 64.68%\nhost memory usage is 15.30% | 'tmm_usage'=64.68%;80;90;0;100 'host_usage'=15.30%;100;100;0;100\n",
+    0
+   ],
+   [
+    "OK - tmm memory usage is 64.68%\nhost memory usage is 15.30% | 'tmm_usage'=64.68%;80;90;0;100 'host_usage'=15.30%;100;100;0;100\n",
+    0
+   ],
+   [
+    "OK - tmm memory usage is 27.61%\nhost memory usage is 50.40% | 'tmm_usage'=27.61%;80;90;0;100 'host_usage'=50.40%;100;100;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-ve-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, BIG-IP Virtual Edition : Linux 3.10.0-862.14.4.el7.ve.x86_64 : BIG-IP software release 17.1.0, build 0.0.16 | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - chassis fan 3 is bad (3878rpm), chassis fan 3 is bad (3878rpm) | 'temp_c1'=21;;;; 'fan_c1'=465;;;; 'temp_c2'=44;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=80;;;; 'temp_2'=64;;;; 'temp_c1'=21;;;; 'fan_c1'=465;;;; 'temp_c2'=44;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=80;;;; 'temp_2'=64;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (105rpm), chassis fan 3 is bad (3878rpm), chassis fan 2 is bad (105rpm), chassis fan 3 is bad (3878rpm) | 'temp_c1'=21;;;; 'fan_c1'=5307;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2428;;;; 'temp_1'=80;;;; 'temp_2'=30;;;; 'temp_c1'=21;;;; 'fan_c1'=5307;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2428;;;; 'temp_1'=80;;;; 'temp_2'=30;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (105rpm), chassis fan 3 is bad (3878rpm), chassis fan 2 is bad (105rpm), chassis fan 3 is bad (3878rpm) | 'temp_c1'=26;;;; 'fan_c1'=8058;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=29;;;; 'temp_2'=64;;;; 'temp_c1'=26;;;; 'fan_c1'=8058;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=29;;;; 'temp_2'=64;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - chassis fan 3 is bad (3878rpm)\nchassis fan 3 is bad (3878rpm) | 'temp_c1'=21;;;; 'fan_c1'=465;;;; 'temp_c2'=44;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=80;;;; 'temp_2'=64;;;; 'temp_c1'=21;;;; 'fan_c1'=465;;;; 'temp_c2'=44;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=80;;;; 'temp_2'=64;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (105rpm)\nchassis fan 3 is bad (3878rpm)\nchassis fan 2 is bad (105rpm)\nchassis fan 3 is bad (3878rpm) | 'temp_c1'=21;;;; 'fan_c1'=5307;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2428;;;; 'temp_1'=80;;;; 'temp_2'=30;;;; 'temp_c1'=21;;;; 'fan_c1'=5307;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2428;;;; 'temp_1'=80;;;; 'temp_2'=30;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (105rpm)\nchassis fan 3 is bad (3878rpm)\nchassis fan 2 is bad (105rpm)\nchassis fan 3 is bad (3878rpm) | 'temp_c1'=26;;;; 'fan_c1'=8058;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=29;;;; 'temp_2'=64;;;; 'temp_c1'=26;;;; 'fan_c1'=8058;;;; 'temp_c2'=76;;;; 'fan_c2'=1482;;;; 'fan_1'=181;;;; 'fan_2'=105;;;; 'fan_3'=3878;;;; 'fan_4'=2922;;;; 'temp_1'=29;;;; 'temp_2'=64;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - chassis powersupply 2 is bad, chassis powersupply 2 is bad | 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=3689;;;; 'fan_2'=8052;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=52;;;; 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=3689;;;; 'fan_2'=8052;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=52;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (8052rpm), chassis fan 3 is bad (4301rpm), chassis powersupply 2 is bad, chassis fan 2 is bad (8052rpm), chassis fan 3 is bad (4301rpm), chassis powersupply 2 is bad | 'temp_c1'=21;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=2689;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=4103;;;; 'temp_1'=83;;;; 'temp_2'=50;;;; 'temp_c1'=21;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=2689;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=4103;;;; 'temp_1'=83;;;; 'temp_2'=50;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 3 is bad (4301rpm), chassis powersupply 2 is bad, chassis fan 3 is bad (4301rpm), chassis powersupply 2 is bad | 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=23;;;; 'fan_c2'=8122;;;; 'fan_1'=5247;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=51;;;; 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=23;;;; 'fan_c2'=8122;;;; 'fan_1'=5247;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=51;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "bigip-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - chassis powersupply 2 is bad\nchassis powersupply 2 is bad | 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=3689;;;; 'fan_2'=8052;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=52;;;; 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=3689;;;; 'fan_2'=8052;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=52;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 2 is bad (8052rpm)\nchassis fan 3 is bad (4301rpm)\nchassis powersupply 2 is bad\nchassis fan 2 is bad (8052rpm)\nchassis fan 3 is bad (4301rpm)\nchassis powersupply 2 is bad | 'temp_c1'=21;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=2689;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=4103;;;; 'temp_1'=83;;;; 'temp_2'=50;;;; 'temp_c1'=21;;;; 'fan_c1'=4289;;;; 'temp_c2'=43;;;; 'fan_c2'=6431;;;; 'fan_1'=2689;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=4103;;;; 'temp_1'=83;;;; 'temp_2'=50;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - chassis fan 3 is bad (4301rpm)\nchassis powersupply 2 is bad\nchassis fan 3 is bad (4301rpm)\nchassis powersupply 2 is bad | 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=23;;;; 'fan_c2'=8122;;;; 'fan_1'=5247;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=51;;;; 'temp_c1'=39;;;; 'fan_c1'=4289;;;; 'temp_c2'=23;;;; 'fan_c2'=8122;;;; 'fan_1'=5247;;;; 'fan_2'=8052;;;; 'fan_3'=4301;;;; 'fan_4'=812;;;; 'temp_1'=83;;;; 'temp_2'=51;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown, temperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=39;;;; 'sensor_temperature_3'=67;;;; 'sensor_temperature_4'=32;;;; 'sensor_temperature_5'=70;;;; 'sensor_temperature_6'=31;;;; 'sensor_temperature_9'=68;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown, temperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=39;;;; 'sensor_temperature_3'=56;;;; 'sensor_temperature_4'=51;;;; 'sensor_temperature_5'=52;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_9'=34;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown, temperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=9;;;; 'sensor_temperature_3'=67;;;; 'sensor_temperature_4'=32;;;; 'sensor_temperature_5'=52;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_9'=34;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown\ntemperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=39;;;; 'sensor_temperature_3'=67;;;; 'sensor_temperature_4'=32;;;; 'sensor_temperature_5'=70;;;; 'sensor_temperature_6'=31;;;; 'sensor_temperature_9'=68;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown\ntemperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=39;;;; 'sensor_temperature_3'=56;;;; 'sensor_temperature_4'=51;;;; 'sensor_temperature_5'=52;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_9'=34;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 8 (SLOT #0: TEMP #8) is unknown\ntemperature sensor 9 (SLOT #0: TEMP #9) is below-min | 'sensor_temperature_1'=9;;;; 'sensor_temperature_3'=67;;;; 'sensor_temperature_4'=32;;;; 'sensor_temperature_5'=52;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_9'=34;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode cpu-load",
+  "expect": [
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - cpu usage is not implemented\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ],
+   [
+    "OK - memory usage is not implemented\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-1x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Fibre Channel Switch. | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Fibre Channel Switch. | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Fibre Channel Switch. | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode hardware-health",
+  "expect": [
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown, temperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=11;;;; 'sensor_temperature_5'=97;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_7'=93;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown, temperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=39;;;; 'sensor_temperature_5'=97;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_7'=93;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown, temperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=11;;;; 'sensor_temperature_5'=46;;;; 'sensor_temperature_6'=98;;;; 'sensor_temperature_7'=61;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode hardware-health --multiline",
+  "expect": [
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown\ntemperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=11;;;; 'sensor_temperature_5'=97;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_7'=93;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown\ntemperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=39;;;; 'sensor_temperature_5'=97;;;; 'sensor_temperature_6'=5;;;; 'sensor_temperature_7'=93;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ],
+   [
+    "CRITICAL - temperature sensor 1 (SLOT #0: TEMP #1) is unknown\ntemperature sensor 6 (SLOT #0: TEMP #6) is above-max | 'sensor_fan_2'=3;;;; 'sensor_temperature_3'=25;;;; 'sensor_temperature_4'=11;;;; 'sensor_temperature_5'=46;;;; 'sensor_temperature_6'=98;;;; 'sensor_temperature_7'=61;;;; 'sensor_temperature_8'=39;;;;\n",
+    2
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode cpu-load",
+  "expect": [
+   [
+    "CRITICAL - cpu usage is 81.00% | 'cpu_usage'=81%;75;75;0;100\n",
+    2
+   ],
+   [
+    "CRITICAL - cpu usage is 81.00% | 'cpu_usage'=81%;75;75;0;100\n",
+    2
+   ],
+   [
+    "OK - cpu usage is 12.00% | 'cpu_usage'=12%;75;75;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode cpu-load --multiline --warning 70 --critical 90",
+  "expect": [
+   [
+    "WARNING - cpu usage is 81.00% | 'cpu_usage'=81%;70;90;0;100\n",
+    1
+   ],
+   [
+    "WARNING - cpu usage is 81.00% | 'cpu_usage'=81%;70;90;0;100\n",
+    1
+   ],
+   [
+    "OK - cpu usage is 12.00% | 'cpu_usage'=12%;70;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode memory-usage",
+  "expect": [
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode memory-usage --multiline",
+  "expect": [
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ],
+   [
+    "OK - memory usage is 2.00% | 'memory_usage'=2%;80;90;0;100\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
+ },
+ {
+  "case": "fabos-2x3 --mode uptime",
+  "expect": [
+   [
+    "OK - device is up since 23d 23h 31m 12s, Fibre Channel Switch. | 'uptime'=34531;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 36m 12s, Fibre Channel Switch. | 'uptime'=34536;15:;5:;;\n",
+    0
+   ],
+   [
+    "OK - device is up since 23d 23h 41m 12s, Fibre Channel Switch. | 'uptime'=34541;15:;5:;;\n",
+    0
+   ]
+  ],
+  "order": true,
+  "ok": true
  }
 ]
