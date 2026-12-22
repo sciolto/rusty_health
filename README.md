@@ -9,8 +9,17 @@ It is meant as a drop-in replacement for the Perl plugin: same options, mode
 names, messages, performance data and exit codes, but a single binary which does
 not need Perl or any modules. It follows version 12.18 (commit 3325035).
 
-**Status:** in test on real devices. Compare it with the Perl plugin on your own
-devices before you rely on it.
+> [!WARNING]
+> **Unofficial and experimental.** This project is not affiliated with or endorsed
+> by ConSol Labs or Gerhard Lausser.
+>
+> * **Only some vendors are supported**, see [Supported devices](#supported-devices).
+> * It is in test on real devices. Compare it with the Perl plugin on your own
+>   devices before you rely on it. It comes without any warranty.
+> * Please report problems with this port here, **not** to the original project.
+>   Do not post SNMP walks, communities, passwords or host names.
+> * It has the same name as the original and prints the same first line with `-V`.
+>   The port prints a second line, which begins with "Rust port".
 
 * [INSTRUCTIONS.md](INSTRUCTIONS.md): build, use, compare with Perl, test
 * [PLAN.md](PLAN.md): what is done, what is next
@@ -22,23 +31,87 @@ devices before you rely on it.
 
 `--help` lists all options and modes.
 
-## What works
+## Supported devices
 
-| Area | Supported |
+Compared with version 12.18 of the Perl plugin. "Hardware, CPU, memory" are the
+modes `hardware-health`, `cpu-load` and `memory-usage`.
+
+A mode which is missing here ends with UNKNOWN and "not yet ported" or "not
+implemented for this type of device".
+
+### All devices
+
+These modes use standard MIBs. They also work for vendors which are not ported,
+except where the tables below say something else.
+
+| Area | Modes |
 |---|---|
 | SNMP | v1, v2c, v3 (MD5, SHA, SHA-2; DES, AES), walk files with `--snmpwalk` |
-| Interfaces | all `interface-*` modes, link aggregation |
-| Routing | routes, ARP, BGP, OSPF v2/v3, VRRP, HSRP, EIGRP |
-| Servers | Linux (net-snmp), HOST-RESOURCES-MIB, UCD-SNMP-MIB, LM-SENSORS-MIB |
-| Cisco | IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, Viptela/SD-WAN, UCS, Firepower |
-| Arista | hardware, CPU, memory |
-| Fortinet | Fortigate: hardware, CPU, memory, HA, VPN |
-| F5 | BIG-IP: hardware, CPU, memory |
-| Brocade | FabOS: hardware, CPU, memory |
+| Interfaces | all `interface-*` modes for IF-MIB, link aggregation |
+| Routing | routes, ARP, BGP, OSPF v2/v3, VRRP |
+| Other | `uptime`, `walk`, `supportedmibs` |
 
-Devices of other vendors are recognized, but only modes which use standard MIBs
-(interfaces, uptime, routing) work. The others end with UNKNOWN and "not yet
-ported for this type of device".
+### Ported vendors
+
+| Vendor | Works | In the Perl plugin, missing here |
+|---|---|---|
+| Cisco: IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, Viptela/SD-WAN, UCS, Firepower | everything the Perl plugin has for these devices: hardware, CPU, memory, HSRP, EIGRP, BGP, VPN, NAT, WLAN, SD-WAN, licenses, IP SLA, phones, HA ... | – |
+| Linux and other servers: net-snmp, HOST-RESOURCES-MIB, UCD-SNMP-MIB, LM-SENSORS-MIB | hardware, CPU, memory, disks, processes | – |
+| Local server (`--servertype`) | Linux: interfaces | Windows and Solaris |
+| Arista EOS | hardware, CPU, memory | Arista's own BGP check, HA, err-disabled ports |
+| Fortinet FortiGate | hardware, CPU, memory, HA, VPN | VRRP |
+| Fortinet FortiMail | standard modes only | hardware, CPU, memory, HA |
+| F5 BIG-IP | hardware, CPU, memory | HA, load balancer pools, wide IPs, virtual servers, `count-users`, `count-connections`, `check-config` |
+| F5 VELOS (F5OS) | standard modes only | hardware, CPU, memory |
+| Brocade Fabric OS | hardware, CPU, memory | interfaces |
+| Brocade MEOS | standard modes only | hardware, CPU, memory |
+
+### Vendors which are not ported
+
+These devices are recognized. The standard modes work, the ones in this table do
+not.
+
+| Vendor | Missing here |
+|---|---|
+| Aruba, ArubaOS | hardware, CPU, memory, access points, HA |
+| Aruba, wired (CX) | hardware, CPU, memory |
+| AudioCodes | hardware, CPU, memory, disks, HA, all `sbc-*` modes, `check-config` |
+| Avocent ACS 8000 | hardware, CPU, memory |
+| Barracuda | hardware, CPU, memory, HA, `fw-connections`, routes |
+| Bintec | hardware, CPU, memory |
+| Bluecat | hardware, CPU, memory, HA, `mngmt-status`, `process-status` |
+| Blue Coat ProxySG | hardware, CPU, memory, `security-status` |
+| Blue Coat ProxyAV | CPU, memory, `security-status`, licenses, connections |
+| Check Point | hardware, CPU, memory, HA, `fw-policy`, `fw-connections`, `svn-status`, `mngmt-status`, `vpn-status` |
+| Clavister | hardware, CPU, memory |
+| Cumulus Linux | hardware, CPU, memory |
+| Dell EMC OS10 | hardware, CPU, memory, BGP |
+| DrayTek Vigor | hardware, CPU, memory |
+| Edgecore SONiC | hardware, CPU, memory |
+| Eltex | hardware, CPU, HA |
+| Foundry, Brocade IronWare | hardware, CPU, memory, load balancer |
+| FRITZ!Box (UPnP) | everything, also interfaces and smart home |
+| HP ProCurve | hardware, CPU, memory |
+| HP Comware, H3C | hardware, CPU, memory |
+| Huawei | hardware, CPU, memory, access points, BGP, `interface-vlan-count-macs` |
+| Juniper: Junos, SRX, NetScreen, IVE | hardware, CPU, memory, BGP, HA, users |
+| Lancom | hardware, CPU, memory, interfaces |
+| Lantronix SLS | hardware |
+| Nortel | hardware, CPU, memory |
+| OneAccess OneOS | hardware, CPU, memory |
+| Palo Alto | hardware, CPU, memory, HA, `session-usage`, `security-status` |
+| Pulse Secure, Ivanti | hardware, CPU, memory, users |
+| QSC Audio | hardware, CPU, memory |
+| Riverbed SteelHead | hardware, CPU, memory, disks, processes, uptime |
+| SecureOS | hardware, CPU, memory |
+| Skyhigh Secure Web Gateway | hardware, CPU, memory |
+| TP-Link | CPU, memory |
+| Versa | hardware, CPU, memory, BGP |
+| Vormetric | hardware, CPU, memory |
+| ZPE Nodegrid | hardware, CPU, memory |
+
+Allied Telesyn and Netgear are not listed, because the Perl plugin has no working
+checks of its own for them either.
 
 ## Differences to the Perl plugin
 
