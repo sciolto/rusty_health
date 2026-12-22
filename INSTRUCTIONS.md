@@ -34,7 +34,8 @@ the previous run. They need two runs before the values mean anything.
 No change in Icinga or Nagios is necessary. Work as the user which runs the
 checks.
 
-1. Copy the static binary to a directory of its own.
+1. Clone this repository. `bin/check_nwc_health` is a static binary, nothing has to
+   be built. Below it is called `~/nwc_test/check_nwc_health_rs`.
 2. Run both plugins with the same options, but **give each one its own
    `--statefilesdir`**, also the Perl one. The default directory is
    `/var/tmp/check_nwc_health`, where your production checks keep their counters.
@@ -53,6 +54,12 @@ its output:
 
     tools/replay.sh commands.txt ~/nwc_test/check_nwc_health_rs > result.txt
 
+`tools/bench.py commands.txt BINARY` measures run time, CPU time and memory of both.
+
+The commands contain credentials, and the results host names. Keep them outside of
+the repository. `tools/find_secrets.py commands.txt` checks that none of these
+values is in any commit.
+
 If they differ, `-vvv` shows the details. A walk file makes the difference
 reproducible without the device. It contains data of your network, so do not
 publish it:
@@ -62,6 +69,13 @@ publish it:
 
 "Permission denied" for an executable file often means that the file system is
 mounted with `noexec`.
+
+## Release
+
+    tools/release.sh
+
+builds `bin/check_nwc_health` from the last commit. It needs the Rust target
+`x86_64-unknown-linux-musl`.
 
 ## Test
 

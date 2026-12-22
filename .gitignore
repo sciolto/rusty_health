@@ -8,3 +8,13 @@ __pycache__/
 /venv/
 # walks contain data of real networks
 /*.walk
+# captured commands and results of tools/*, they contain credentials and host names
+nwc_cmds*
+*cmds*.txt
+result*.txt
+optics.txt
+arista.txt
+bench.txt
+bench.csv
+st_perl/
+st_rust/

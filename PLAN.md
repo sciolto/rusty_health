@@ -42,24 +42,21 @@ because the Perl module Crypt::DES was missing. AES-192 is not tested.
 
 Milestone 2, real devices:
 
-- [x] First run of both plugins side by side on a monitoring satellite, without changes in Icinga
+- [x] Run both plugins side by side on real devices, without changes in the monitoring
 - [x] Fix uptime for devices without a description and for Brocade switches
 - [x] Arista, Fortigate, F5 BIG-IP and Brocade FabOS: hardware, CPU, memory
-- [x] Second run with these fixes: 112 commands, no unexplained difference. Arista could not be compared,
-      the installed Perl plugin cannot log in there
-- [x] Version of the installed Perl plugin: 12.4.0.3
-- [x] Arista returns plausible values on 14 switches, optical transceivers are fixed
+- [x] Second run with these fixes: no unexplained difference
+- [x] Fix the unit of Arista optical transceivers
+- [ ] Compare other SNMP v3 protocols with the Perl plugin on real devices
 - [ ] Compare the values of one Arista switch with its command line
-- [x] SNMP v3 with SHA and AES-128 compared with the Perl plugin, SHA-256 with AES-256 works on Arista
-- [ ] Compare other SNMP v3 protocols with the Perl plugin
-- [ ] Fix the differences, add an anonymized test case for each
+- [ ] Add an anonymized test case for each difference found
 
 ## Next
 
 Milestone 3, benchmark:
 
-- [ ] Script which runs both plugins on a list of devices and modes
-- [ ] Measure run time, CPU time, memory and number of SNMP packets
+- [x] Script which measures run time, CPU time and memory: `tools/bench.py`
+- [ ] Run it on real devices
 
 Milestone 4, production:
 
