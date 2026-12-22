@@ -51,6 +51,7 @@ Milestone 2, real devices:
 - [x] Fix the unit of Arista optical transceivers
 - [ ] Compare other SNMP v3 protocols with the Perl plugin on real devices
 - [ ] Compare the values of one Arista switch with its command line
+- [x] Script for tests on several monitoring servers: `tools/field_test.py`
 - [ ] Add an anonymized test case for each difference found
 
 ## Next

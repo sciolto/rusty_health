@@ -39,6 +39,24 @@ the previous run. They need two runs before the values mean anything.
 
 ## Try it next to the Perl plugin
 
+The easiest way is `tools/field_test.py`. Clone this repository on the server
+which runs the checks, and start it as the user which runs them, or as root:
+
+    tools/field_test.py            # about 20 minutes
+    tools/field_test.py --extra    # also modes which are not monitored
+
+It catches the running checks for 10 minutes and runs both plugins twice with a
+selection of them, for every type of device. The configuration of the monitoring
+and the state files of the production checks are not touched. The devices get
+additional SNMP requests, at most 4 at the same time.
+
+`~/nwc_field_test/report.txt` has a summary and the differences, without
+credentials, names and addresses of the devices. Names of interfaces, peers or
+disks may be left, so read it before you show it to somebody. `private.txt` is
+only for you. See `--help` for more options.
+
+To compare a single check by hand:
+
 No change in Icinga or Nagios is necessary. Work as the user which runs the
 checks.
 
@@ -68,7 +86,7 @@ The commands contain credentials, and the results host names. Keep them outside 
 the repository. `tools/find_secrets.py commands.txt` checks that none of these
 values is in any commit.
 
-If they differ, `-vvv` shows the details. A walk file makes the difference
+If they differ, `-vvvvvvvvvvv` (11 times) shows the details. Do not publish them. A walk file makes the difference
 reproducible without the device. It contains data of your network, so do not
 publish it:
 
