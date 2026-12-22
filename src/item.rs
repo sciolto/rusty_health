@@ -188,6 +188,14 @@ impl Item {
         self.add(cx, UNKNOWN)
     }
 
+    /// A percentage with its own thresholds: level and performance data
+    pub fn percent(&mut self, cx: &mut Cx, label: String, key: &str, warn: &str, crit: &str) {
+        cx.set_th(&label, warn, crit);
+        let l = cx.check_th(&label, self.n(key));
+        self.add(cx, l);
+        cx.perf(crate::plugin::perf(label, self.get(key).clone()).pct());
+    }
+
     pub fn finish(&mut self, cx: &mut Cx) {
         (self.class.finish)(self, cx)
     }

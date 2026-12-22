@@ -16,8 +16,7 @@ not need Perl or any modules. It follows version 12.18 (commit 3325035).
 > * **Only some vendors are supported**, see [Supported devices](#supported-devices).
 > * It is in test on real devices. Compare it with the Perl plugin on your own
 >   devices before you rely on it. It comes without any warranty.
-> * **The checks added in version 0.3.0 have not been tested on real devices yet**,
->   see [below](#not-yet-tested-on-real-devices).
+> * **The vendors added last have not been tested on real devices yet**, see [below](#not-yet-tested-on-real-devices).
 > * Please report problems with this port here, **not** to the original project.
 >   Do not post SNMP walks, communities, passwords or host names.
 > * It has the same name as the original and prints the same first line with `-V`.
@@ -51,13 +50,19 @@ because they use standard MIBs. Exceptions are in the last column.
 | **Cisco**: IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, SD-WAN (Viptela), UCS, Firepower | ✅ | ✅ | |
 | **Linux and other servers** over SNMP | ✅ | ✅ | |
 | **Arista** EOS | ✅ | ✅ | |
+| **Aruba** CX switches | ✅ | ✅ | |
+| **Aruba** wireless controllers (ArubaOS) | ✅ | ✅ | |
 | **Brocade** Fabric OS, MEOS | ✅ | ✅ | |
+| **Check Point**: Firewall-1, Gaia, VSX, management | ✅ | ✅ | |
 | **F5** BIG-IP, VELOS (F5OS) | ✅ | ✅ | |
 | **Fortinet** FortiGate, FortiMail | ✅ | ✅ | |
+| **HP Comware**, H3C | ✅ | ✅ | |
+| **HP ProCurve** | ✅ | ✅ | |
+| **Huawei**, CloudEngine | ✅ | ✅ | |
+| **Juniper**: Junos, SRX, NetScreen, IVE | ✅ | ✅ | |
+| **Palo Alto** | ✅ | ✅ | |
 | **Foundry**, Brocade IronWare | ✅ | 🟡 | load balancer |
 | Local server with `--servertype` | ✅ | 🟡 | Windows, Solaris |
-| Aruba (ArubaOS) | ✅ | ❌ | hardware, CPU, memory, access points, HA |
-| Aruba (wired, CX) | ✅ | ❌ | hardware, CPU, memory |
 | AudioCodes | ✅ | ❌ | hardware, CPU, memory, disks, HA, SBC, config |
 | Avocent ACS 8000 | ✅ | ❌ | hardware, CPU, memory |
 | Barracuda | ✅ | ❌ | hardware, CPU, memory, HA, firewall connections, routes |
@@ -65,7 +70,6 @@ because they use standard MIBs. Exceptions are in the last column.
 | Blue Coat ProxyAV | ✅ | ❌ | CPU, memory, security status, licenses, connections |
 | Blue Coat ProxySG | ✅ | ❌ | hardware, CPU, memory, security status |
 | Bluecat | ✅ | ❌ | hardware, CPU, memory, HA, management, processes |
-| Check Point | ✅ | ❌ | hardware, CPU, memory, HA, firewall policy and connections, SVN, management, VPN |
 | Clavister | ✅ | ❌ | hardware, CPU, memory |
 | Cumulus Linux | ✅ | ❌ | hardware, CPU, memory |
 | Dell EMC OS10 | ✅ | ❌ | hardware, CPU, memory, BGP |
@@ -73,15 +77,10 @@ because they use standard MIBs. Exceptions are in the last column.
 | Edgecore SONiC | ✅ | ❌ | hardware, CPU, memory |
 | Eltex | ✅ | ❌ | hardware, CPU, HA |
 | FRITZ!Box (UPnP) | ✅ | ❌ | everything |
-| HP Comware, H3C | ✅ | ❌ | hardware, CPU, memory |
-| HP ProCurve | ✅ | ❌ | hardware, CPU, memory |
-| Huawei | ✅ | ❌ | hardware, CPU, memory, access points, BGP, MAC addresses per VLAN |
-| Juniper: Junos, SRX, NetScreen, IVE | ✅ | ❌ | hardware, CPU, memory, BGP, HA, users |
 | Lancom | ✅ | ❌ | hardware, CPU, memory, interfaces |
 | Lantronix SLS | ✅ | ❌ | hardware |
 | Nortel | ✅ | ❌ | hardware, CPU, memory |
 | OneAccess OneOS | ✅ | ❌ | hardware, CPU, memory |
-| Palo Alto | ✅ | ❌ | hardware, CPU, memory, HA, sessions, security status |
 | Pulse Secure, Ivanti | ✅ | ❌ | hardware, CPU, memory, users |
 | QSC Audio | ✅ | ❌ | hardware, CPU, memory |
 | Riverbed SteelHead | ✅ | ❌ | hardware, CPU, memory, disks, processes, uptime |
@@ -105,8 +104,7 @@ are supported.
 
 ### Not yet tested on real devices
 
-These checks are new in version 0.3.0. They were only compared with the Perl
-plugin on synthetic data. Compare them with the Perl plugin on your own devices
+These checks were only compared with the Perl plugin on synthetic data. Compare them with the Perl plugin on your own devices
 first, and please report differences.
 
 * Arista: BGP, err-disabled ports
@@ -116,6 +114,8 @@ first, and please report differences.
 * F5 VELOS (F5OS): everything
 * Fortinet: FortiGate VRRP, everything of FortiMail
 * Foundry, Brocade IronWare: everything
+* Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba:
+  everything
 
 ## Benchmark
 
@@ -154,6 +154,12 @@ with both plugins were left out. Measure it yourself with `tools/bench.py`, see
   * F5 pools of BIG-IP 4 report too few active members.
   * F5 `ha-status`, Arista `ha-status` and `ha-role`, and `hardware-health` of
     Brocade MEOS are "not implemented" here. For F5 use `ha-role`.
+* Aruba CX stacks: CPU and memory of the members are checked. The original looks
+  for a table which does not exist, checks nothing and always says OK.
+* Aruba wireless controllers without alarm statistics and Juniper devices with a
+  redundant power system: `hardware-health` works. The original stops with an error.
+* Check Point VSX without virtual systems: `fw-connections` reports 0 connections,
+  the original an empty value.
 * Switches whose description begins with FS or GS (for example FS.COM) are taken
   for Juniper devices by the original. It then checks nothing and always says OK.
   Here they are generic devices: uptime and interfaces work, other modes are

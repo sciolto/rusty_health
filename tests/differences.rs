@@ -35,3 +35,21 @@ fn pools_of_new_bigip_versions() {
     assert_eq!(code, Some(0));
     assert!(text.starts_with("OK - pool /Common/web is enabled, avail state is green, active members: 2 of 2"), "{text}");
 }
+
+/// The original reads a table which does not exist and always says OK.
+#[test]
+fn members_of_an_aruba_cx_stack() {
+    let (code, text) = run("aruba-cx-stack", "cpu-load");
+    assert_eq!(code, Some(1));
+    assert_eq!(
+        text,
+        "WARNING - cpu 2 usage is 85.00, cpu 1 usage is 20.00 | 'cpu1_usage'=20%;80;90;0;100 'cpu2_usage'=85%;80;90;0;100"
+    );
+    let (code, text) = run("aruba-cx-stack", "memory-usage");
+    assert_eq!(code, Some(0));
+    assert_eq!(
+        text,
+        "OK - member 1 memory usage is 50.00, member 2 memory usage is 50.00 | \
+         'memory_1_usage'=50%;80;90;0;100 'memory_2_usage'=50%;80;90;0;100"
+    );
+}

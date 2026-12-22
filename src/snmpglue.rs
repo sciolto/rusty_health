@@ -154,9 +154,11 @@ impl Cx {
         }
     }
 
+    fn next(&mut self, oid: &str) -> Option<(String, String)> {
+        self.session.as_mut()?.request(GETNEXT, 0, 0, &[oid.to_string()]).ok()?.into_iter().next()
+    }
     pub fn raw_next(&mut self, oid: &str) -> Option<(String, String)> {
-        let s = self.session.as_mut()?;
-        let (o, v) = s.request(GETNEXT, 0, 0, &[oid.to_string()]).ok()?.into_iter().next()?;
+        let (o, v) = self.next(oid)?;
         if !no_such(&v) {
             self.raw.insert(o.clone(), Some(v.clone()));
         }
@@ -245,7 +247,9 @@ impl Cx {
         }
         let old = self.session.as_ref().unwrap().timeout;
         self.session.as_mut().unwrap().timeout = Duration::from_secs(10);
-        let r = self.raw_next(&check);
+        // The answer must not be kept: it would become an additional row if
+        // only some columns of its table are read later.
+        let r = self.next(&check);
         self.session.as_mut().unwrap().timeout = old;
         r.is_some_and(|(o, v)| v != "endOfMibView" && o != id && o.starts_with(&format!("{check}.")))
     }

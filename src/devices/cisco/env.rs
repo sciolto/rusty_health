@@ -374,6 +374,10 @@ class!(PTEMP, "Temperature", nop, psensor_check);
 class!(PPOWER, "Power", nop, psensor_check);
 
 pub fn entity_sensors(cx: &mut Cx) {
+    entity_sensors_without(cx, &[]);
+}
+/// skip: indices of entities which were already checked
+pub fn entity_sensors_without(cx: &mut Cx, skip: &[f64]) {
     let ents = cx.tab("ENTITY-MIB", "entPhysicalTable", &TABLEITEM);
     let mut l = cx.tab("ENTITY-SENSOR-MIB", "entPhySensorTable", &PSENSOR);
     if l.iter().any(|s| !ents.iter().any(|e| e.flat == s.flat)) {
@@ -397,8 +401,10 @@ pub fn entity_sensors(cx: &mut Cx) {
                 s.class = &PDUMBFAN;
             }
             s.set("entPhySensorEntityName", n);
+            s.set("entPhysicalIndex", s.flat());
         }
     }
+    l.retain(|i| !skip.contains(&i.n("entPhysicalIndex")));
     l.iter_mut().for_each(|i| i.check(cx));
     if cx.code() == OK {
         cx.ok("environmental hardware working fine");

@@ -1,5 +1,5 @@
 //! Find out what kind of device it is, and the modes which every device has.
-use super::{arista, brocade, cisco, f5, fortinet, foundry, host, ifmib, peers, routing};
+use super::{arista, brocade, checkpoint, cisco, f5, fortinet, foundry, host, hp, huawei, ifmib, juniper, paloalto, peers, routing};
 use crate::item::Item;
 use crate::mib;
 use crate::plugin::{self, out, perf, Cx, CRITICAL, OK};
@@ -13,15 +13,23 @@ use std::collections::{BTreeMap, BTreeSet};
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum Kind {
     Arista,
+    ArubaCx,
+    ArubaOs,
     Brocade,
+    CheckPoint,
     Cisco,
     F5,
     Fortinet,
     Foundry,
+    Hh3c,
+    Huawei,
+    Juniper,
     HostResources,
     Ucd,
     Linux,
     LinuxLocal,
+    PaloAlto,
+    Procurve,
     Generic,
     /// vendor, modes which have an own implementation in the original
     Other(&'static str, &'static [&'static str]),
@@ -102,29 +110,29 @@ fn find(cx: &mut Cx) -> Kind {
             // and always says OK.
             return Generic;
         }
-        return Other("Juniper", &[HARDWARE, BGP]);
+        return Juniper;
     } else if n("DrayTek.*Vigor") {
         return Other("DrayTek", HW);
     } else if cx.implements("NETGEAR-MIB") {
         return Other("Netgear", HW);
     } else if cx.implements("PAN-PRODUCTS-MIB") {
-        return Other("Palo Alto", HW);
+        return PaloAlto;
     } else if n("SecureOS") {
         return Other("SecureOS", HW);
     } else if n("Linux.*((el6.f5.x86_64)|(el5.1.0.f5app)) .*") || ent("3375") || ent("12276.1.3.1") {
         return F5;
     } else if n("(H?H3C|HP Comware|HPE Comware)") {
-        return Other("HH3C", HW);
+        return Hh3c;
     } else if n("Huawei") || ent("2011.2") {
-        return Other("Huawei", &[HARDWARE, BGP, "device::interfaces::vlan"]);
+        return Huawei;
     } else if cx.implements("ARUBAWIRED-CHASSIS-MIB") {
-        return Other("Aruba", HW);
+        return ArubaCx;
     } else if cx.implements("DELLEMC-OS10-CHASSIS-MIB") {
         return Other("Dell OS10", &[HARDWARE, BGP]);
     } else if n("Procurve") || cx.implements("HP-ICF-CHASSIS") && cx.implements("NETSWITCH-MIB") {
-        return Other("HP Procurve", HW);
+        return Procurve;
     } else if n(r"((cpx86_64)|(Check\s*Point)|(IPSO)|(Linux.*\dcp) )") || cx.implements("CHECKPOINT-MIB") {
-        return Other("Check Point", HW);
+        return CheckPoint;
     } else if n("Clavister") {
         return Other("Clavister", HW);
     } else if n(r"Blue\s*Coat") {
@@ -143,7 +151,7 @@ fn find(cx: &mut Cx) -> Kind {
     {
         return Fortinet;
     } else if cx.implements("WLSX-SYSTEMEXT-MIB") {
-        return Other("Aruba", HW);
+        return ArubaOs;
     } else if re::is(r"^\.?1\.3\.6\.1\.4\.1\.13191\.1\.1\.", &so) || cx.implements("ONEACCESS-SYS-MIB") || n("^OneOS") {
         return Other("OneOS", HW);
     } else if name == "ifmib" {
@@ -183,7 +191,11 @@ fn find(cx: &mut Cx) -> Kind {
     } else if n("^Linux") {
         return Linux;
     }
-    Generic
+    match so.trim_start_matches('.') {
+        juniper::IVE => Juniper,
+        "1.3.6.1.4.1.244.1.11" => Other("Lantronix", HW),
+        _ => Generic,
+    }
 }
 
 pub fn init(cx: &mut Cx, kind: Kind) {
@@ -194,6 +206,14 @@ pub fn init(cx: &mut Cx, kind: Kind) {
         F5 => f5::init(cx),
         Fortinet => fortinet::init(cx),
         Foundry => foundry::init(cx),
+        CheckPoint => checkpoint::init(cx),
+        ArubaCx => hp::aruba_cx(cx),
+        ArubaOs => hp::aruba_os(cx),
+        Procurve => hp::procurve(cx),
+        Hh3c => huawei::hh3c(cx),
+        Huawei => huawei::init(cx),
+        Juniper => juniper::init(cx),
+        PaloAlto => paloalto::init(cx),
         HostResources => host::hostresources(cx),
         Ucd => host::ucdmib(cx),
         Linux => host::linux(cx),
@@ -247,7 +267,11 @@ fn base(cx: &mut Cx) {
     } else if cx.m("device::uptime") {
         let mut up = host::uptime_message(cx, cx.uptime);
         if cx.opts.get("report") != Some("short") {
-            let d = if cx.class.starts_with("Cisco") { cisco::pretty_sysdesc(cx) } else { None };
+            let d = match cx.class {
+                "PaloAlto" => Some(paloalto::pretty_sysdesc(cx)),
+                c if c.starts_with("Cisco") => cisco::pretty_sysdesc(cx),
+                _ => None,
+            };
             let d = d.filter(|d| !d.is_empty()).unwrap_or(cx.productname.clone());
             // without a description the message is repeated, like in the original
             up.msg(cx, OK, d);

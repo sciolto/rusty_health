@@ -16,6 +16,7 @@ class!(PROCESS, "Process", nop, process_check);
 class!(DISK, "Disk", nop, disk_check);
 class!(LMFAN, "Fan", nop, lmfan_check);
 class!(LMTEMP, "Temperature", lmtemp_finish, lmtemp_check);
+class!(CLOCK, "ClockSubsystem");
 class!(SUB, "Subsystem");
 
 // ---------------------------------------------------------------- HOST-RESOURCES-MIB
@@ -79,6 +80,7 @@ fn storage_finish(i: &mut Item, _: &mut Cx) {
     if let Some(c) = re::caps(r"(.*?),*\s+mounted on:\s+(.*)", &descr) {
         let dev = if c[1].starts_with("dev") { "devfs" } else { &c[1] };
         i.set("name", format!("{dev}_{}", c[2]));
+        i.set("device", dev);
     }
     let special = descr == "/dev"
         || descr.starts_with("devfs")
@@ -105,15 +107,41 @@ fn storage_check(i: &mut Item, cx: &mut Cx) {
     cx.perf(perf(m, free).pct());
 }
 
-pub fn hr_disks(cx: &mut Cx) {
+/// ignore: devices which are always full
+pub fn hr_disks(cx: &mut Cx, ignore: &str) {
     cx.maxrep = 1;
     let mut l =
         cx.tab_f("HOST-RESOURCES-MIB", "hrStorageTable", &STORAGE, &|i, _| i.is("hrStorageType", "hrStorageFixedDisk"));
     l.retain(|i| !i.t("bindmount"));
+    if !ignore.is_empty() {
+        l.iter_mut().for_each(|i| i.blacklisted = i.has("device") && i.re("device", ignore));
+    }
     Comp::new(&SUB).with("storages", l).run(cx);
 }
+/// Items for devices which show other values, too
+pub fn fixed_disks(cx: &mut Cx) -> Vec<Item> {
+    cx.tab_f("HOST-RESOURCES-MIB", "hrStorageTable", &STORAGE, &|i, _| i.is("hrStorageType", "hrStorageFixedDisk"))
+}
+
+pub fn clock(cx: &mut Cx) {
+    let mut me = Item::new(&CLOCK);
+    me.objs(cx, "HOST-RESOURCES-MIB", "hrSystemDate");
+    if me.is_blacklisted(cx) || !me.t("hrSystemDate") {
+        return;
+    }
+    let diff = me.n("hrSystemDate") - crate::plugin::now() as f64;
+    me.info(cx, format!("monitoring clock and device clock differ by {}s", d(diff)));
+    cx.set_th("clock_deviation", 60, 120);
+    let l = cx.check_th("clock_deviation", diff.abs());
+    me.add(cx, l);
+    cx.perf(perf("clock_deviation", diff));
+}
+
 pub fn hr_environmental(cx: &mut Cx) {
-    hr_disks(cx);
+    hr_environmental_x(cx, "");
+}
+pub fn hr_environmental_x(cx: &mut Cx, ignore: &str) {
+    hr_disks(cx, ignore);
     cx.maxrep = 1;
     let l = cx.tab("HOST-RESOURCES-MIB", "hrDeviceTable", &DEVICE);
     cx.maxrep = 25;

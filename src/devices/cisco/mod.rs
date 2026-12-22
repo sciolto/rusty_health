@@ -1,5 +1,5 @@
 //! Cisco devices
-mod env;
+pub mod env;
 mod ios;
 mod peers;
 mod sdwan;

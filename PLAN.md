@@ -27,12 +27,14 @@ Last comparison:
 
 | | Cases | Same | Perl died or timed out | Different |
 |---|---|---|---|---|
-| Walk files, milestone 1 | 729 | 712 | 17 | 0 |
-| Network, SNMP v2c, milestone 1 | 311 | 308 | 3 | 0 |
-| Walk files, new vendors | 220 | 220 | 0 | 0 |
-| Network, new vendors | 44 | 42 | 2 | 0 |
+| Walk files, all devices | 1864 | 1844 | 20 | 0 |
+| Network, SNMP v2c, all devices | 626 | 618 | 5 | 3 |
 
-"Same" includes 19 cases with another order of messages, which is random in Perl.
+"Same" includes cases with another order of messages, which is random in Perl.
+
+The 3 differences are `interface-errors` and `interface-health` of a synthetic
+Fabric OS switch: over the network the original loses the names and counters of
+two of five ports, the port shows all of them. The reason is not known yet.
 
 SNMP v1 was compared with Perl in 14 cases. SNMP v3 was only checked with a
 simulator (no authentication, MD5, SHA, SHA-256, SHA-512, DES, AES, AES-256),
@@ -69,7 +71,9 @@ Later:
 - [x] Arista BGP and err-disabled ports, FortiGate VRRP, FortiMail, Brocade interfaces and MEOS
 - [x] Foundry/IronWare without load balancer
 - [x] F5 load balancer, HA and config modes, F5 VELOS
-- [ ] Test the checks added in 0.3.0 on real devices
+- [x] Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba
+- [ ] Test the checks of all vendors added since 0.3.0 on real devices
+- [ ] Find out why Perl loses Fabric OS ports over the network
 - [ ] Foundry load balancer
 - [ ] Other vendors
 - [ ] Follow new upstream releases

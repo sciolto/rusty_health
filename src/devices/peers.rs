@@ -71,6 +71,27 @@ pub fn watch(cx: &mut Cx, names: Vec<String>, state: &str, what: &str, label: &s
     cx.perf(perf(label, n));
 }
 
+/// Compares the names of the access points with the ones of the last run.
+pub fn watch_access_points(cx: &mut Cx, names: Vec<String>) {
+    let mut me = Item::new(&SUB);
+    let n = names.len();
+    if cx.opts.t("lookback").is_none() {
+        cx.opts.set("lookback", Some("1800".into()));
+    }
+    let name = cx.obj_i("MIB-2-MIB", "sysName", "0").str();
+    me.set("apNameList", names);
+    me.set("numOfAPs", n);
+    me.valdiff_x(cx, &name, &["apNameList", "numOfAPs"], true, 0);
+    for (key, level, what) in [("found", WARNING, "new access points"), ("lost", CRITICAL, "access points missing")] {
+        let l: Vec<String> = me.get(&format!("delta_{key}_apNameList")).list().iter().map(|v| v.str()).collect();
+        if !l.is_empty() {
+            cx.add(level, format!("{} {what} ({})", l.len(), l.join(", ")));
+        }
+    }
+    cx.ok(format!("found {n} access points"));
+    cx.perf(perf("num_aps", n));
+}
+
 /// Virtual servers often have their address in the name.
 fn with_host(vip: &str) -> String {
     let host = re::caps(r"(\d+)[.\-_](\d+)[.\-_](\d+)[.\-_](\d+)", vip)

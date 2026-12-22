@@ -1,3 +1,4 @@
+pub mod checkpoint;
 pub mod cisco;
 pub mod arista;
 pub mod brocade;
@@ -6,6 +7,10 @@ pub mod fortinet;
 pub mod foundry;
 pub mod generic;
 pub mod host;
+pub mod hp;
+pub mod huawei;
 pub mod ifmib;
+pub mod juniper;
+pub mod paloalto;
 pub mod peers;
 pub mod routing;

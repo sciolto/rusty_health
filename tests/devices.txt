@@ -683,3 +683,308 @@ mode hardware-health --subsystem fan_subsystem
 mode cpu-load
 mode memory-usage
 mode uptime
+
+[checkpoint] 1.3.6.1.4.1.2620.1.6.123.1.49 Linux fw 3.10.0-957.21.3cpx86_64 #1 SMP x86_64
+scalar CHECKPOINT-MIB fwProduct=FireWall-1
+table CHECKPOINT-MIB tunnelTable 192.0.2.1.0,192.0.2.2.0,192.0.2.3.0? tunnelPeerIpAddr=- tunnelPeerObjName=-/peer1/peer2 tunnelState=3/3/131/129
+table CHECKPOINT-MIB permanentTunnelTable 198.51.100.1.0,198.51.100.2.0? permanentTunnelPeerIpAddr=- permanentTunnelPeerObjName=perm*/- permanentTunnelState=3/3/131/-
+drop CHECKPOINT-MIB tunnelTable 2
+drop CHECKPOINT-MIB permanentTunnelTable 2
+scalar CHECKPOINT-MIB osName=Gaia svnStatShortDescr=OK/OK/Problem svnStatLongDescr=SVN_text mgStatShortDescr=OK/-/Down/The_certificate_is_valid mgStatLongDescr=text fwModuleState=Installed/Installed/Installed/- fwPolicyName=Standard/Other fwNumConn=0~25000
+scalar CHECKPOINT-MIB procUsage=0~100 procNum=4 svnVersion=R81.20/R81.10/R81.20 memTotalReal64=8000000 memFreeReal64=0~7000000/0 diskPercent=0~100
+scalar CHECKPOINT-MIB haStarted=yes/yes/no haState=active/standby haStatShort=OK/OK/Problem haStatLong=long_text
+scalar HOST-RESOURCES-MIB hrSystemDate=2033-5-18,3:33:15.0,+0:0/2033-5-18,3:35:0.0,+0:0/2033-5-18,4:38:40.0,+1:0
+table CHECKPOINT-MIB haProblemTable 1,2? haProblemName=Synchronization/Filter haProblemStatus=OK/OK/problem
+table CHECKPOINT-MIB updatesInstalledTable 1,2? updatesInstalledName=Check_Point_R81_20_jumbo_hf_main_Bundle_T99_FULL.tgz/other updatesInstalledType=Wrapper
+table CHECKPOINT-MIB multiProcTable {1~4} multiProcIndex=* multiProcUsage=0~100
+table HOST-RESOURCES-MIB hrProcessorTable {1~4} hrProcessorLoad=0~100
+table HOST-RESOURCES-MIB hrStorageTable {1~3} hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=|/|var/|boot hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table CHECKPOINT-MIB multiDiskTable 1,2 multiDiskIndex=* multiDiskName=|/|var*/|boot multiDiskFreeTotalPercent=0~99
+table CHECKPOINT-MIB raidVolumeTable 1,2? raidVolumeID=* numOfDisksOnRaid=2
+table CHECKPOINT-MIB raidDiskTable 1,2 raidDiskIndex=* raidDiskVolumeID=1
+table CHECKPOINT-MIB tempertureSensorTable {1~3} tempertureSensorName=CPU* tempertureSensorValue=20~90/33.5 tempertureSensorUnit=degree tempertureSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB fanSpeedSensorTable {1~3} fanSpeedSensorName=Fan* fanSpeedSensorValue=0~9000 fanSpeedSensorUnit=rpm fanSpeedSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB voltageSensorTable {1~3} voltageSensorName=V* voltageSensorValue=1.05/12.1/0/N|A voltageSensorUnit=Volt voltageSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB powerSupplyTable {1~3} powerSupplyIndex=* powerSupplyStatus=Up/Up/Present/Down/Dummy/strange
+drop CHECKPOINT-MIB multiDiskTable 2
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --blacklist CLOCKSUBSYSTEM
+mode cpu-load
+mode cpu-load --multiline --warning 70 --critical 90
+mode memory-usage
+mode ha-role
+mode ha-role --role standby
+mode ha-role --mitigation ok
+mode ha-status
+mode ha-status --multiline
+mode fw-policy
+mode fw-policy --name Standard
+mode fw-connections
+mode fw-connections --warning 100 --critical 200
+mode svn-status
+mode mngmt-status
+mode vpn-status
+mode vpn-status --name peer2
+mode uptime
+
+[checkpoint-vsx] 1.3.6.1.4.1.2620.1.6.123.1.49 Linux fw 3.10.0-957.21.3cpx86_64 #1 SMP x86_64
+scalar CHECKPOINT-MIB vsxVsInstalled=2
+table CHECKPOINT-MIB vsxCountersTable 1.0,2.0 vsxCountersVSId=1/2 vsxCountersConnNum=0~25000
+table CHECKPOINT-MIB vsxStatusTable 1.0,2.0 vsxStatusVSId=1/2 vsxStatusVsName=vs1/vs2
+scalar CHECKPOINT-MIB osName=Gaia svnStatShortDescr=OK/OK/Problem svnStatLongDescr=SVN_text mgStatShortDescr=OK/-/Down/The_certificate_is_valid mgStatLongDescr=text fwModuleState=Installed/Installed/Installed/- fwPolicyName=Standard/Other fwNumConn=0~25000
+scalar CHECKPOINT-MIB procUsage=0~100 procNum=4 svnVersion=R81.20/R81.10/R81.20 memTotalReal64=8000000 memFreeReal64=0~7000000/0 diskPercent=0~100
+scalar CHECKPOINT-MIB haStarted=yes/yes/no haState=active/standby haStatShort=OK/OK/Problem haStatLong=long_text
+scalar HOST-RESOURCES-MIB hrSystemDate=2033-5-18,3:33:15.0,+0:0/2033-5-18,3:35:0.0,+0:0/2033-5-18,4:38:40.0,+1:0
+table CHECKPOINT-MIB haProblemTable 1,2? haProblemName=Synchronization/Filter haProblemStatus=OK/OK/problem
+table CHECKPOINT-MIB updatesInstalledTable 1,2? updatesInstalledName=Check_Point_R81_20_jumbo_hf_main_Bundle_T99_FULL.tgz/other updatesInstalledType=Wrapper
+table CHECKPOINT-MIB multiProcTable {1~4} multiProcIndex=* multiProcUsage=0~100
+table HOST-RESOURCES-MIB hrProcessorTable {1~4} hrProcessorLoad=0~100
+table HOST-RESOURCES-MIB hrStorageTable {1~3} hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=|/|var/|boot hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table CHECKPOINT-MIB multiDiskTable 1,2 multiDiskIndex=* multiDiskName=|/|var*/|boot multiDiskFreeTotalPercent=0~99
+table CHECKPOINT-MIB raidVolumeTable 1,2? raidVolumeID=* numOfDisksOnRaid=2
+table CHECKPOINT-MIB raidDiskTable 1,2 raidDiskIndex=* raidDiskVolumeID=1
+table CHECKPOINT-MIB tempertureSensorTable {1~3} tempertureSensorName=CPU* tempertureSensorValue=20~90/33.5 tempertureSensorUnit=degree tempertureSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB fanSpeedSensorTable {1~3} fanSpeedSensorName=Fan* fanSpeedSensorValue=0~9000 fanSpeedSensorUnit=rpm fanSpeedSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB voltageSensorTable {1~3} voltageSensorName=V* voltageSensorValue=1.05/12.1/0/N|A voltageSensorUnit=Volt voltageSensorStatus=0/0/0/1/2
+table CHECKPOINT-MIB powerSupplyTable {1~3} powerSupplyIndex=* powerSupplyStatus=Up/Up/Present/Down/Dummy/strange
+drop CHECKPOINT-MIB multiDiskTable 2
+mode fw-connections
+mode fw-connections --multiline
+mode fw-policy --name Standard
+mode hardware-health
+mode vpn-status
+
+[paloalto] 1.3.6.1.4.1.25461.2.3.38 Palo Alto Networks PA-3200 series firewall
+scalar PAN-COMMON-MIB panSysSwVersion=10.1.3 panSysHwVersion=1.0 panSysHAMode=disabled/active-passive/active-passive panSysHAState=active/passive/non-functional panSysHAPeerState=passive panSessionUtilization=0~100
+scalar PAN-COMMON-MIB panSysAvVersion=4000-1/4001-2/- panSysThreatVersion=8000 panSysWildfireVersion=0/700-1
+table ENTITY-MIB entPhysicalTable {1~5} entPhysicalClass=8/7/8/6/8 entPhysicalName=Fan_#*_RPM/Temperature_@_CPU*/Power* entPhysicalDescr=d*
+table ENTITY-SENSOR-MIB entPhySensorTable {1~5} entPhySensorType=8/10/8/6/2 entPhySensorScale=9 entPhySensorPrecision=0 entPhySensorValue=0~90 entPhySensorOperStatus=1/1/1/2/3 entPhySensorUnitsDisplay=Celsius/RPM
+table HOST-RESOURCES-MIB hrProcessorTable 1,2 hrProcessorLoad=0~100
+table HOST-RESOURCES-MIB hrStorageTable 1010,1020 hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.2 hrStorageDescr=Slot-1_Data_Processor*/Management* hrStorageAllocationUnits=1024 hrStorageSize=1000 hrStorageUsed=0~1000
+table HOST-RESOURCES-MIB hrStorageTable 1030 hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=disk hrStorageAllocationUnits=1024 hrStorageSize=1000 hrStorageUsed=0~1000
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode ha-role
+mode ha-role --role passive
+mode ha-role --mitigation ok
+mode ha-status
+mode session-usage
+mode session-usage --warning 10
+mode security-status
+mode security-status --units days
+mode security-status --units minutes
+mode uptime
+
+[junos] 1.3.6.1.4.1.2636.1.1.1.2.21 Juniper Networks, Inc. mx480 internet router, kernel JUNOS 18.4R3
+table JUNIPER-MIB jnxLEDTable 1.1.0.0,2.1.0.0? jnxLEDDescr=led* jnxLEDState=1/2/2/2/3/4/5/6
+table JUNIPER-MIB jnxOperatingTable 1.1.0.0,2.1.0.0,7.{1~3}.0.0,9.1.0.0 jnxOperatingDescr=Routing_Engine/FPC*/PEM_*_*/node0_Routing_Engine jnxOperatingStateOrdered=1/2/3/4/6/7 jnxOperatingTemp=0/20~95 jnxOperatingCPU=0~100/0 jnxOperatingBuffer=0~100/0 jnxOperatingState=2
+table JUNIPER-MIB jnxFilledTable 1.1.0.0,2.1.0.0,7.1.0.0,9.1.0.0 jnxFilledState=3/3/3/2 jnxFilledDescr=f
+table JUNIPER-MIB jnxFruTable 2.1.0.0,7.1.0.0,9.1.0.0 jnxFruName=fru* jnxFruState=6/8 jnxFruOfflineReason=2/2/1/10
+table JUNIPER-MIB jnxContentsTable 1.1.0.0,2.1.0.0,7.1.0.0,9.1.0.0 jnxContentsDescr=c
+table JUNIPER-SRX5000-SPU-MONITORING-MIB jnxJsSPUMonitoringObjectsTable 0,1? jnxJsSPUMonitoringNodeDescr=node*/single jnxJsSPUMonitoringCPUUsage=0~100 jnxJsSPUMonitoringMemoryUsage=0~100
+scalar JUNIPER-MIB jnxBoxKernelMemoryUsedPercent=0~100/0/-
+scalar JUNIPER-ALARM-MIB jnxYellowAlarmCount=0/0/2 jnxRedAlarmCount=0/0/1
+table HOST-RESOURCES-MIB hrStorageTable {1~4} hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=|dev|md*:_|junos,_mounted_on:_|junos/|dev|da*,_mounted_on:_|var/junosprocfs:_proc,_mounted_on:_|proc hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table HOST-RESOURCES-MIB hrDeviceTable 1,2 hrDeviceType=o:1.3.6.1.2.1.25.3.1.3 hrDeviceDescr=cpu hrDeviceStatus=2/2/3/5
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --mitigation ok
+mode cpu-load
+mode cpu-load --multiline
+mode memory-usage
+mode memory-usage --multiline --warning 50 --critical 99
+mode uptime
+table BGP4-MIB bgpPeerTable 192.0.2.{2~5} bgpPeerRemoteAddr=192.0.2.* bgpPeerRemoteAs=65001/65001/65002 bgpPeerState=6/6/6/3/1 bgpPeerAdminStatus=1/2/2 bgpPeerFsmEstablishedTime=0~9000000 bgpPeerLastError=x:0400
+drop BGP4-MIB bgpPeerTable 1
+mode bgp-peer-status
+mode bgp-peer-status --multiline
+mode bgp-peer-status --name 192.0.2.3
+mode bgp-peer-status --name2 65001=provider,65002,65009
+mode bgp-peer-status --name2 _ALL_
+mode bgp-peer-status --report short
+mode bgp-peer-status --mitigation ok
+mode count-bgp-peers
+mode count-bgp-prefixes
+mode list-bgp-peers
+mode watch-bgp-peers
+mode watch-bgp-peers --warning 10 --critical 20 --units %
+
+[junos-srx] 1.3.6.1.4.1.2636.1.1.1.2.133 Juniper Networks, Inc. srx1500 internet router, kernel JUNOS 18.4R3
+table JUNIPER-MIB jnxLEDTable 1.1.0.0,2.1.0.0? jnxLEDDescr=led* jnxLEDState=1/2/2/2/3/4/5/6
+table JUNIPER-MIB jnxOperatingTable 1.1.0.0,2.1.0.0,7.{1~3}.0.0,9.1.0.0 jnxOperatingDescr=Routing_Engine/FPC*/PEM_*_*/node0_Routing_Engine jnxOperatingStateOrdered=1/2/3/4/6/7 jnxOperatingTemp=0/20~95 jnxOperatingCPU=0~100/0 jnxOperatingBuffer=0~100/0 jnxOperatingState=2
+table JUNIPER-MIB jnxFilledTable 1.1.0.0,2.1.0.0,7.1.0.0,9.1.0.0 jnxFilledState=3/3/3/2 jnxFilledDescr=f
+table JUNIPER-MIB jnxFruTable 2.1.0.0,7.1.0.0,9.1.0.0 jnxFruName=fru* jnxFruState=6/8 jnxFruOfflineReason=2/2/1/10
+table JUNIPER-MIB jnxContentsTable 1.1.0.0,2.1.0.0,7.1.0.0,9.1.0.0 jnxContentsDescr=c
+table JUNIPER-SRX5000-SPU-MONITORING-MIB jnxJsSPUMonitoringObjectsTable 0,1? jnxJsSPUMonitoringNodeDescr=node*/single jnxJsSPUMonitoringCPUUsage=0~100 jnxJsSPUMonitoringMemoryUsage=0~100
+scalar JUNIPER-MIB jnxBoxKernelMemoryUsedPercent=0~100/0/-
+scalar JUNIPER-ALARM-MIB jnxYellowAlarmCount=0/0/2 jnxRedAlarmCount=0/0/1
+table HOST-RESOURCES-MIB hrStorageTable {1~4} hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=|dev|md*:_|junos,_mounted_on:_|junos/|dev|da*,_mounted_on:_|var/junosprocfs:_proc,_mounted_on:_|proc hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table HOST-RESOURCES-MIB hrDeviceTable 1,2 hrDeviceType=o:1.3.6.1.2.1.25.3.1.3 hrDeviceDescr=cpu hrDeviceStatus=2/2/3/5
+mode hardware-health
+mode hardware-health --multiline
+mode hardware-health --mitigation ok
+mode cpu-load
+mode cpu-load --multiline
+mode memory-usage
+mode memory-usage --multiline --warning 50 --critical 99
+mode uptime
+
+[junos-old] 1.3.6.1.4.1.9999.1 JunOS something
+scalar JUNIPER-ALARM-MIB jnxYellowAlarmCount=0/2 jnxRedAlarmCount=0/1
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode bgp-peer-status
+
+[netscreen] 1.3.6.1.4.1.3224.1.51 NetScreen-ISG version 6.3.0
+scalar NETSCREEN-RESOURCE-MIB nsResCpuAvg=0~100 nsResMemAllocate=1000~9000 nsResMemLeft=1000~9000 nsResMemFrag=3
+table NETSCREEN-CHASSIS-MIB nsFanTable {1~3} nsFanId=* nsFanDesc=fan_descr nsFanStatus=0/1/1/2
+table NETSCREEN-CHASSIS-MIB nsPowerTable {1~2} nsPowerId=* nsPowerDesc=-/supply nsPowerStatus=0/1/1
+table NETSCREEN-CHASSIS-MIB nsSlotTable {1~3} nsSlotId=* nsSlotType=Management/IO nsSlotSN=__0123*/77 nsSlotStatus=0/1/1/2
+table NETSCREEN-CHASSIS-MIB nsTemperatureTable {1~2} nsTemperatureId=* nsTemperatureDesc=CPU nsTemperatureCur=20~80
+table NETSCREEN-NSRP-MIB nsrpVsdMemberTable 0.1,0.2 nsrpVsdMemberGroupId=0 nsrpVsdMemberUnitId=* nsrpVsdMemberStatus=2/3/4/5/6/0
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode ha-status
+mode uptime
+mode ha-role
+
+[juniper-ive] 1.3.6.1.4.1.12532.252.5.1 Juniper Networks,Inc,MAG-4610,7.2R10
+scalar JUNIPER-IVE-MIB iveCpuUtil=0~100 iveMemoryUtil=50~100 iveSwapUtil=0~14 diskFullPercent=0~100 iveTemperature=0/20~90
+scalar JUNIPER-IVE-MIB fanDescription=-/fan_ok/fan_failed psDescription=-/ps_failed/fine raidDescription=-/raid_unknown/fine
+scalar JUNIPER-IVE-MIB iveSSLConnections=0~99 iveVPNTunnels=3 signedInWebUsers=0~99 signedInMailUsers=0~99/- meetingUserCount=0/- iveConcurrentUsers=0~99 clusterConcurrentUsers=0~99
+mode hardware-health
+mode hardware-health --warning 60 --critical 65
+mode cpu-load
+mode memory-usage
+mode count-users
+mode uptime
+
+[juniper-ive-oid] 1.3.6.1.4.1.12532.252.5.1 Gateway without a name
+scalar JUNIPER-IVE-MIB iveCpuUtil=0~100 iveMemoryUtil=50~100 iveSwapUtil=0~14
+mode cpu-load
+mode memory-usage
+
+[huawei] 1.3.6.1.4.1.2011.2.23.1 S5700 Huawei Versatile Routing Platform Software
+table ENTITY-MIB entPhysicalTable {1~8} entPhysicalClass=9/9/7/6/8 entPhysicalName=unit_*/PWR* entPhysicalDescr=descr*
+table HUAWEI-ENTITY-EXTENT-MIB hwEntityStateTable {1~8} hwEntityAdminStatus=4/11/- hwEntityOperStatus=3/3/3/11/2/4/12/- hwEntityAlarmLight=x:80/x:40/x:00/x:10/x:08/x:01/- hwEntityTemperature=0/20~70/2147483647 hwEntityTemperatureLowThreshold=0 hwEntityTemperatureThreshold=62 hwEntityFaultLight=1/2/3 hwEntityDeviceStatus=-/1/1/2 hwEntityCpuUsage=0~100 hwEntityCpuUsageThreshold=95/80 hwEntityMemUsage=0~100 hwEntityMemUsageThreshold=95/80 hwEntityMemSizeMega=0/1837
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --multiline
+mode memory-usage
+mode memory-usage --warning 40 --critical 60
+table HUAWEI-ENTITY-EXTENT-MIB hwFanStatusTable 0.1,0.2,1.1? hwEntityFanSlot=0/1 hwEntityFanSn=* hwEntityFanSpeed=0~100 hwEntityFanPresent=1/1/2 hwEntityFanState=1/1/2 hwEntityFanDesc=-/fan_a*
+table HUAWEI-L2MAM-MIB hwMacVlanStatisticsTable {10~13} hwMacVlanStatistics=0~50/0
+table HUAWEI-BGP-VPN-MIB hwBgpPeerAddrFamilyTable 0.1.1.1.4.192.0.2.1 hwBgpPeerAddrFamilyAfi=1
+table HUAWEI-BGP-VPN-MIB hwBgpPeerTable 0.1.1.1.4.192.0.2.{1~4} hwBgpPeerRemoteAddr=192.0.2.* hwBgpPeerRemoteAs=65001/65001/65002 hwBgpPeerState=6/6/6/3/1 hwBgpPeerAdminStatus=1/2/2 hwBgpPeerFsmEstablishedTime=0~9000000 hwBgpPeerLastError=x:0400/x:0602
+drop HUAWEI-BGP-VPN-MIB hwBgpPeerTable 1
+mode interface-vlan-count-macs
+mode interface-vlan-count-macs --name 11
+mode bgp-peer-status
+mode bgp-peer-status --name 192.0.2.3
+mode bgp-peer-status --name2 65001=provider,65002,65009
+mode count-bgp-peers
+mode list-bgp-peers
+mode watch-bgp-peers
+mode uptime
+
+[huawei-ce] 1.3.6.1.4.1.2011.2.239.1 CE5850 Huawei Versatile Routing Platform Software
+table ENTITY-MIB entPhysicalTable {1~8} entPhysicalClass=9/9/7/6/8 entPhysicalName=unit_*/PWR* entPhysicalDescr=descr*
+table HUAWEI-ENTITY-EXTENT-MIB hwEntityStateTable {1~8} hwEntityAdminStatus=4/11/- hwEntityOperStatus=3/3/3/11/2/4/12/- hwEntityAlarmLight=x:80/x:40/x:00/x:10/x:08/x:01/- hwEntityTemperature=0/20~70/2147483647 hwEntityTemperatureLowThreshold=0 hwEntityTemperatureThreshold=62 hwEntityFaultLight=1/2/3 hwEntityDeviceStatus=-/1/1/2 hwEntityCpuUsage=0~100 hwEntityCpuUsageThreshold=95/80 hwEntityMemUsage=0~100 hwEntityMemUsageThreshold=95/80 hwEntityMemSizeMega=0/1837
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --multiline
+mode memory-usage
+mode memory-usage --warning 40 --critical 60
+mode bgp-peer-status
+mode count-accesspoints
+
+[huawei-ac] 1.3.6.1.4.1.2011.2.240.12 AC6605 Huawei Access Controller
+scalar HUAWEI-WLAN-CONFIGURATION-MIB hwWlanClusterACRole=1/3/-
+table HUAWEI-WLAN-AP-MIB hwWlanApTable 0.1.2.3.4.{10~16} hwWlanApId=* hwWlanApName=ap* hwWlanApRunState=8/8/8/11/4/13 hwWlanApDataLinkState=2/2/2/1/3 hwWlanAPPowerSupplyState=1/1/1/2/3/4 hwWlanApOnlineUserNum=0~20
+table HUAWEI-WLAN-AP-RADIO-MIB hwWlanRadioInfoTable 0.1.2.3.4.{10~16}.1 hwWlanRadioInfoApId=10/11/12/13/14/15/16 hwWlanRadioRunState=1/2 hwWlanRadioMac=x:00AABBCCDD01 hwWlanRadioOnlineStaCnt=0~9
+table HUAWEI-WLAN-CONFIGURATION-MIB hwSsidProfileTable 5.103.117.101.115.116,4.99.111.114.112 hwSsidText=guest/corp/-
+table HUAWEI-WLAN-STATION-MIB hwWlanStationTable 0.1.2.3.5.{1~9} hwWlanStaSsid=guest/corp/corp
+drop HUAWEI-WLAN-AP-MIB hwWlanApTable 1
+mode accesspoint-status
+mode accesspoint-status --multiline
+mode accesspoint-status --report short
+mode count-accesspoints
+mode watch-accesspoints
+mode count-accesspoint-clients
+mode list-accesspoints
+
+[hh3c] 1.3.6.1.4.1.25506.1.1 HPE Comware Platform Software, Software Version 7.1
+table ENTITY-MIB entPhysicalTable {1~7} entPhysicalClass=9/9/7/6/8 entPhysicalName=Board_*/Board_*/Power*/- entPhysicalDescr=descr*
+table HH3C-ENTITY-EXT-MIB hh3cEntityExtStateTable {1~7} hh3cEntityExtErrorStatus=1/2/2/2/2/4/31/41 hh3cEntityExtCpuAvgUsage=0~100 hh3cEntityExtMemAvgUsage=0~100
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode uptime
+
+[procurve] 1.3.6.1.4.1.11.2.3.7.11.51 ProCurve J8697A Switch 5406zl
+table HP-ICF-CHASSIS hpicfSensorTable {1~4} hpicfSensorIndex=* hpicfSensorDescr=Fan_Sensor/Power_Supply* hpicfSensorStatus=4/4/4/4/5/3/2/1
+table HP-ICF-CHASSIS hpSystemAirTempTable 1,2? hpSystemAirName=Sys-* hpSystemAirCurrentTemp=25C/54C/60C/70C hpSystemAirThresholdTemp=55C hpSystemAirOverTemp=2/2/1 hpSystemAirEntPhysicalIndex=1/2
+table ENTITY-MIB entPhysicalTable {1~4} entPhysicalClass=8/8/7 entPhysicalName=Sensor*
+table ENTITY-SENSOR-MIB entPhySensorTable {1~4} entPhySensorType=8/10 entPhySensorScale=9 entPhySensorPrecision=0 entPhySensorValue=0~90 entPhySensorOperStatus=1/1/1/1/2/3 entPhySensorUnitsDisplay=C/RPM
+scalar STATISTICS-MIB hpSwitchCpuStat=0~100/-
+scalar OLD-STATISTICS-MIB hpSwitchCpuStat=0~100
+table NETSWITCH-MIB hpLocalMemTable 1,2? hpLocalMemSlotIndex=* hpLocalMemTotalBytes=1000000 hpLocalMemAllocBytes=0~1000000
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode uptime
+
+[procurve-old] 1.3.6.1.4.1.11.2.3.7.11.1 HP ProCurve Switch without chassis MIB
+table ENTITY-MIB entPhysicalTable {1~3} entPhysicalClass=8/8/7 entPhysicalName=Sensor*
+table ENTITY-SENSOR-MIB entPhySensorTable {1~3} entPhySensorType=8/10 entPhySensorScale=9 entPhySensorPrecision=0 entPhySensorValue=0~90 entPhySensorOperStatus=1/1/1/1/2/3 entPhySensorUnitsDisplay=C/RPM
+mode hardware-health
+mode hardware-health --multiline
+
+[aruba-cx] 1.3.6.1.4.1.47196.4.1.1.1.50 Aruba JL635A 8325 GL.10.06
+table ARUBAWIRED-POWERSUPPLY-MIB arubaWiredPowerSupplyTable 1.1,1.2 arubaWiredPSUSlotIndex=* arubaWiredPSUName=1|* arubaWiredPSUState=ok/ok/faultInput arubaWiredPSUInstantaneousPower=0~400 arubaWiredPSUMaximumPower=650
+table ARUBAWIRED-FAN-MIB arubaWiredFanTable 1.1.1,1.1.2,1.1.3 arubaWiredFanName=1|1|* arubaWiredFanState=ok/ok/ok/fault arubaWiredFanRPM=0~9000
+table ARUBAWIRED-TEMPSENSOR-MIB arubaWiredTempSensorTable 1.1.1.1,1.1.1.2 arubaWiredTempSensorName=CPU* arubaWiredTempSensorState=normal/normal/normal/critical arubaWiredTempSensorTemperature=20000~80000 arubaWiredTempSensorMinTemp=10000 arubaWiredTempSensorMaxTemp=80000
+table HOST-RESOURCES-MIB hrProcessorTable 1,2 hrProcessorLoad=0~100
+table HOST-RESOURCES-MIB hrStorageTable 1 hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.2 hrStorageDescr=Physical_memory hrStorageAllocationUnits=1024 hrStorageSize=1000 hrStorageUsed=0~1000
+table HOST-RESOURCES-MIB hrStorageTable 2,3 hrStorageIndex=* hrStorageType=o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=|disk* hrStorageAllocationUnits=1024 hrStorageSize=1000 hrStorageUsed=0~1000
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode uptime
+
+[aruba-os] 1.3.6.1.4.1.14823.1.1.32 ArubaOS (MODEL: Aruba7210), Version 8.6.0.4
+scalar WLSX-SYSTEMEXT-MIB wlsxSysExtInternalTemparature=28.50_degrees_Celsius_(Normal)/28.50_degrees_Celsius_(Invalid)/61.00_degrees_(HIGH)/28 wlsxSysExtSwitchRole=1/2/3
+table WLSX-SYSTEMEXT-MIB wlsxSysExtFanTable 1,2 sysExtFanStatus=1/1/1/2
+table WLSX-SYSTEMEXT-MIB wlsxSysExtPowerSupplyTable 1,2? sysExtPowerSupplyStatus=1/1/1/2
+table WLSX-SYSTEMEXT-MIB wlsxSysExtStorageTable 1,2 sysExtStorageName=|flash/|tmp_fs* sysExtStorageSize=1000 sysExtStorageUsed=0~1000
+table WLSX-SYSTEMEXT-MIB wlsxSysExtMemoryTable 1 sysExtMemorySize=1000 sysExtMemoryUsed=0~1000
+table WLSX-SYSTEMEXT-MIB wlsxSysExtProcessorTable 1,2 sysExtProcessorDescr=Control_Processor_*/Network_CPU sysExtProcessorLoad=0~100
+table WLSX-WLAN-MIB wlsxWlanAPTable 0.11.134.0.0.{1~6} wlanAPName=ap* wlanAPStatus=1/1/1/2
+table ALARM-MIB alarmActiveTable 0.1.2? alarmActiveDescription=Power_supply_failed/AP_is_down
+table ALARM-MIB alarmActiveStatsTable 0,3? alarmActiveStatsActiveCurrent=0/2
+drop WLSX-WLAN-MIB wlsxWlanAPTable 1
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode memory-usage
+mode ha-role
+mode ha-role --role local
+mode ha-status
+mode accesspoint-status
+mode accesspoint-status --name ap3
+mode accesspoint-status --name nothere
+mode count-accesspoints
+mode watch-accesspoints
+mode list-accesspoints
+mode uptime
