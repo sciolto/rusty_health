@@ -49,6 +49,7 @@ because they use standard MIBs. Exceptions are in the last column.
 |---|:---:|:---:|---|
 | **Cisco**: IOS, IOS-XE, NX-OS, ASA, WLC, AsyncOS, CUCM, Prime NCS, Small Business, SD-WAN (Viptela), UCS, Firepower | ✅ | ✅ | |
 | **Linux and other servers** over SNMP | ✅ | ✅ | |
+| **Local server**, interfaces with `--servertype` `linuxlocal`, `windowslocal`, `solarislocal` | ✅ | ✅ | |
 | **Arista** EOS | ✅ | ✅ | |
 | **Aruba** CX switches | ✅ | ✅ | |
 | **Aruba** wireless controllers (ArubaOS) | ✅ | ✅ | |
@@ -64,7 +65,6 @@ because they use standard MIBs. Exceptions are in the last column.
 | **Juniper**: Junos, SRX, NetScreen, IVE | ✅ | ✅ | |
 | **Palo Alto** | ✅ | ✅ | |
 | **Foundry**, Brocade IronWare | ✅ | 🟡 | load balancer |
-| Local server with `--servertype` | ✅ | 🟡 | Windows, Solaris |
 | AudioCodes | ✅ | ❌ | hardware, CPU, memory, disks, HA, SBC, config |
 | Avocent ACS 8000 | ✅ | ❌ | hardware, CPU, memory |
 | Bintec | ✅ | ❌ | hardware, CPU, memory |
@@ -93,8 +93,7 @@ because they use standard MIBs. Exceptions are in the last column.
 | Allied Telesyn, Netgear | ❌ | ❌ | |
 
 ✅ for Perl means that the check exists in its source code. The port was compared
-with it for the vendors with ✅ and 🟡, but not for the interfaces of a local server
-and F5 `connect-vips`.
+with it for the vendors with ✅ and 🟡, but not for F5 `connect-vips`.
 
 A check which is missing in the port ends with UNKNOWN and "not yet ported" or
 "not implemented for this type of device".
@@ -117,6 +116,10 @@ differences.
 * Foundry, Brocade IronWare: everything
 * Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba,
   Barracuda, Dell EMC OS10: everything
+* Local servers with Windows and Solaris: everything. There was no such server,
+  the output of `kstat` and PowerShell was simulated. The port compiles for
+  Windows and Solaris, but has never been started there. `bin/check_nwc_health`
+  only runs on Linux.
 
 ## Benchmark
 
@@ -161,6 +164,13 @@ with both plugins were left out. Measure it yourself with `tools/bench.py`, see
   redundant power system: `hardware-health` works. The original stops with an error.
 * Dell EMC OS10: `bgp-peer-status --name2` works. The original loses the AS numbers
   and does not find any peer.
+* `windowslocal`: the original takes the speed for megabits per second, so the usage
+  is a million times too low. It does not know the number of packets, so a single
+  bad one results in 100% errors. Both are correct here. The data comes from
+  PowerShell 3 or later, not from the Perl module DBD::WMI.
+* `solarislocal`: `interface-health` works, the original always shows zeros. Modes
+  which the original answers with OK without a check, for example
+  `interface-status`, are UNKNOWN. The data comes from the command `kstat`.
 * Check Point VSX without virtual systems: `fw-connections` reports 0 connections,
   the original an empty value.
 * Switches whose description begins with FS or GS (for example FS.COM) are taken

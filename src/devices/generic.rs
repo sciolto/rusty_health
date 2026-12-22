@@ -1,5 +1,5 @@
 //! Find out what kind of device it is, and the modes which every device has.
-use super::{arista, brocade, checkpoint, cisco, f5, fortinet, barracuda, dell, foundry, host, hp, huawei, ifmib, juniper, paloalto, peers, routing};
+use super::{arista, brocade, checkpoint, cisco, f5, fortinet, barracuda, dell, foundry, host, hp, huawei, ifmib, juniper, local, paloalto, peers, routing};
 use crate::item::Item;
 use crate::mib;
 use crate::plugin::{self, out, perf, Cx, CRITICAL, OK};
@@ -30,6 +30,8 @@ pub enum Kind {
     Ucd,
     Linux,
     LinuxLocal,
+    WindowsLocal,
+    SolarisLocal,
     PaloAlto,
     Procurve,
     Generic,
@@ -51,9 +53,7 @@ pub fn classify(cx: &mut Cx) -> Option<Kind> {
     }
     let servertype = cx.o("servertype");
     match servertype.as_deref() {
-        Some("linuxlocal") => {}
-        Some("windowslocal") => cx.unknown("module DBD::WMI is not installed"),
-        Some("solarislocal") => cx.unknown("module Sun::Solaris::Kstat is not installed"),
+        Some("linuxlocal" | "windowslocal" | "solarislocal") => {}
         _ if cx.opts.get("port") == Some("49000") => cx.productname = "upnp".into(),
         _ => cx.check_snmp_and_model(),
     }
@@ -78,6 +78,10 @@ fn find(cx: &mut Cx) -> Kind {
         return Other("UPnP", ALL);
     } else if n("linuxlocal") {
         return LinuxLocal;
+    } else if n("windowslocal") {
+        return WindowsLocal;
+    } else if n("solarislocal") {
+        return SolarisLocal;
     } else if n("Bluecat") {
         return Other("Bluecat", HW);
     } else if n("Cisco|fujitsu intelligent blade panel 30/12|IronPort.*AsyncOS|UCOS ")
@@ -222,6 +226,8 @@ pub fn init(cx: &mut Cx, kind: Kind) {
         Ucd => host::ucdmib(cx),
         Linux => host::linux(cx),
         LinuxLocal => host::linuxlocal(cx),
+        WindowsLocal => local::windows(cx),
+        SolarisLocal => local::solaris(cx),
         Generic => generic(cx),
         Other(vendor, own) => {
             const STANDARD: [&str; 12] = [

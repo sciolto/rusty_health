@@ -73,6 +73,8 @@ Later:
 - [x] F5 load balancer, HA and config modes, F5 VELOS
 - [x] Check Point, Palo Alto, Juniper, Huawei, HP Comware/H3C, HP ProCurve, Aruba
 - [x] Barracuda, Dell EMC OS10
+- [x] Interfaces of local servers with Windows and Solaris
+- [ ] Start the port on Windows and Solaris
 - [ ] Test the checks of all vendors added since 0.3.0 on real devices
 - [ ] Find out why Perl loses Fabric OS ports over the network
 - [ ] Foundry load balancer

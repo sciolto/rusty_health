@@ -60,8 +60,18 @@ pub fn md5_hex(s: &str) -> String {
 }
 /// File name from a string with one char per byte.
 pub fn path(s: &str) -> PathBuf {
-    use std::os::unix::ffi::OsStringExt;
-    std::ffi::OsString::from_vec(crate::tc::bytes(s)).into()
+    #[cfg(unix)]
+    return <std::ffi::OsString as std::os::unix::ffi::OsStringExt>::from_vec(crate::tc::bytes(s)).into();
+    #[cfg(not(unix))]
+    String::from_utf8_lossy(&crate::tc::bytes(s)).into_owned().into()
+}
+/// Command line argument as a string with one char per byte
+pub fn arg(a: std::ffi::OsString) -> String {
+    #[cfg(unix)]
+    let b = std::os::unix::ffi::OsStringExt::into_vec(a);
+    #[cfg(not(unix))]
+    let b = a.to_string_lossy().into_owned().into_bytes();
+    b.iter().map(|b| *b as char).collect()
 }
 pub fn mtime(f: &str) -> Option<i64> {
     let m = std::fs::metadata(path(f)).ok()?;

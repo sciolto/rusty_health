@@ -501,7 +501,6 @@ pub fn linuxlocal(cx: &mut Cx) {
     let read = |n: &str, f: &str| -> Val {
         std::fs::read_to_string(format!("/sys/class/net/{n}/{f}")).ok().map(|s| s.trim().to_string()).into()
     };
-    let max = names.iter().map(|n| read(n, "speed").num()).fold(0.0, f64::max);
     let mut l = vec![];
     names.retain(|n| cx.filter_name(n));
     for n in &names {
@@ -527,27 +526,16 @@ pub fn linuxlocal(cx: &mut Cx) {
         i.set("ifOperStatus", st.clone());
         i.set("ifAdminStatus", st);
         let speed = cx.opts.get("ifspeed").map(crate::value::str_num).or(Some(read(n, "speed")).filter(|v| v.defined()).map(|v| v.num()));
-        let traffic = cx.m("device::interfaces::usage") || cx.m("device::interfaces::complete");
-        let missing = speed.is_none() && traffic;
+        // Virtual interfaces have no speed. The original wants to complain about
+        // it, but never does: it is 0 at that time.
         if let Some(s) = speed {
             i.set("ifSpeed", s * 1048576.0);
         }
         i.finish(cx);
-        if missing && cx.opts.get("mitigation") == Some("ok") {
-            i.set("ifSpeed", max);
-        } else if missing {
-            i.set("nospeed", 1);
-        }
         l.push(i);
     }
     if l.is_empty() {
         cx.unknown("no interfaces");
     }
-    for mut i in l {
-        if i.t("nospeed") {
-            cx.unknown(format!("There is no /sys/class/net/{}/speed. Use --ifspeed", i.s("ifDescr")));
-        } else {
-            i.check(cx);
-        }
-    }
+    l.iter_mut().for_each(|i| i.check(cx));
 }

@@ -15,7 +15,6 @@ mod value;
 use opts::{Opts, Outcome};
 use plugin::{md5_hex, out, Cx, CRITICAL};
 use std::io::{IsTerminal, Read, Write};
-use std::os::unix::ffi::OsStringExt;
 
 pub const NAME: &str = "check_nwc_health";
 /// Release of the original which this port follows.
@@ -96,8 +95,7 @@ fn validate(cx: &mut Cx) {
 }
 
 fn main() {
-    let args: Vec<String> =
-        std::env::args_os().skip(1).map(|a| a.into_vec().iter().map(|b| *b as char).collect()).collect();
+    let args: Vec<String> = std::env::args_os().skip(1).map(plugin::arg).collect();
     let o = match Opts::parse(&args) {
         Outcome::Run(o) => o,
         Outcome::Help => quit(&help(), 0),

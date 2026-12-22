@@ -13,6 +13,7 @@ pub mod hp;
 pub mod huawei;
 pub mod ifmib;
 pub mod juniper;
+pub mod local;
 pub mod paloalto;
 pub mod peers;
 pub mod routing;

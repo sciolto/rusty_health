@@ -12,6 +12,14 @@ older systems, build a static one for x86_64 Linux. It was tested on RHEL 8.10.
     rustup target add x86_64-unknown-linux-musl
     cargo build --release --target x86_64-unknown-linux-musl
 
+`--servertype windowslocal` and `solarislocal` check the server on which the
+plugin runs, so they need a binary for this system. Nobody has tried this yet.
+Build it there with `cargo build --release`, or on Linux with one of the targets
+`x86_64-pc-windows-gnu` (needs MinGW), `x86_64-pc-solaris` and
+`sparcv9-sun-solaris` (need a linker and the libraries of Solaris). Windows needs
+PowerShell 3 or later, Solaris the command `kstat`. Use `--statefilesdir` on
+Windows, the default is `/var/tmp/check_nwc_health`.
+
 The result is `target/x86_64-unknown-linux-musl/release/check_nwc_health`.
 
 ## Use
