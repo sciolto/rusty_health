@@ -113,6 +113,26 @@ not.
 Allied Telesyn and Netgear are not listed, because the Perl plugin has no working
 checks of its own for them either.
 
+## Benchmark
+
+62 checks of real devices (uptime, hardware, CPU, memory, interfaces, HA), run
+with the port and with version 12.4.0.3 of the Perl plugin on the same server:
+
+| Per check | Perl | Rust | |
+|---|---|---|---|
+| CPU time | 627 ms | 20 ms | 31 times less |
+| Peak memory | 116.5 MiB | 5.3 MiB | 22 times less |
+| Run time | 785 ms | 207 ms | 3.8 times faster |
+
+Most of the run time of the port is spent waiting for the devices, so it depends
+on them and on the network.
+
+Times are the median of 3 rounds, then the mean of all checks. Memory is the
+median of all checks. The plugins ran one after the other and took turns in going
+first, on a server in normal use. Checks which did not give a comparable result
+with both plugins were left out. Measure it yourself with `tools/bench.py`, see
+[INSTRUCTIONS.md](INSTRUCTIONS.md).
+
 ## Differences to the Perl plugin
 
 * Where the original dies with a Perl error (division by zero, undefined

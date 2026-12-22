@@ -56,7 +56,7 @@ Milestone 2, real devices:
 Milestone 3, benchmark:
 
 - [x] Script which measures run time, CPU time and memory: `tools/bench.py`
-- [ ] Run it on real devices
+- [x] Run it on real devices: 31 times less CPU time, 22 times less memory, see [README.md](README.md#benchmark)
 
 Milestone 4, production:
 
