@@ -1,0 +1,40 @@
+M	SENSOR-MIB
+K
+O	deviceSensorCode	1.3.6.1.4.1.3417.2.1.1.1.1.1.6
+H	deviceSensorCodeDefinition
+h	1	ok
+h	10	temperature-high-warning
+h	11	temperature-high-critical
+h	12	temperature-high-severe
+h	13	fan-slow-warning
+h	14	fan-slow-critical
+h	15	fan-stopped
+h	2	unknown
+h	3	not-installed
+h	4	voltage-low-warning
+h	5	voltage-low-critical
+h	6	no-power
+h	7	voltage-high-warning
+h	8	voltage-high-critical
+h	9	voltage-high-severe
+O	deviceSensorIndex	1.3.6.1.4.1.3417.2.1.1.1.1.1.1
+O	deviceSensorName	1.3.6.1.4.1.3417.2.1.1.1.1.1.9
+O	deviceSensorScale	1.3.6.1.4.1.3417.2.1.1.1.1.1.4
+O	deviceSensorStatus	1.3.6.1.4.1.3417.2.1.1.1.1.1.7
+H	deviceSensorStatusDefinition
+h	1	ok
+h	2	unavailable
+h	3	nonoperational
+O	deviceSensorTimeStamp	1.3.6.1.4.1.3417.2.1.1.1.1.1.8
+O	deviceSensorTrapEnabled	1.3.6.1.4.1.3417.2.1.1.1.1.1.2
+O	deviceSensorUnits	1.3.6.1.4.1.3417.2.1.1.1.1.1.3
+H	deviceSensorUnitsDefinition
+h	1	other
+h	2	truthvalue
+h	3	specialEnum
+h	4	volts
+h	5	celsius
+h	6	rpm
+O	deviceSensorValue	1.3.6.1.4.1.3417.2.1.1.1.1.1.5
+O	deviceSensorValueEntry	1.3.6.1.4.1.3417.2.1.1.1.1.1
+O	deviceSensorValueTable	1.3.6.1.4.1.3417.2.1.1.1.1

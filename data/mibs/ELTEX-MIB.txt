@@ -1,0 +1,37 @@
+M	ELTEX-MIB
+K
+O	eltexCpuUtilisationFiveMinutes	1.3.6.1.4.1.89.1.9.0
+O	eltexCpuUtilisationLastSecond	1.3.6.1.4.1.89.1.7.0
+O	eltexCpuUtilisationOneMinute	1.3.6.1.4.1.89.1.8.0
+O	eltexFanDescription	1.3.6.1.4.1.89.83.1.1.1.2
+O	eltexFanEntry	1.3.6.1.4.1.89.83.1.1.1
+O	eltexFanId	1.3.6.1.4.1.89.83.1.1.1.3
+O	eltexFanStatus	1.3.6.1.4.1.89.83.1.1.1.3
+H	eltexFanStatusDefinition
+h	1	normal
+h	5	unknown
+h	6	notPresent
+O	eltexFanTable	1.3.6.1.4.1.89.83.1.1
+O	eltexPowerSupplyDescription	1.3.6.1.4.1.89.83.1.2.1.2
+O	eltexPowerSupplyEntry	1.3.6.1.4.1.89.83.1.2.1
+O	eltexPowerSupplyId	1.3.6.1.4.1.89.83.1.2.1.5
+O	eltexPowerSupplyStatus	1.3.6.1.4.1.89.83.1.2.1.3
+H	eltexPowerSupplyStatusDefinition
+h	1	normal
+h	2	warning
+h	3	critical
+h	4	shutdown
+h	5	notPresent
+h	6	notFunctioning
+O	eltexPowerSupplyTable	1.3.6.1.4.1.89.83.1.2
+O	eltexSensorDescription	1.3.6.1.4.1.89.83.2.1.1.1.6
+O	eltexSensorEntry	1.3.6.1.4.1.89.83.2.1.1.1
+O	eltexSensorId	1.3.6.1.4.1.89.83.2.1.1.1.3
+O	eltexSensorStatus	1.3.6.1.4.1.89.83.2.1.1.1.4
+O	eltexSensorTable	1.3.6.1.4.1.89.83.2.1.1
+O	eltexSensorType	1.3.6.1.4.1.89.83.2.1.1.1.1
+H	eltexSensorTypeDefinition
+h	10	rpm
+h	8	C
+O	eltexStackUnitType	1.3.6.1.4.1.89.107.3.0
+O	eltexStackUnitsNumber	1.3.6.1.4.1.89.53.8.0

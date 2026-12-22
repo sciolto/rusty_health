@@ -1,0 +1,68 @@
+M	ONEACCESS-SYS-MIB
+I	1.3.6.1.4.1.13191.10.3.3
+K
+O	oacExpIMSysFactory	1.3.6.1.4.1.13191.10.3.3.2.3
+O	oacExpIMSysFactoryHwRevision	1.3.6.1.4.1.13191.10.3.3.2.3.3
+O	oacExpIMSysFactoryProductSalesCode	1.3.6.1.4.1.13191.10.3.3.2.3.2
+O	oacExpIMSysFactorySupplierID	1.3.6.1.4.1.13191.10.3.3.2.3.1
+O	oacExpIMSysHardwareDescription	1.3.6.1.4.1.13191.10.3.3.2
+O	oacExpIMSysHwComponents	1.3.6.1.4.1.13191.10.3.3.2.2
+O	oacExpIMSysHwComponentsCount	1.3.6.1.4.1.13191.10.3.3.2.2.1
+O	oacExpIMSysHwComponentsEntry	1.3.6.1.4.1.13191.10.3.3.2.2.2.1
+O	oacExpIMSysHwComponentsTable	1.3.6.1.4.1.13191.10.3.3.2.2.2
+O	oacExpIMSysHwcClass	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.2
+O	oacExpIMSysHwcClassDefinition	ONEACCESS-SYS-MIB::OASysHwcClass
+O	oacExpIMSysHwcDescription	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.4
+O	oacExpIMSysHwcIndex	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.1
+O	oacExpIMSysHwcManufacturedDate	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.7
+O	oacExpIMSysHwcManufacturer	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.6
+O	oacExpIMSysHwcProductName	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.8
+O	oacExpIMSysHwcSerialNumber	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.5
+O	oacExpIMSysHwcType	1.3.6.1.4.1.13191.10.3.3.2.2.2.1.3
+O	oacExpIMSysHwcTypeDefinition	ONEACCESS-SYS-MIB::OASysHwcType
+O	oacExpIMSysStatistics	1.3.6.1.4.1.13191.10.3.3.1
+O	oacSysCpuStatistics	1.3.6.1.4.1.13191.10.3.3.1.2
+O	oacSysCpuUsed	1.3.6.1.4.1.13191.10.3.3.1.2.1
+O	oacSysCpuUsedCoreType	1.3.6.1.4.1.13191.10.3.3.1.2.3.1.2
+O	oacSysCpuUsedCoreTypeDefinition	ONEACCESS-SYS-MIB::OASysCoreType
+O	oacSysCpuUsedCoresCount	1.3.6.1.4.1.13191.10.3.3.1.2.2
+O	oacSysCpuUsedCoresEntry	1.3.6.1.4.1.13191.10.3.3.1.2.3.1
+O	oacSysCpuUsedCoresTable	1.3.6.1.4.1.13191.10.3.3.1.2.3
+O	oacSysCpuUsedIndex	1.3.6.1.4.1.13191.10.3.3.1.2.3.1.1
+O	oacSysCpuUsedOneMinuteValue	1.3.6.1.4.1.13191.10.3.3.1.2.3.1.4
+O	oacSysCpuUsedValue	1.3.6.1.4.1.13191.10.3.3.1.2.3.1.3
+O	oacSysIMSysMainBSPVersion	1.3.6.1.4.1.13191.10.3.3.2.1.5
+O	oacSysIMSysMainBoard	1.3.6.1.4.1.13191.10.3.3.2.1
+O	oacSysIMSysMainBootDateCreation	1.3.6.1.4.1.13191.10.3.3.2.1.7
+O	oacSysIMSysMainBootVersion	1.3.6.1.4.1.13191.10.3.3.2.1.6
+O	oacSysIMSysMainCPU	1.3.6.1.4.1.13191.10.3.3.2.1.4
+O	oacSysIMSysMainIdentifier	1.3.6.1.4.1.13191.10.3.3.2.1.1
+O	oacSysIMSysMainManufacturedDate	1.3.6.1.4.1.13191.10.3.3.2.1.3
+O	oacSysIMSysMainManufacturedIdentity	1.3.6.1.4.1.13191.10.3.3.2.1.2
+O	oacSysLastRebootCause	1.3.6.1.4.1.13191.10.3.3.1.3
+O	oacSysMIBModule	1.3.6.1.4.1.13191.1.100.671
+O	oacSysMemStatistics	1.3.6.1.4.1.13191.10.3.3.1.1
+O	oacSysMemoryAllocated	1.3.6.1.4.1.13191.10.3.3.1.1.2
+O	oacSysMemoryFree	1.3.6.1.4.1.13191.10.3.3.1.1.1
+O	oacSysMemoryTotal	1.3.6.1.4.1.13191.10.3.3.1.1.3
+O	oacSysMemoryUsed	1.3.6.1.4.1.13191.10.3.3.1.1.4
+O	oacSysSecureCrashlogCount	1.3.6.1.4.1.13191.10.3.3.1.100
+O	oacSysStartCaused	1.3.6.1.4.1.13191.10.3.3.1.200
+X
+D	OASysCoreType
+d	0	controlplane
+d	1	dataforwarding
+d	2	application
+d	3	mixed
+D	OASysHwcClass
+d	0	board
+d	1	cpu
+d	2	slot
+D	OASysHwcType
+d	0	mainboard
+d	1	microprocessor
+d	2	ram
+d	3	flash
+d	4	dsp
+d	5	uplink
+d	6	module

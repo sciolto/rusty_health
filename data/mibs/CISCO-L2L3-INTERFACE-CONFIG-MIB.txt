@@ -1,0 +1,12 @@
+M	CISCO-L2L3-INTERFACE-CONFIG-MIB
+K
+O	cL2L3IfEntry	1.3.6.1.4.1.9.9.151.1.1.1.1
+O	cL2L3IfModeAdmin	1.3.6.1.4.1.9.9.151.1.1.1.1.1
+O	cL2L3IfModeAdminDefinition	CISCO-L2L3-INTERFACE-CONFIG-MIB::CL2L3InterfaceMode
+O	cL2L3IfModeOper	1.3.6.1.4.1.9.9.151.1.1.1.1.2
+O	cL2L3IfModeOperDefinition	CISCO-L2L3-INTERFACE-CONFIG-MIB::CL2L3InterfaceMode
+O	cL2L3IfTable	1.3.6.1.4.1.9.9.151.1.1.1
+X
+D	CL2L3InterfaceMode
+d	1	routed
+d	2	switchport

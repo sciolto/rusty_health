@@ -1,0 +1,427 @@
+[ios] 1.3.6.1.4.1.9.1.516 Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 15.0(2)SE4, RELEASE SOFTWARE (fc1)
+scalar CISCO-ENVMON-MIB ciscoEnvMonPresent=9
+table CISCO-ENVMON-MIB ciscoEnvMonFanStatusTable {1~3} ciscoEnvMonFanStatusIndex=-
+table CISCO-ENVMON-MIB ciscoEnvMonTemperatureStatusTable 1,2?,3? ciscoEnvMonTemperatureStatusValue=20~70 ciscoEnvMonTemperatureThreshold=60/0 ciscoEnvMonTemperatureStatusIndex=-
+table CISCO-ENVMON-MIB ciscoEnvMonSupplyStatusTable 1,2 ciscoEnvMonSupplyStatusIndex=-
+table CISCO-ENVMON-MIB ciscoEnvMonVoltageStatusTable 1?,2? ciscoEnvMonVoltageStatusValue=0~12000 ciscoEnvMonVoltageThresholdLow=3000 ciscoEnvMonVoltageThresholdHigh=11000 ciscoEnvMonVoltageStatusIndex=-
+drop CISCO-ENVMON-MIB ciscoEnvMonFanStatusTable 2
+drop CISCO-ENVMON-MIB ciscoEnvMonTemperatureStatusTable 3
+table ENTITY-MIB entPhysicalTable {1~6} entPhysicalName=Switch_*/Slot_*
+table CISCO-PROCESS-MIB cpmCPUTotalTable 1,2? cpmCPUTotalPhysicalIndex=*/0/99 cpmCPUTotal5minRev=0~99 cpmCPUMemoryUsed=-/1000~9000 cpmCPUMemoryFree=1000~9000 cpmCPUMemoryHCUsed=-/1000~900000 cpmCPUMemoryUsedOvrflw=-/0/1 cpmCPUMemoryFreeOvrflw=-/0/1
+table CISCO-MEMORY-POOL-MIB ciscoMemoryPoolTable 1,2 ciscoMemoryPoolUsed=1000~90000 ciscoMemoryPoolFree=1000~50000 ciscoMemoryPoolName=Processor/I/O/lsmpi_io
+drop CISCO-MEMORY-POOL-MIB ciscoMemoryPoolTable 2
+scalar CISCO-CONFIG-MAN-MIB ccmHistoryRunningLastChanged=1000~207187000 ccmHistoryRunningLastSaved=1000~207187000 ccmHistoryStartupLastChanged=1000~207187000
+table CISCO-STACKWISE-MIB cswSwitchInfoTable 1001,2001,3001? cswSwitchNumCurrent=*
+table CISCO-STACKWISE-MIB cswStackPortInfoTable 5001,5002? cswStackPortNeighbor=*
+scalar CISCO-STACKWISE-MIB cswRingRedundant cswMaxSwitchNum=9
+scalar OLD-CISCO-CPU-MIB avgBusy1=0~99 avgBusy5=0~99
+drop CISCO-STACKWISE-MIB cswSwitchInfoTable 3
+table CISCO-LICENSE-MGMT-MIB clmgmtLicenseInfoTable 1.1.1.1,1.1.1.2,1.1.1.3? clmgmtLicenseValidityPeriodRemaining=0~2000000
+table CISCO-RTTMON-MIB rttMonCtrlAdminTable {10~14} rttMonCtrlAdminRttType=1/2/9/5 rttMonCtrlAdminTag=-/tag* rttMonCtrlAdminLongTag=-
+table CISCO-RTTMON-MIB rttMonCtrlOperTable {10~14} rttMonCtrlOperState=6/6/6/1 rttMonCtrlOperConnectionLostOccurred=2/2/2/2/1 rttMonCtrlOperTimeoutOccurred=2/2/2/2/1 rttMonCtrlOperOverThresholdOccurred=2/2/2/2/1 rttMonCtrlOperVerifyErrorOccurred=2
+table CISCO-RTTMON-MIB rttMonLatestRttOperTable {10~14} rttMonLatestRttOperSense=1/1/1/4 rttMonLatestRttOperAddress=x:0A00000A
+table CISCO-RTTMON-MIB rttMonEchoAdminTable {10~14} rttMonEchoAdminTargetAddress=x:0A000001/x:C0A80105/- rttMonEchoAdminSourceAddress=x:0A000001 rttMonEchoAdminTargetAddressString=-
+table CISCO-RTTMON-MIB rttMonLatestJitterOperTable {10~13} rttMonLatestJitterOperNumOfRTT=0/1/10~100 rttMonLatestJitterOperRTTSum=100~90000 rttMonLatestJitterOperRTTSum2=1000~900000 rttMonLatestJitterOperMOS=100~480 rttMonLatestJitterOperICPIF=0~40 rttMonLatestJitterOperRTTSumHigh=0/0/1 rttMonLatestJitterOperRTTSum2High=0/0/1 rttMonLatestJitterOperPacketLossSD=0/0/3 rttMonLatestJitterOperPacketLossDS=0/0/2 rttMonLatestJitterOperPacketMIA=0/0/1
+mode hardware-health
+mode hardware-health --report short
+mode hardware-health --mitigation ok
+mode hardware-health --blacklist '(.*1.*)'
+mode cpu-load
+mode cpu-load --warning 50 --critical 60
+mode memory-usage
+mode check-config
+mode check-config --mitigation warning
+mode chassis-hardware-health
+mode chassis-hardware-health --lookback 100
+mode check-licenses
+mode check-rtt
+mode check-rtt --name 'tag.*' --regexp
+mode check-rtt --name tag11
+mode uptime
+
+[iosxe] 1.3.6.1.4.1.9.1.2494 Cisco IOS Software [Fuji], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 16.9.4, RELEASE SOFTWARE (fc2)
+table ENTITY-MIB entPhysicalTable {1~12} entPhysicalVendorType=o:1.3.6.1.4.1.9.12.3.1.9.1
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcFanTrayStatusTable {1~3}
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcFRUPowerStatusTable {4~5}
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcFRUPowerSupplyGroupTable 1
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcModuleTable {6~8} cefcModuleStatusLastChangeTime=1000~207187000
+table CISCO-ENTITY-SENSOR-MIB entSensorValueTable {9~12} entSensorValue=0~90 entSensorPrecision=0/1 entSensorScale=9/8 entSensorMeasuredEntity=0/1
+table CISCO-ENTITY-SENSOR-MIB entSensorThresholdTable {9~12}.{1~4} entSensorThresholdValue=0~100
+drop CISCO-ENTITY-SENSOR-MIB entSensorThresholdTable 3
+table CISCO-ENHANCED-MEMPOOL-MIB cempMemPoolTable 1.1,2.1,2.2 cempMemPoolUsed=1000~90000 cempMemPoolFree=1000~50000 cempMemPoolHCUsed=-/1000~90000 cempMemPoolHCFree=1000~50000 cempMemPoolName=Processor/reserved
+table CISCO-PROCESS-MIB cpmCPUTotalTable 1,2 cpmCPUTotalPhysicalIndex=1 cpmCPUTotal5minRev=0~99 cpmCPUMemoryUsed=1000~9000 cpmCPUMemoryFree=1000~9000 cpmCPUMemoryHCUsed=-/1000~900000 cpmCPUMemoryHCFree=1000~900000
+table CISCO-ENTITY-QFP-MIB ceqfpUtilizationTable 3.{1~4} ceqfpUtilProcessingLoad=0~99
+table CISCO-ENTITY-QFP-MIB ceqfpMemoryResourceTable 3.1 ceqfpMemoryResTotal=100000 ceqfpMemoryResInUse=1000~99000 ceqfpMemoryResRisingThreshold=95 ceqfpMemoryResFallingThreshold=90
+table CISCO-IETF-NAT-MIB cnatProtocolStatsTable {1~3} cnatProtocolStatsInTranslate=+0~9000 cnatProtocolStatsOutTranslate=+0~9000 cnatProtocolStatsRejectCount=+0~900
+scalar CISCO-IETF-NAT-MIB cnatAddrBindNumberOfEntries=0~100 cnatAddrPortBindNumberOfEntries=0~100
+scalar CISCO-SMART-LIC-MIB ciscoSlaEnabled
+table CISCO-SMART-LIC-MIB ciscoSlaEntitlementInfoTable {1~3}
+table CISCO-SMART-LIC-MIB ciscoSlaRegistrationStatusInfoTable 1
+table CISCO-SMART-LIC-MIB ciscoSlaAuthorizationInfoTable 1 ciscoSlaAuthComplianceStatus=AUTHORIZED/AUTHORIZED_-_RESERVED/OUT_OF_COMPLIANCE ciscoSlaAuthExpireTime=1999000000~2002000000 ciscoSlaAuthEvalPeriodLeft=1999000000~2002000000 ciscoSlaAuthOOCStartTime=0/-/1999000000
+scalar CISCO-FIREWALL-MIB cfwBasicEventsTableLastRow=1
+table CISCO-FIREWALL-MIB cfwConnectionStatTable 40.6,40.7 cfwConnectionStatValue=0~900000 cfwConnectionStatCount=0~900000
+table CISCO-FIREWALL-MIB cfwHardwareStatusTable {5~7} cfwHardwareStatusDetail=Active_unit/Standby_unit/Failover_Off cfwHardwareInformation=info_*
+table CISCO-BGP4-MIB cbgpPeer2Table 1.4.10.0.0.{1~3},2.16.32.1.13.184.0.0.0.0.0.0.0.0.0.0.0.1? cbgpPeer2RemoteAs=65001/65002 cbgpPeer2FsmEstablishedTime=100~900000 cbgpPeer2LastError=x:0000/x:0402/x:0606 cbgpPeer2LocalAddr=x:0A0000FE/- cbgpPeer2State=6/6/1/3
+table CISCO-EIGRP-MIB cEigrpVpnTable 0
+table CISCO-EIGRP-MIB cEigrpPeerTable 0.100.{0~2},0.200.0? cEigrpPeerAddr=10.0.0.*/10.1.0.*/10.2.0.* cEigrpUpTime=100~99999 cEigrpPeerAddrType=1
+table CISCO-EIGRP-MIB cEigrpTraffStatsTable 0.100,0.200 cEigrpAsRouterId=1.1.1.* cEigrpAsRouterIdType=1
+mode hardware-health
+mode hardware-health --mitigation ok
+mode cpu-load
+mode memory-usage
+mode interface-nat-count-sessions
+mode interface-nat-rejects
+mode check-licenses
+mode check-connections
+mode count-connections
+mode ha-role
+mode ha-role --role standby
+mode bgp-peer-status
+mode bgp-peer-status --name 10.0.0.1
+mode bgp-peer-status --name 10.0.0.1 --name2 65001
+mode bgp-peer-status --name 10.0.0.1,10.0.0.2 --name2 grp
+mode count-bgp-peers
+mode watch-bgp-peers
+mode list-bgp-peers
+mode eigrp-peer-status
+mode eigrp-peer-status --name 10.0.0.1
+mode eigrp-peer-status --name2 1.1.1.100
+mode count-eigrp-peers
+mode watch-eigrp-peers
+mode list-eigrp-peers
+mode check-config
+mode vpn-status
+
+[alarm] 1.3.6.1.4.1.9.1.2068 Cisco IOS Software, ASR900 Software, Version 15.5(3)S1, RELEASE SOFTWARE
+table ENTITY-MIB entPhysicalTable {1~3} entPhysicalVendorType=o:1.3.6.1.4.1.9.12.3.1.9.1/o:1.3.6.1.4.1.9.12.3.1.9.2
+table CISCO-ENTITY-ALARM-MIB ceAlarmTable {1~3} ceAlarmList=x:00/x:03/x:80010000/-
+table CISCO-ENTITY-ALARM-MIB ceAlarmDescrMapTable {1~2} ceAlarmDescrVendorType=o:1.3.6.1.4.1.9.12.3.1.9.1/o:1.3.6.1.4.1.9.12.3.1.9.2
+table CISCO-ENTITY-ALARM-MIB ceAlarmDescrTable {1~2}.{0~8}
+mode hardware-health
+
+[nxos] 1.3.6.1.4.1.9.12.3.1.3.1084 Cisco NX-OS(tm) n5000, Software (n5000-uk9), Version 7.3(2)N1(1), RELEASE SOFTWARE Copyright (c) 2002-2012 by Cisco Systems, Inc.
+table ENTITY-MIB entPhysicalTable {1~12} entPhysicalDescr=L3_DAUGHTER_CARD/Module_*/Fex-10*_Nexus entPhysicalClass=3/9 entPhysicalModelName=N2K-* entPhysicalSerialNum=SN* entPhysicalName=Fex-10*
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcFanTrayStatusTable {1~3}
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcFRUPowerStatusTable {4~5}
+table CISCO-ENTITY-FRU-CONTROL-MIB cefcModuleTable {6~8} cefcModuleStatusLastChangeTime=1000~207187000
+table CISCO-ENTITY-SENSOR-MIB entSensorValueTable {9~12} entSensorValue=0~90 entSensorPrecision=0/1 entSensorScale=9/8 entSensorMeasuredEntity=0/1
+table CISCO-ENTITY-SENSOR-MIB entSensorThresholdTable {9~12}.{1~4} entSensorThresholdValue=0~100
+scalar CISCO-SYSTEM-EXT-MIB cseSysCPUUtilization=0~99 cseSysMemoryUtilization=0~99/-
+table CISCO-PROCESS-MIB cpmCPUTotalTable 1 cpmCPUTotalPhysicalIndex=0/1 cpmCPUTotal5minRev=0~99
+table CISCO-FEATURE-CONTROL-MIB cfcFeatureCtrlTable {1~3} cfcFeatureCtrlName=fex/ospf
+table CISCO-ETHERNET-FABRIC-EXTENDER-MIB cefexConfigTable 101,102?,103? cefexConfigExtenderName=FEX0*
+drop CISCO-ETHERNET-FABRIC-EXTENDER-MIB cefexConfigTable 2
+scalar CISCO-CONFIG-MAN-MIB ccmHistoryRunningLastChanged=1000~207187000 ccmHistoryRunningLastSaved=1000~207187000 ccmHistoryStartupLastChanged=1000~207187000
+mode hardware-health
+mode hardware-health --nosensors
+mode cpu-load
+mode memory-usage
+mode watch-fexes
+mode check-config
+mode uptime
+
+[asa] 1.3.6.1.4.1.9.1.1195 Cisco Adaptive Security Appliance Version 9.1(3)
+table ENTITY-MIB entPhysicalTable {1~8} entPhysicalVendorType=o:1.3.6.1.4.1.9.12.3.1.9.1
+table CISCO-ENTITY-SENSOR-MIB entSensorValueTable {4~5} entSensorValue=0~90 entSensorPrecision=0/1 entSensorScale=9
+table ENTITY-SENSOR-MIB entPhySensorTable {5~8} entPhySensorValue=0~90 entPhySensorScale=9 entPhySensorPrecision=0 entPhySensorUnitsDisplay=celsius/rpm
+table CISCO-ENTITY-ALARM-MIB ceAlarmTable {1~3} ceAlarmList=x:00/-
+table CISCO-FIREWALL-MIB cfwConnectionStatTable 40.6,40.7 cfwConnectionStatValue=0~900000 cfwConnectionStatCount=0~900000
+table CISCO-FIREWALL-MIB cfwHardwareStatusTable {5~7} cfwHardwareStatusValue=9/10 cfwHardwareStatusDetail=Active_unit/Standby_unit/Failover_Off cfwHardwareInformation=Primary_unit/Secondary_unit_(this_device)/Failover_LAN_Interface
+scalar CISCO-IPSEC-FLOW-MONITOR-MIB cikeGlobalActiveTunnels=1~5 cikeGlobalPreviousTunnels=+0~3 cipSecGlobalActiveTunnels=1~5 cipSecGlobalPreviousTunnels=+0~3 cipSecFailTableSize=200
+table CISCO-IPSEC-FLOW-MONITOR-MIB cikeTunnelTable 1,2,3? cikeTunLocalAddr=x:0A000001 cikeTunRemoteAddr=x:C0A80101/x:C0A80102/x:C0A80103 cikeTunLocalName=-/hq cikeTunRemoteName=-/branch*
+table CISCO-IPSEC-FLOW-MONITOR-MIB cikeFailTable {7~9} cikeFailTime=207000000~207187000 cikeFailLocalAddr=x:0A000001/- cikeFailRemoteAddr=x:C0A80101/x:C0A80102/- cikeFailLocalValue=10.0.0.1/me cikeFailRemoteValue=192.168.1.1/you/-
+table CISCO-IPSEC-FLOW-MONITOR-MIB cipSecFailTable {3~5} cipSecFailTime=207000000~207187000 cipSecFailPktDstAddr=x:C0A80101/x:C0A80102/- cipSecFailPktSrcAddr=x:0A000001/-
+scalar CISCO-REMOTE-ACCESS-MONITOR-MIB crasNumUsers=0~100 crasMaxUsersSupportable=100/0 crasNumGroups=0~10 crasMaxGroupsSupportable=0/10 crasNumSessions=0~100 crasThrMaxSessions=0/80 crasMaxSessionsSupportable=100/0 crasNumTotalFailures=+0~400 crasIPSecNumSessions=0~50 crasIPSecCumulateSessions=+0~500
+mode hardware-health
+mode check-connections
+mode count-connections
+mode count-users
+mode count-connections --warning 100 --critical 1000
+mode ha-role
+mode ha-role --role active
+mode ha-role --role standby
+mode vpn-status
+mode vpn-status --name 192.168.1.1
+mode vpn-status --name 192.168.1.9 --lookback 600
+mode vpn-status --name '192.*' --regexp --mitigation warning
+mode vpn-sessions
+mode vpn-sessions --warningx sessions_per_sec=1 --criticalx sessions_per_sec=2
+mode cpu-load
+mode memory-usage
+mode interface-nat-count-sessions
+
+[wlc] 1.3.6.1.4.1.9.1.1069 Cisco Controller
+scalar AIRESPACE-SWITCHING-MIB agentInventorySysDescription=Cisco_Controller agentInventoryMachineModel=AIR-CT5508-K9 agentSwitchInfoPowerSupply1Present=1/2 agentSwitchInfoPowerSupply1Operational=1/2 agentSwitchInfoPowerSupply2Present=1/2 agentSwitchInfoPowerSupply2Operational=1/2 agentCurrentCPUUtilization=0~99 agentTotalMemory=1000000 agentFreeMemory=0~999999/0
+scalar AIRESPACE-WIRELESS-MIB bsnOperatingTemperatureEnvironment bsnSensorTemperature=0~70 bsnTemperatureAlarmLowLimit=0 bsnTemperatureAlarmHighLimit=65
+scalar CISCO-LWAPP-HA-MIB::2017 cLHaPrimaryUnit cLHaNetworkFailOver cLHaBulkSyncStatus=Complete/In_progress cLHaPeerHotStandbyEvent
+drop CISCO-LWAPP-HA-MIB::2017 cLHaNetworkFailOver 2
+table AIRESPACE-WIRELESS-MIB bsnAPTable 0.1.2.3.4.{1~3},0.1.2.3.4.4?,0.1.2.3.4.5? bsnAPName=ap*
+table AIRESPACE-WIRELESS-MIB bsnAPIfTable 0.1.2.3.4.{1~5}.{0~1} bsnAPIfSlotId=*
+table AIRESPACE-WIRELESS-MIB bsnAPIfLoadParametersTable 0.1.2.3.4.{1~5}.{0~1} bsnAPIfLoadNumOfClients=0~20
+table AIRESPACE-WIRELESS-MIB bsnMobileStationTable 1.1.1.1.1.{1~6} bsnMobileStationSsid=guest/corp
+table CISCO-LWAPP-CDP-MIB clcCdpApCacheTable 0.1.2.3.4.{1~5}.1.1 clcCdpApCacheApName=ap1/ap2/ap3/ap4/ap5
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode ha-status
+mode accesspoint-status
+mode accesspoint-status --report short
+mode accesspoint-status --name ap1
+mode accesspoint-status --name 'ap[12]' --regexp
+mode accesspoint-status --name nix
+mode count-accesspoints
+mode watch-accesspoints
+mode watch-accesspoints --lookback 0
+mode watch-accesspoints --report long --lookback 10
+mode count-accesspoint-clients
+mode count-accesspoint-clients --name corp
+mode list-accesspoints
+mode uptime
+
+[wlc-old] 1.3.6.1.4.1.9.1.1069 Cisco Controller
+scalar CISCO-LWAPP-HA-MIB::2012 cLHaPrimaryUnit cLHaNetworkFailOver cLHaBulkSyncStatus=Complete/In_progress
+table AIRESPACE-WIRELESS-MIB bsnAPTable 0.1.2.3.4.1? bsnAPName=ap*/-
+mode ha-status
+mode ha-status --mitigation ok
+mode accesspoint-status
+mode count-accesspoints
+
+[asyncos] 1.3.6.1.4.1.15497.1.1 Cisco IronPort Model C370, AsyncOS Version: 7.6.2-014, Build Date: 2012-11-02, Serial #: 7845C4FA0911-DGGN1R1
+scalar ASYNCOS-MAIL-MIB perCentCPUUtilization=0~99 perCentMemoryUtilization=0~99 memoryAvailabilityStatus
+table ASYNCOS-MAIL-MIB fanTable 1,2 fanRPMs=1000~9000
+table ASYNCOS-MAIL-MIB temperatureTable 1,2 degreesCelsius=20~80
+table ASYNCOS-MAIL-MIB powerSupplyTable 1,2
+table ASYNCOS-MAIL-MIB raidTable 1,2
+table ASYNCOS-MAIL-MIB keyExpirationTable 1,2,3 keyDescription=IronPort_Anti-Spam/Sophos_Anti-Virus/Incoming_Mail_Handling keySecondsUntilExpire=0~3000000
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode check-licenses
+
+[cucm] 1.3.6.1.4.1.9.1.1348 Hardware:VMware, 1 Intel(R) Xeon(R) CPU, Software:UCOS 5.0.0.0-2
+table CISCO-CCM-MIB ccmTable 1,2? ccmName=cm*
+scalar CISCO-CCM-MIB ccmRegisteredPhones=0~900 ccmUnregisteredPhones=0~30 ccmRejectedPhones=0~200
+drop CISCO-CCM-MIB ccmRegisteredPhones 3
+drop CISCO-CCM-MIB ccmTable 4
+table HOST-RESOURCES-MIB hrProcessorTable 1,2 hrProcessorLoad=0~99
+table HOST-RESOURCES-MIB hrStorageTable 1,2,3 hrStorageType=o:1.3.6.1.2.1.25.2.1.2/o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=Physical_memory/Virtual_memory/disk* hrStorageAllocationUnits=1024 hrStorageSize=100000 hrStorageUsed=0~100000
+mode phone-cm-status
+mode phone-cm-status --mitigation ok
+mode phone-status
+mode cpu-load
+mode memory-usage
+mode hardware-health
+
+[sb] 1.3.6.1.4.1.9.6.1.83.28.1 SG300-28 28-Port Gigabit Managed Switch
+table CISCOSB-HWENVIROMENT rlEnvMonFanStatusTable 1,2
+table CISCOSB-HWENVIROMENT rlEnvMonSupplyStatusTable 1,2
+scalar CISCOSB-RNDMNG rlCpuUtilDuringLast5Minutes=0~99/101
+mode hardware-health
+mode cpu-load
+mode memory-usage
+
+[viptela] 1.3.6.1.4.1.9.1.99999 Cisco Viptela SmartPhone vEdge
+scalar VIPTELA-OPER-SYSTEM systemStatusDiskUse=0~99 systemStatusState=0/green/yellow/red/x systemStatusSystemStateDescription=all_fine systemStatusCpuIdle=0~99 systemStatusMin5Avg=0~99 systemStatusMemTotal=1000 systemStatusMemUsed=0~999
+table VIPTELA-SECURITY controlSummaryTable 0,1? controlSummaryVedgeCounts=0~50/-
+table VIPTELA-SECURITY controlConnectionsTable 0.{1~5}.1.4.10.0.0.1.12346.12346.1 controlConnectionsState=3/3/1
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode sdwan-control-vedge-count
+mode sdwan-control-vedge-count --lookback 0.1
+mode sdwan-control-connections
+mode sdwan-management-connections
+mode sdwan-session-availability
+
+[sdwan] 1.3.6.1.4.1.9.1.2862 Cisco IOS Software [Bengaluru], ISR Software, Version 17.6.3a, RELEASE SOFTWARE (fc1)
+scalar CISCO-SDWAN-OPER-SYSTEM-MIB systemStatusDiskUse=0~99 systemStatusState=0/green/yellow/red/x systemStatusSystemStateDescription=all_fine systemStatusCpuIdle=0~99 systemStatusMin5Avg=0~99 systemStatusLinuxCpuCount=4/2 systemStatusMemTotal=1000/0 systemStatusMemUsed=0~999
+scalar CISCO-SDWAN-BFD-MIB bfdSummaryBfdSessionsTotal=10/0 bfdSummaryBfdSessionsUp=0~10
+scalar CISCO-SDWAN-SECURITY-MIB controlSummaryVsmartCounts=0~3 controlSummaryVmanageCounts=0~3/-
+table CISCO-SDWAN-SECURITY-MIB controlConnectionsTable 0.{1~5}.1.4.10.0.0.1.12346.12346.1
+table CISCO-SDWAN-APP-ROUTE-MIB appRouteStatisticsTable 4.10.0.0.1.10.0.1.{1~3}.12346.12366.{1~2} appRouteStatisticsLocalColor=1/2 appRouteStatisticsRemoteColor=1/2
+table CISCO-SDWAN-APP-ROUTE-MIB appRouteStatisticsAppProbeClassTable 4.10.0.0.1.10.0.1.{1~3}.12346.12366.{1~2}.1 appRouteStatisticsAppProbeClassMeanLoss=0/0/0~6 appRouteStatisticsAppProbeClassMeanLatency=0~90 appRouteStatisticsAppProbeClassMeanJitter=0~110
+drop CISCO-SDWAN-APP-ROUTE-MIB appRouteStatisticsAppProbeClassTable 5
+table ENTITY-MIB entPhysicalTable {1~3}
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode sdwan-session-availability
+mode sdwan-control-vsmart-count
+mode sdwan-control-vmanage-count
+mode sdwan-control-vedge-count
+mode sdwan-control-connections
+mode sdwan-management-connections
+mode sdwan-route-quality
+mode sdwan-route-quality --name 10.0.1.2
+mode sdwan-route-quality --name 10.0.1.9
+mode sdwan-route-quality --warningx broken_routes_pct=20 --criticalx broken_routes_pct=60
+
+[ucs] 1.3.6.1.4.1.9.1.1682 Cisco Integrated Management Controller(CIMC) [UCS C240 M4SX], Firmware Version 2.0(4c) Copyright (c) 2008-2012, Cisco Systems, Inc.
+table CISCO-UNIFIED-COMPUTING-PROCESSOR-MIB cucsProcessorEnvStatsTable {1~2} cucsProcessorEnvStatsDn=cpu* cucsProcessorEnvStatsTemperature=30~70
+table CISCO-UNIFIED-COMPUTING-PROCESSOR-MIB cucsProcessorUnitTable {1~2}
+table CISCO-UNIFIED-COMPUTING-MEMORY-MIB cucsMemoryUnitTable {1~3}
+table CISCO-UNIFIED-COMPUTING-COMPUTE-MIB cucsComputeRackUnitTable 1
+table CISCO-UNIFIED-COMPUTING-COMPUTE-MIB cucsComputeRackUnitMbTempStatsTable 1
+table CISCO-UNIFIED-COMPUTING-EQUIPMENT-MIB cucsEquipmentFanTable {1~2}
+table CISCO-UNIFIED-COMPUTING-EQUIPMENT-MIB cucsEquipmentPsuTable {1~2}
+table CISCO-UNIFIED-COMPUTING-EQUIPMENT-MIB cucsEquipmentHealthLedTable {1~2}
+table CISCO-UNIFIED-COMPUTING-STORAGE-MIB cucsStorageControllerTable 1
+table CISCO-UNIFIED-COMPUTING-STORAGE-MIB cucsStorageLocalDiskTable {1~3}
+table CISCO-UNIFIED-COMPUTING-STORAGE-MIB cucsStorageLocalLunTable 1
+table CISCO-UNIFIED-COMPUTING-STORAGE-MIB cucsStorageRaidBatteryTable 1
+mode hardware-health
+mode hardware-health --subsystem cpu_subsystem
+mode hardware-health --subsystem cpu_subsystem,mem_subsystem
+mode hardware-health --subsystem nix
+mode cpu-load
+
+[firepower] 1.3.6.1.4.1.9.1.2313 Cisco FX-OS(tm) fp4100, Software (fp4k-k9), Version 5.0(3)N2(4.11), RELEASE SOFTWARE
+scalar CISCO-FIREPOWER-AP-MIB
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentChassisStatsTable 1
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentPOSTTable 1,2
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentSwitchCardTable 1
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentFanModuleTable 1,2
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentFanTable 1,2 cfprApEquipmentFanDn=fan*
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentFanStatsTable 1,2 cfprApEquipmentFanStatsDn=fan*/stats
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentPsuTable 1,2 cfprApEquipmentPsuDn=psu*
+table CISCO-FIREPOWER-AP-EQUIPMENT-MIB cfprApEquipmentPsuStatsTable 1,2 cfprApEquipmentPsuStatsDn=psu*/stats
+table ENTITY-MIB entPhysicalTable {1~3}
+table UCD-SNMP-MIB laTable {1~3} laNames=Load-1/Load-5 laLoad=0.5/3.25/12 laLoadFloat=-
+table CISCO-MEMORY-POOL-MIB ciscoMemoryPoolTable 1 ciscoMemoryPoolUsed=1000~90000 ciscoMemoryPoolFree=1000~50000
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode check-connections
+
+[catold] 1.3.6.1.4.1.9.1.283 Cisco Internetwork Operating System Software IOS (tm) c6sup2_rp Software, Version 12.1(26)E1, RELEASE SOFTWARE
+table IFMIB ifTable {1~3} ifIndex=* ifDescr=Gi0/x* ifType=6 ifSpeed=1000000000 ifInOctets=+0~90000 ifOutOctets=+0~90000 ifInUcastPkts=+0~5000 ifOutUcastPkts=+0~5000 ifInDiscards=0 ifOutDiscards=0 ifInErrors=0 ifOutErrors=0 ifLastChange=1000
+table IFMIB ifXTable {1~3} ifName=Gi* ifAlias=-/uplink*
+table IFMIB ifStackTable 0.1,1.0,2.3
+table OLD-CISCO-INTERFACES-MIB lifTable 1,2,3? locIfInCRC=+0~200
+scalar CISCO-PORT-SECURITY-MIB cpsGlobalPortSecurityEnable
+table CISCO-PORT-SECURITY-MIB cpsIfConfigTable 1,2,3? cpsIfSecureLastMacAddress=x:0011223344AA/-
+table CISCO-ERR-DISABLE-MIB cErrDisableIfStatusTable 1.0?,2.10?
+scalar CISCO-STACK-MIB chassisPs1Status chassisPs2Status chassisFanStatus chassisMinorAlarm chassisMajorAlarm chassisTempAlarm
+table CISCO-STACK-MIB moduleTable 1,2,3? moduleSerialNumberString=SN* moduleModel=WS-*
+mode interface-etherstats
+mode interface-etherstats --report short
+mode interface-etherstats --name Gi0/x1
+mode interface-etherstats --report locIfInCRC
+mode interface-security
+mode interface-security --name Gi0/x1
+mode interface-errdisabled
+mode interface-stack-status
+mode chassis-hardware-health
+mode interface-health
+
+[linux] 1.3.6.1.4.1.8072.3.2.10 Linux srv01 5.14.0-70.el9.x86_64 #1 SMP PREEMPT Thu Mar 24 12:42:02 UTC 2022 x86_64
+scalar HOST-RESOURCES-MIB hrSystemUptime=90000000 hrSystemDate=x:07F11D050E14320000002B0000/x:07F10512032114002B0000
+table HOST-RESOURCES-MIB hrProcessorTable 768,769 hrProcessorLoad=0~99
+table HOST-RESOURCES-MIB hrStorageTable {1~2},{31~34} hrStorageType=o:1.3.6.1.2.1.25.2.1.2/o:1.3.6.1.2.1.25.2.1.4/o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=/mnt*/C:\_Label:_Serial_Number_8a/ hrStorageAllocationUnits=4096 hrStorageSize=100000 hrStorageUsed=0~100000
+table HOST-RESOURCES-MIB hrDeviceTable {1~4} hrDeviceStatus=2/2/1/3/5
+table LM-SENSORS-MIB lmFanSensorsTable 1,2 lmFanSensorsValue=0~9000 lmFanSensorsDevice=fan*/CPU_Fan
+table LM-SENSORS-MIB lmTempSensorsTable 1,2 lmTempSensorsValue=20000~90000 lmTempSensorsDevice=temp*/Core_*
+drop LM-SENSORS-MIB lmFanSensorsTable 2
+scalar UCD-SNMP-MIB ssCpuUser=5 ssCpuSystem=6 ssCpuIdle=80 ssCpuRawUser=+0~9000 ssCpuRawNice=+0~10 ssCpuRawSystem=+0~5000 ssCpuRawIdle=+1000~90000 ssCpuRawWait=+0~900 ssCpuRawKernel=+0~90 ssCpuRawInterrupt=+0~90 ssCpuRawSoftIRQ=+0~90
+scalar UCD-SNMP-MIB memTotalReal=8000000 memAvailReal=100~4000000 memBuffer=10~40000 memCached=10~4000000 memTotalSwap=2000000/0 memAvailSwap=0~2000000 memMinimumSwap=16000 memSwapError=0/0/1 memSwapErrorMsg=/Running_out_of_swap_space
+table UCD-SNMP-MIB laTable {1~3} laNames=Load-1/Load-5/Load-15 laLoad=0.5/3.25/12 laLoadFloat=-
+table UCD-SNMP-MIB prTable {1~3} prNames=sshd/crond/mysqld prMin=1/0 prMax=0/4 prCount=0~6 prErrorFlag=0/0/1 prErrMessage=Too_many_processes/
+table UCD-SNMP-MIB dskTable {1~3} dskPath=/data*/ dskDevice=/dev/sda* dskMinPercent=10/-1 dskMinimum=-1/10000 dskTotal=1000000 dskAvail=0~400000 dskUsed=100000~900000 dskErrorFlag=0/0/1 dskErrorMsg=/too_full dskTotalLow=-/1000000 dskTotalHigh=0/1 dskAvailLow=0~300000 dskAvailHigh=0 dskUsedLow=1000 dskUsedHigh=0
+mode hardware-health
+mode hardware-health --multiline
+mode cpu-load
+mode cpu-load --warningx cpu_usage=10 --criticalx load_1=1
+mode memory-usage
+mode memory-usage --mitigation warning
+mode memory-usage --units MB
+mode disk-usage
+mode disk-usage --name /data1
+mode disk-usage --name 'data[12]' --regexp --warning 50: --critical 20:
+mode process-status
+mode process-status --name sshd
+mode process-status --name nix
+mode uptime
+
+[ucd] 1.3.6.1.4.1.8072.3.2.255 Some Appliance 4711
+scalar UCD-SNMP-MIB ssCpuUser=5 ssCpuSystem=6 ssCpuIdle=80 memTotalReal=8000000 memAvailReal=100~4000000 memTotalSwap=2000000 memAvailSwap=0~2000000 memMinimumSwap=16000 memSwapError=0
+table UCD-SNMP-MIB laTable {1~3} laNames=Load-1/Load-5/Load-15 laLoad=0.5/3.25/12 laLoadFloat=-
+table UCD-SNMP-MIB dskTable 1 dskPath=/ dskMinPercent=10/-1 dskMinimum=-1/10000 dskTotal=1000000 dskAvail=0~400000 dskUsed=100000~900000 dskErrorFlag=0 dskTotalLow=- dskAvailLow=-
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode uptime
+mode disk-usage --servertype generic_ucd
+mode hardware-health --servertype generic_ucd
+mode cpu-load --servertype generic_ucd
+mode memory-usage --servertype generic_ucd
+mode process-status --servertype generic_ucd
+mode cpu-load --servertype linuxlocal
+
+[hr] 1.3.6.1.4.1.99999.7 Unknown Host Thing
+scalar HOST-RESOURCES-MIB hrSystemUptime=90000000
+table HOST-RESOURCES-MIB hrProcessorTable 1,2? hrProcessorLoad=0~99
+table HOST-RESOURCES-MIB hrStorageTable {1~4} hrStorageType=o:1.3.6.1.2.1.25.2.1.2/o:1.3.6.1.2.1.25.2.1.4 hrStorageDescr=part* hrStorageAllocationUnits=1024 hrStorageSize=100000/0 hrStorageUsed=0~100000
+table HOST-RESOURCES-MIB hrDeviceTable {1~4}
+mode hardware-health
+mode cpu-load
+mode memory-usage
+mode uptime
+mode hardware-health --servertype linux
+mode hardware-health --servertype generic_hostresources
+mode cpu-load --servertype generic_hostresources
+mode memory-usage --servertype generic_hostresources
+mode uptime --servertype generic_hostresources
+
+[router] 1.3.6.1.4.1.99999.8 Unknown Router 1.0
+scalar BGP4-MIB bgpLocalAs=65000
+table BGP4-MIB bgpPeerTable 10.0.0.{1~3},10.0.1.1? bgpPeerRemoteAddr=- bgpPeerRemoteAs=65001/65002 bgpPeerLastError=x:0000/x:0402/x:0606/x:0302 bgpPeerFsmEstablishedTime=0~900000 bgpPeerState=6/6/1/3
+table OSPF-MIB ospfNbrTable 10.0.0.{1~2}.0,10.0.0.3.0? ospfNbrIpAddr=10.0.0.* ospfNbrRtrId=1.1.1.*
+table OSPFV3-MIB ospfv3NbrTable 5.0.{1~2} ospfv3NbrAddress=x:FE800000000000000000000000000001 ospfv3NbrAddressType=2
+drop OSPFV3-MIB ospfv3NbrTable 2
+scalar VRRP-MIB vrrpNodeVersion=2
+table VRRP-MIB vrrpOperTable 10.1,10.2,11.1? vrrpOperMasterIpAddr=10.0.0.1/10.0.0.2 vrrpOperPrimaryIpAddr=10.0.0.2
+table VRRP-MIB vrrpAssoIpAddrTable 10.1.10.0.0.254,10.2.10.0.1.254,11.1.10.0.2.254
+table IP-FORWARD-MIB ipCidrRouteTable 10.0.0.0.255.255.255.0.0.0.0.0.0,0.0.0.0.0.0.0.0.0.10.0.0.1,192.168.0.0.255.255.0.0.0.10.0.0.2?
+table IP-FORWARD-MIB inetCidrRouteTable 1.4.10.5.0.0.24.2.0.0.1.4.10.0.0.9,1.4.0.0.0.0.0.2.0.0.1.4.10.0.0.1
+drop IP-FORWARD-MIB inetCidrRouteTable 2
+drop IP-FORWARD-MIB ipCidrRouteTable 2
+table IP-MIB ipRouteTable 10.9.0.0,0.0.0.0 ipRouteDest=- ipRouteMask=255.255.0.0/0.0.0.0 ipRouteNextHop=10.0.0.1/10.0.0.2
+table IP-MIB ipNetToMediaTable 1.10.0.0.{1~3} ipNetToMediaNetAddress=10.0.0.* ipNetToMediaPhysAddress=x:001122334455/x:AABBCCDDEEFF ipNetToMediaIfIndex=1
+mode bgp-peer-status
+mode bgp-peer-status --name 10.0.0.1
+mode bgp-peer-status --name 10.0.0.9
+mode bgp-peer-status --name '10.0.0.*' --regexp --mitigation warning
+mode bgp-peer-status --name 10.0.0.1,10.0.0.2 --name2 grp
+mode bgp-peer-status --name 10.0.0.1 --name2 65001
+mode count-bgp-peers
+mode count-bgp-peers --warning 5: --critical 2:
+mode watch-bgp-peers
+mode watch-bgp-peers --lookback 100
+mode list-bgp-peers
+mode count-bgp-prefixes
+mode ospf-neighbor-status
+mode ospf-neighbor-status --name 10.0.0.1
+mode watch-ospf-neighbors
+mode list-ospf-neighbors
+mode vrrp-state
+mode vrrp-state --role master
+mode vrrp-state --role backup
+mode vrrp-failover
+mode list-vrrp-groups
+mode list-routes
+mode count-routes
+mode count-routes --name 10.0.0.0/24
+mode route-exists --name 0.0.0.0/0
+mode route-exists --name 10.0.0.0/24
+mode route-exists --name 10.0.0.0/24 --name2 0.0.0.0
+mode route-exists --name 1.2.3.0/24
+mode list-arp-cache
+
+[hsrp] 1.3.6.1.4.1.9.1.1208 Cisco IOS Software, C3750E Software (C3750E-UNIVERSALK9-M), Version 12.2(58)SE2, RELEASE SOFTWARE (fc1)
+table CISCO-HSRP-MIB cHsrpGrpTable 10.1,10.2,11.7? cHsrpGrpVirtualIpAddr=10.0.0.254 cHsrpGrpActiveRouter=10.0.0.1/10.0.0.2/0.0.0.0 cHsrpGrpStandbyRouter=10.0.0.2/10.0.0.3/0.0.0.0
+mode hsrp-state
+mode hsrp-state --role active
+mode hsrp-state --role standby
+mode hsrp-state --name 1:10
+mode hsrp-failover
+mode list-hsrp-groups

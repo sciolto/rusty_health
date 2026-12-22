@@ -1,0 +1,10 @@
+target/
+dist/
+__pycache__/
+# reference plugin and tools for the comparison
+/upstream/
+/oracle/
+/cache/
+/venv/
+# walks contain data of real networks
+/*.walk

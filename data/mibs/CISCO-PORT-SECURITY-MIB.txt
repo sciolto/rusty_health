@@ -1,0 +1,103 @@
+M	CISCO-PORT-SECURITY-MIB
+I	1.3.6.1.4.1.9.9.315
+K
+O	ciscoPortSecurityMIB	1.3.6.1.4.1.9.9.315
+O	ciscoPortSecurityMIBCompliances	1.3.6.1.4.1.9.9.315.2.1
+O	ciscoPortSecurityMIBConform	1.3.6.1.4.1.9.9.315.2
+O	ciscoPortSecurityMIBGroups	1.3.6.1.4.1.9.9.315.2.2
+O	ciscoPortSecurityMIBNotifs	1.3.6.1.4.1.9.9.315.0
+O	ciscoPortSecurityMIBObjects	1.3.6.1.4.1.9.9.315.1
+O	cpsGlobalClearSecureMacAddresses	1.3.6.1.4.1.9.9.315.1.1.6
+O	cpsGlobalClearSecureMacAddressesDefinition	CISCO-PORT-SECURITY-MIB::ClearSecureMacAddrType
+O	cpsGlobalMaxSecureAddress	1.3.6.1.4.1.9.9.315.1.1.1
+O	cpsGlobalObjects	1.3.6.1.4.1.9.9.315.1.1
+O	cpsGlobalPortSecurityEnable	1.3.6.1.4.1.9.9.315.1.1.3
+O	cpsGlobalPortSecurityEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsGlobalSNMPNotifControl	1.3.6.1.4.1.9.9.315.1.1.5
+O	cpsGlobalSNMPNotifRate	1.3.6.1.4.1.9.9.315.1.1.4
+O	cpsGlobalTotalSecureAddress	1.3.6.1.4.1.9.9.315.1.1.2
+O	cpsIfClearSecureAddresses	1.3.6.1.4.1.9.9.315.1.2.1.1.11
+O	cpsIfClearSecureAddressesDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfClearSecureMacAddresses	1.3.6.1.4.1.9.9.315.1.2.1.1.14
+O	cpsIfClearSecureMacAddressesDefinition	CISCO-PORT-SECURITY-MIB::ClearSecureMacAddrType
+O	cpsIfConfigEntry	1.3.6.1.4.1.9.9.315.1.2.1.1
+O	cpsIfConfigTable	1.3.6.1.4.1.9.9.315.1.2.1
+O	cpsIfCurrentSecureMacAddrCount	1.3.6.1.4.1.9.9.315.1.2.1.1.4
+O	cpsIfInvalidSrcRateLimitEnable	1.3.6.1.4.1.9.9.315.1.2.1.1.16
+O	cpsIfInvalidSrcRateLimitEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfInvalidSrcRateLimitValue	1.3.6.1.4.1.9.9.315.1.2.1.1.17
+O	cpsIfMaxSecureMacAddr	1.3.6.1.4.1.9.9.315.1.2.1.1.3
+O	cpsIfMultiVlanClearSecureMacAddr	1.3.6.1.4.1.9.9.315.1.2.5.1.4
+O	cpsIfMultiVlanClearSecureMacAddrDefinition	CISCO-PORT-SECURITY-MIB::ClearSecureMacAddrType
+O	cpsIfMultiVlanEntry	1.3.6.1.4.1.9.9.315.1.2.5.1
+O	cpsIfMultiVlanIndex	1.3.6.1.4.1.9.9.315.1.2.5.1.1
+O	cpsIfMultiVlanMaxSecureMacAddr	1.3.6.1.4.1.9.9.315.1.2.5.1.2
+O	cpsIfMultiVlanRowStatus	1.3.6.1.4.1.9.9.315.1.2.5.1.5
+O	cpsIfMultiVlanSecureMacAddrCount	1.3.6.1.4.1.9.9.315.1.2.5.1.3
+O	cpsIfMultiVlanTable	1.3.6.1.4.1.9.9.315.1.2.5
+O	cpsIfPortSecurityEnable	1.3.6.1.4.1.9.9.315.1.2.1.1.1
+O	cpsIfPortSecurityEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfPortSecurityStatus	1.3.6.1.4.1.9.9.315.1.2.1.1.2
+O	cpsIfPortSecurityStatusDefinition	CISCO-PORT-SECURITY-MIB::cpsIfPortSecurityStatus
+O	cpsIfSecureLastMacAddrVlanId	1.3.6.1.4.1.9.9.315.1.2.1.1.18
+O	cpsIfSecureLastMacAddress	1.3.6.1.4.1.9.9.315.1.2.1.1.10
+O	cpsIfSecureMacAddrAgingTime	1.3.6.1.4.1.9.9.315.1.2.1.1.5
+O	cpsIfSecureMacAddrAgingType	1.3.6.1.4.1.9.9.315.1.2.1.1.6
+O	cpsIfSecureMacAddrAgingTypeDefinition	CISCO-PORT-SECURITY-MIB::cpsIfSecureMacAddrAgingType
+O	cpsIfShutdownTimeout	1.3.6.1.4.1.9.9.315.1.2.1.1.13
+O	cpsIfStaticMacAddrAgingEnable	1.3.6.1.4.1.9.9.315.1.2.1.1.7
+O	cpsIfStaticMacAddrAgingEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfStickyEnable	1.3.6.1.4.1.9.9.315.1.2.1.1.15
+O	cpsIfStickyEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfUnicastFloodingEnable	1.3.6.1.4.1.9.9.315.1.2.1.1.12
+O	cpsIfUnicastFloodingEnableDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cpsIfViolationAction	1.3.6.1.4.1.9.9.315.1.2.1.1.8
+O	cpsIfViolationActionDefinition	CISCO-PORT-SECURITY-MIB::cpsIfViolationAction
+O	cpsIfViolationCount	1.3.6.1.4.1.9.9.315.1.2.1.1.9
+O	cpsIfVlanCurSecureMacAddrCount	1.3.6.1.4.1.9.9.315.1.2.4.1.3
+O	cpsIfVlanEntry	1.3.6.1.4.1.9.9.315.1.2.4.1
+O	cpsIfVlanIndex	1.3.6.1.4.1.9.9.315.1.2.4.1.1
+O	cpsIfVlanMaxSecureMacAddr	1.3.6.1.4.1.9.9.315.1.2.4.1.2
+O	cpsIfVlanSecureMacAddrEntry	1.3.6.1.4.1.9.9.315.1.2.3.1
+O	cpsIfVlanSecureMacAddrRemainAge	1.3.6.1.4.1.9.9.315.1.2.3.1.4
+O	cpsIfVlanSecureMacAddrRowStatus	1.3.6.1.4.1.9.9.315.1.2.3.1.5
+O	cpsIfVlanSecureMacAddrTable	1.3.6.1.4.1.9.9.315.1.2.3
+O	cpsIfVlanSecureMacAddrType	1.3.6.1.4.1.9.9.315.1.2.3.1.3
+O	cpsIfVlanSecureMacAddrTypeDefinition	CISCO-PORT-SECURITY-MIB::cpsIfVlanSecureMacAddrType
+O	cpsIfVlanSecureMacAddress	1.3.6.1.4.1.9.9.315.1.2.3.1.1
+O	cpsIfVlanSecureVlanIndex	1.3.6.1.4.1.9.9.315.1.2.3.1.2
+O	cpsIfVlanTable	1.3.6.1.4.1.9.9.315.1.2.4
+O	cpsInterfaceNotifs	1.3.6.1.4.1.9.9.315.0.0
+O	cpsInterfaceObjects	1.3.6.1.4.1.9.9.315.1.2
+O	cpsSecureMacAddrRemainingAge	1.3.6.1.4.1.9.9.315.1.2.2.1.3
+O	cpsSecureMacAddrRowStatus	1.3.6.1.4.1.9.9.315.1.2.2.1.4
+O	cpsSecureMacAddrType	1.3.6.1.4.1.9.9.315.1.2.2.1.2
+O	cpsSecureMacAddrTypeDefinition	CISCO-PORT-SECURITY-MIB::cpsSecureMacAddrType
+O	cpsSecureMacAddress	1.3.6.1.4.1.9.9.315.1.2.2.1.1
+O	cpsSecureMacAddressEntry	1.3.6.1.4.1.9.9.315.1.2.2.1
+O	cpsSecureMacAddressTable	1.3.6.1.4.1.9.9.315.1.2.2
+X
+D	ClearSecureMacAddrType
+d	0	done
+d	1	dynamic
+d	2	static
+d	3	sticky
+d	4	all
+D	cpsIfPortSecurityStatus
+d	1	secureup
+d	2	securedown
+d	3	shutdown
+D	cpsIfSecureMacAddrAgingType
+d	1	absolute
+d	2	inactivity
+D	cpsIfViolationAction
+d	1	shutdown
+d	2	dropNotify
+d	3	drop
+D	cpsIfVlanSecureMacAddrType
+d	1	static
+d	2	dynamic
+d	3	sticky
+D	cpsSecureMacAddrType
+d	1	static
+d	2	dynamic

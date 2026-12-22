@@ -1,0 +1,46 @@
+M	JUNIPER-IVE-MIB
+I	1.3.6.1.4.1.12532
+K
+O	authServerName	1.3.6.1.4.1.12532.5.0
+O	blockedIP	1.3.6.1.4.1.12532.4.0
+O	clusterConcurrentUsers	1.3.6.1.4.1.12532.13.0
+O	clusterName	1.3.6.1.4.1.12532.35.0
+O	currentVIP	1.3.6.1.4.1.12532.38.0
+O	diskFullPercent	1.3.6.1.4.1.12532.25.0
+O	fanDescription	1.3.6.1.4.1.12532.32.0
+O	fileName	1.3.6.1.4.1.12532.8.0
+O	iveAppletHits	1.3.6.1.4.1.12532.17.0
+O	iveConcurrentUsers	1.3.6.1.4.1.12532.12.0
+O	iveCpuUtil	1.3.6.1.4.1.12532.10.0
+O	iveFileHits	1.3.6.1.4.1.12532.15.0
+O	iveMemoryUtil	1.3.6.1.4.1.12532.11.0
+O	iveNCHits	1.3.6.1.4.1.12532.20.0
+O	iveSAMHits	1.3.6.1.4.1.12532.19.0
+O	iveSSLConnections	1.3.6.1.4.1.12532.44.0
+O	iveSwapUtil	1.3.6.1.4.1.12532.24.0
+O	iveTemperature	1.3.6.1.4.1.12532.42.0
+O	iveTotalHits	1.3.6.1.4.1.12532.14.0
+O	iveVPNTunnels	1.3.6.1.4.1.12532.43.0
+O	iveWebHits	1.3.6.1.4.1.12532.16.0
+O	ivetermHits	1.3.6.1.4.1.12532.18.0
+O	ivsName	1.3.6.1.4.1.12532.30.0
+O	logDescription	1.3.6.1.4.1.12532.29.0
+O	logFullPercent	1.3.6.1.4.1.12532.1.0
+O	logID	1.3.6.1.4.1.12532.27.0
+O	logName	1.3.6.1.4.1.12532.23.0
+O	logType	1.3.6.1.4.1.12532.28.0
+O	meetingCount	1.3.6.1.4.1.12532.22.0
+O	meetingHits	1.3.6.1.4.1.12532.21.0
+O	meetingUserCount	1.3.6.1.4.1.12532.9.0
+O	newVIP	1.3.6.1.4.1.12532.39.0
+O	nicEvent	1.3.6.1.4.1.12532.40.0
+O	nodeList	1.3.6.1.4.1.12532.36.0
+O	nodeName	1.3.6.1.4.1.12532.41.0
+O	ocspResponderURL	1.3.6.1.4.1.12532.31.0
+O	productName	1.3.6.1.4.1.12532.6.0
+O	productVersion	1.3.6.1.4.1.12532.7.0
+O	psDescription	1.3.6.1.4.1.12532.33.0
+O	raidDescription	1.3.6.1.4.1.12532.34.0
+O	signedInMailUsers	1.3.6.1.4.1.12532.3.0
+O	signedInWebUsers	1.3.6.1.4.1.12532.2.0
+O	vipType	1.3.6.1.4.1.12532.37.0

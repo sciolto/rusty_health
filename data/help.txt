@@ -1,0 +1,267 @@
+
+This monitoring plugin is free software, and comes with ABSOLUTELY NO WARRANTY.
+It may be used, redistributed and/or modified under the terms of the GNU
+General Public Licence (see http://www.fsf.org/licensing/licenses/gpl.txt).
+
+This plugin checks various parameters of network components 
+
+Usage: check_nwc_health [ -v|--verbose ] [ -t <timeout> ] --mode <what-to-do> --hostname <network-component> --community <snmp-community>  ...]
+ -?, --usage
+   Print usage information
+ -h, --help
+   Print detailed help screen
+ -V, --version
+   Print version information
+ -t, --timeout=INTEGER
+   Seconds before plugin times out (default: 15)
+ -v, --verbose
+   Show details for command-line debugging (can repeat up to 3 times)
+ --hostname
+   Hostname or IP-address of the switch or router
+ --port
+   The SNMP port to use (default: 161)
+ --domain
+   The transport domain to use (default: udp/ipv4, other possible values: udp6, udp/ipv6, tcp, tcp4, tcp/ipv4, tcp6, tcp/ipv6)
+ --protocol
+   The SNMP protocol to use (default: 2c, other possibilities: 1,3)
+ --community
+   SNMP community of the server (SNMP v1/2)
+   For SNMPv3, you can use a shorthand format:
+     snmpv3<sep>authproto<sep>authpass<sep>privproto<sep>privpass<sep>username[<sep>contextengineid][<sep>contextname]
+   where <sep> is any separator character (typically comma)
+
+   Examples:
+     SNMPv2:     public
+     SNMPv3:     snmpv3,sha,mypass,aes,mypass,admin
+     With contextname only (note the double comma):
+                 snmpv3,sha,mypass,aes,mypass,admin,,mycontext
+     With both:  snmpv3,sha,mypass,aes,mypass,admin,0x8000000001,mycontext
+
+   Fields: authproto (sha|md5), authpass, privproto (aes|des|3des),
+           privpass, username, contextengineid (optional), contextname (optional)
+   Note: Use <sep><sep> (double separator) to skip contextengineid when
+         providing only contextname
+ --username
+   The securityName for the USM security model (SNMPv3 only)
+ --authpassword
+   The authentication password for SNMPv3
+ --authprotocol
+   The authentication protocol for SNMPv3 (md5|sha)
+ --privpassword
+   The password for authPriv security level
+ --privprotocol
+   The private protocol for SNMPv3 (des|aes|aes128|3des|3desde)
+ --contextengineid
+   The context engine id for SNMPv3 (10 to 64 hex characters)
+ --contextname
+   The context name for SNMPv3 (empty represents the "default" context)
+ --community2
+   SNMP community which can be used to switch the context during runtime
+ --join-communities
+   It --community2 is used, run the query with community, then community2
+   and add up both results. The default is to use community for the initial
+   handshake and community2 for querying (bgp and ospf)
+ --snmpwalk
+   A file with the output of a snmpwalk (used for simulation)
+   Use it instead of --hostname
+ --servertype
+     The type of the network device: cisco (default). Use it if auto-detection
+     is not possible
+ --oids
+   A list of oids which are downloaded and written to a cache file.
+   Use it together with --mode oidcache
+ --offline
+   The maximum number of seconds since the last update of cache file before
+   it is considered too old
+ --mode
+   A keyword which tells the plugin what to do
+       hardware-health              	(Check the status of environmental equipment (fans, temperatures, power))
+       cpu-load                     	(Check the CPU load of the device)
+       memory-usage                 	(Check the memory usage of the device)
+       disk-usage                   	(Check the disk usage of the device)
+       interface-usage              	(Check the utilization of interfaces)
+       interface-errors             	(Check the error-rate of interfaces (without discards))
+       interface-discards           	(Check the discard-rate of interfaces)
+       interface-status             	(Check the status of interfaces (oper/admin))
+       interface-duplex             	(Check if interfaces operate in duplex mode)
+       interface-savi-trust-status  	(Check SAVI trust status of interfaces)
+       interface-errdisabled        	(Check for interfaces in state "error disabled")
+       interface-health             	(Check everything interface)
+       interface-nat-count-sessions 	(Count the number of nat sessions)
+       interface-nat-rejects        	(Count the number of nat sessions rejected due to lack of resources)
+       list-interfaces              	(Show the interfaces of the device and update the name cache)
+       list-interfaces-detail       	(Show the interfaces of the device and some details)
+       interface-availability       	(Show the availability (oper != up) of interfaces)
+       link-aggregation-availability	(Check the percentage of up interfaces in a link aggregation)
+       interface-stack-status       	(Check the status of interface sublayers (mostly layer 2))
+       interface-stack-availability 	(Check the percentage of available sublayer interfaces)
+       interface-etherstats         	(Check the ethernet statistics of interfaces)
+       interface-uptime             	(Check state changes of interfaces)
+       interface-security           	(Check interfaces for security violations)
+       interface-vlan-count-macs    	(Count the mac address entries in a vlan)
+       list-routes                  	(Check the percentage of up interfaces in a link aggregation)
+       route-exists                 	(Check if a route exists. (--name is the dest, --name2 check also the next hop))
+       count-routes                 	(Count the routes. (--name is the dest, --name2 is the hop))
+       vpn-status                   	(Check the status of vpns (up/down))
+       vpn-sessions                 	(Check the number of vpn sessions (users, errors))
+       fc-interface-usage           	(Check the utilization of fibrechannel interfaces)
+       fc-interface-errors          	(Check the error-rate of fibrechannel interfaces)
+       fc-interface-discards        	(Check the discard-rate of interfaces)
+       fc-interface-status          	(Check the status of interfaces (oper/admin))
+       fc-interface-health          	(Check everything interface)
+       fc-list-interfaces           	(Show the fcal interfaces of the device and update the name cache)
+       create-shinken-service       	(Create a Shinken service definition)
+       hsrp-state                   	(Check the state in a HSRP group)
+       hsrp-failover                	(Check if a HSRP group's nodes have changed their roles)
+       list-hsrp-groups             	(Show the HSRP groups configured on this device)
+       vrrp-state                   	(Check the state in a VRRP group)
+       vrrp-failover                	(Check if a VRRP group's nodes have changed their roles)
+       list-vrrp-groups             	(Show the VRRP groups configured on this device)
+       bgp-peer-status              	(Check status of BGP peers)
+       count-bgp-peers              	(Count the number of BGP peers)
+       watch-bgp-peers              	(Watch BGP peers appear and disappear)
+       list-bgp-peers               	(Show BGP peers known to this device)
+       count-bgp-prefixes           	(Count the number of BGP prefixes (for specific peer with --name))
+       ospf-neighbor-status         	(Check status of OSPF neighbors)
+       watch-ospf-neighbors         	(Watch OSPF neighbors appear and disappear)
+       list-ospf-neighbors          	(Show OSPF neighbors)
+       count-eigrp-peers            	(Count the number of EIGRP peers)
+       eigrp-peer-status            	(Check status (existance) of EIGRP peers)
+       watch-eigrp-peers            	(Watch EIGRP peers appear and disappear)
+       list-eigrp-peers             	(Show EIGRP peers)
+       ha-status                    	(Check the status of a clustered setup)
+       ha-role                      	(Check the role in a ha group)
+       svn-status                   	(Check the status of the svn subsystem)
+       mngmt-status                 	(Check the status of the management subsystem)
+       process-status               	(Check the status of the running processes)
+       fw-policy                    	(Check the installed firewall policy)
+       fw-connections               	(Check the number of firewall policy connections)
+       session-usage                	(Check the session limits of a load balancer)
+       security-status              	(Check if there are security-relevant incidents)
+       pool-completeness            	(Check the members of a load balancer pool)
+       pool-connections             	(Check the number of connections of a load balancer pool)
+       pool-complections            	(Check the members and connections of a load balancer pool)
+       wideip-status                	(Check the status of F5 Wide IPs)
+       list-pools                   	(List load balancer pools)
+       list-vips                    	(List load balancer vips)
+       watch-vips                   	(Watch load balancer vips)
+       watch-vips                   	(Watch load balancer vips)
+       connect-vips                 	(Check connectivity with load balancer vips)
+       sdwan-session-availability   	(Check active connections count (percent of configured connections))
+       sdwan-route-quality          	(Check loss, latency and jitter of a route)
+       sdwan-control-connections    	(Check the control connections)
+       sdwan-management-connections 	(Check the management connections)
+       sdwan-control-vedge-count    	(Check number of connections in relation to "lookback" average)
+       sdwan-control-vsmart-count   	(Check number of Vsmarts in relation to "lookback" average)
+       sdwan-control-vmanage-count  	(Check number of Vmanages in relation to "lookback" average)
+       check-licenses               	(Check the installed licences/keys)
+       count-users                  	(Count the (connected) users/sessions)
+       check-config                 	(Check the status of configs (e.g. unsaved config changes on cisco, config sync state on f5, dns/ntp alarms on audiocodes))
+       check-connections            	(Check the quality of connections)
+       count-connections            	(Check the number of connections/sessions (-client, -server is possible))
+       watch-fexes                  	(Check if FEXes appear and disappear (use --lookback))
+       check-rtt                    	(Check rtt monitors (Cisco SLA))
+       chassis-hardware-health      	(Check the status of stacked switches and chassis, count modules and ports)
+       accesspoint-status           	(Check the status of access points)
+       count-accesspoints           	(Check if the number of access points is within a certain range)
+       watch-accesspoints           	(Check if access points appear and disappear (use --lookback))
+       count-accesspoint-clients    	(Check if the number of access point clients is within a certain range)
+       list-accesspoints            	(List access points managed by this device)
+       phone-cm-status              	(Check if the callmanager is up)
+       phone-status                 	(Check the number of registered/unregistered/rejected phones)
+       sbc-license-usage            	(Check SBC license utilization (signaling, media, transcoding, WebRTC, SIP recording))
+       sbc-media-quality            	(Check SBC media quality (MOS score, packet loss, jitter, delay))
+       sbc-dsp-resources            	(Check SBC DSP resource utilization and transcoding failures)
+       sbc-ipgroup-failures         	(Check SBC call failure rates per IP Group (no resources, admission failed, media broken, media mismatch, abnormal))
+       sbc-cluster-resources        	(Check SBC cluster resource utilization (clustered deployments only))
+       sbc-ipgroup-status           	(Check SBC IP Group status and active calls)
+       sbc-ipgroup-registrations    	(Check SBC IP Group SIP registration status per group)
+       list-arp-cache               	(Show the ARP cache of the device. (try --report json -v for Grafana))
+       list-smart-home-devices      	(List Fritz!DECT 200 plugs managed by this device)
+       smart-home-device-status     	(Check if a Fritz!DECT 200 plug is on (or Comet DECT))
+       smart-home-device-energy     	(Show the current power consumption of a Fritz!DECT 200 plug)
+       smart-home-device-consumption	(Show the cumulated power consumption of a Fritz!DECT 200 plug)
+       smart-home-device-temperature	(Show the temperature measured by a Fritz! compatible device)
+       smart-home-device-humidity   	(Show the humidity measured by a Fritz! compatible device)
+       encode                       	(encode stdin)
+       decode                       	(decode stdin or --name)
+       uptime                       	(Check the uptime of the device)
+       snmpget                      	(Perform an SNMP GET on an OID specified with --name)
+       snmpgetnext                  	(Perform an SNMP GETNEXT on an OID specified with --name)
+       walk                         	(Show snmpwalk command with the oids necessary for a simulation)
+       bulkwalk                     	(Show snmpbulkwalk command with the oids necessary for a simulation)
+       supportedmibs                	(Shows the names of the mibs which this devices has implemented (only lausser may run this command))
+       supportedoids                	(Shows the names of the oids which this devices has implemented (only lausser may run this command))
+
+
+ --regexp
+   Parameter name/name2/name3 will be interpreted as (perl) regular expression
+ --warning
+   The warning threshold
+ --critical
+   The critical threshold
+ --warningx
+   The extended warning thresholds
+   e.g. --warningx db_msdb_free_pct=6: to override the threshold for a
+   specific item 
+ --criticalx
+   The extended critical thresholds
+ --units
+   One of %, B, KB, MB, GB, Bit, KBi, MBi, GBi. (used for e.g. mode interface-usage)
+ --name
+     The name of an interface (ifDescr) or pool or ...
+ --name2
+   The secondary name of a component
+ --name3
+   The tertiary name of a component
+ --extra-opts
+   read command line arguments from an external file
+ --blacklist
+   Blacklist some (missing/failed) components
+ --mitigation
+   The parameter allows you to change a critical error to a warning.
+   It works only for specific checks. Which ones? Try it out or look in the code.
+   --mitigation warning ranks an error as warning which by default would be critical.
+ --lookback
+   The amount of time you want to look back when calculating average rates.
+   Use it for mode interface-errors or interface-usage. Without --lookback
+   the time between two runs of check_nwc_health is the base for calculations.
+   If you want your checkresult to be based for example on the past hour,
+   use --lookback 3600. 
+ --environment
+   Add a variable to the plugin's environment
+ --negate
+   Emulate the negate plugin. --negate warning=critical --negate unknown=critical
+ --morphmessage
+   Modify the final output message
+ --morphperfdata
+   The parameter allows you to change performance data labels.
+   It's a perl regexp and a substitution.
+   Example: --morphperfdata '(.*)ISATAP(.*)'='$1patasi$2'
+ --selectedperfdata
+   The parameter allows you to limit the list of performance data. It's a perl regexp.
+   Only matching perfdata show up in the output
+ --report
+   Can be used to shorten the output
+ --multiline
+   Multiline output
+ --with-mymodules-dyn-dir
+   Add-on modules for the my-modes will be searched in this directory
+ --statefilesdir
+   An alternate directory where the plugin can save files
+ --isvalidtime
+   Signals the plugin to return OK if now is not a valid check time
+ --alias
+     The alias name of a 64bit-interface (ifAlias)
+ --ifspeedin
+     Override the ifspeed oid of an interface (only inbound)
+ --ifspeedout
+     Override the ifspeed oid of an interface (only outbound)
+ --ifspeed
+     Override the ifspeed oid of an interface
+ --role
+     The role of this device in a hsrp group (active/standby/listen)
+     For interface-savi-trust-status: expected trust status list
+     (no-trust, dhcp-trust, ra-trust, dhcp-ra-trust)
+ --subsystem
+   Select a specific hardware subsystem (Cisco UCS only)

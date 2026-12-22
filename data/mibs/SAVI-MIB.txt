@@ -1,0 +1,72 @@
+M	SAVI-MIB
+I	1.3.6.1.2.1.4.40
+K
+O	saviCompliances	1.3.6.1.2.1.4.40.2.1
+O	saviConformance	1.3.6.1.2.1.4.40.2
+O	saviGroups	1.3.6.1.2.1.4.40.2.2
+O	saviMIB	1.3.6.1.2.1.4.40
+O	saviObjects	1.3.6.1.2.1.4.40.1
+O	saviObjectsBindingEntry	1.3.6.1.2.1.4.40.1.3.1
+O	saviObjectsBindingIfIndex	1.3.6.1.2.1.4.40.1.3.1.3
+O	saviObjectsBindingIpAddress	1.3.6.1.2.1.4.40.1.3.1.4
+O	saviObjectsBindingIpAddressType	1.3.6.1.2.1.4.40.1.3.1.1
+O	saviObjectsBindingIpAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	saviObjectsBindingLifetime	1.3.6.1.2.1.4.40.1.3.1.7
+O	saviObjectsBindingMacAddr	1.3.6.1.2.1.4.40.1.3.1.5
+O	saviObjectsBindingRowStatus	1.3.6.1.2.1.4.40.1.3.1.8
+O	saviObjectsBindingRowStatusDefinition	SNMPv2-TC::RowStatus
+O	saviObjectsBindingState	1.3.6.1.2.1.4.40.1.3.1.6
+O	saviObjectsBindingStateDefinition	SAVI-MIB::saviObjectsBindingState
+O	saviObjectsBindingTable	1.3.6.1.2.1.4.40.1.3
+O	saviObjectsBindingType	1.3.6.1.2.1.4.40.1.3.1.2
+O	saviObjectsBindingTypeDefinition	SAVI-MIB::saviObjectsBindingType
+O	saviObjectsFilteringEntry	1.3.6.1.2.1.4.40.1.4.1
+O	saviObjectsFilteringIfIndex	1.3.6.1.2.1.4.40.1.4.1.2
+O	saviObjectsFilteringIpAddress	1.3.6.1.2.1.4.40.1.4.1.3
+O	saviObjectsFilteringIpAddressType	1.3.6.1.2.1.4.40.1.4.1.1
+O	saviObjectsFilteringIpAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	saviObjectsFilteringMacAddr	1.3.6.1.2.1.4.40.1.4.1.4
+O	saviObjectsFilteringTable	1.3.6.1.2.1.4.40.1.4
+O	saviObjectsIfEntry	1.3.6.1.2.1.4.40.1.2.1
+O	saviObjectsIfFilteringNum	1.3.6.1.2.1.4.40.1.2.1.5
+O	saviObjectsIfIPVersion	1.3.6.1.2.1.4.40.1.2.1.1
+O	saviObjectsIfIPVersionDefinition	INET-ADDRESS-MIB::InetVersion
+O	saviObjectsIfIfIndex	1.3.6.1.2.1.4.40.1.2.1.2
+O	saviObjectsIfTable	1.3.6.1.2.1.4.40.1.2
+O	saviObjectsIfTrustStatus	1.3.6.1.2.1.4.40.1.2.1.4
+O	saviObjectsIfTrustStatusDefinition	SAVI-MIB::saviObjectsIfTrustStatus
+O	saviObjectsIfValidationStatus	1.3.6.1.2.1.4.40.1.2.1.3
+O	saviObjectsIfValidationStatusDefinition	SAVI-MIB::saviObjectsIfValidationStatus
+O	saviObjectsSystemEntry	1.3.6.1.2.1.4.40.1.1.1
+O	saviObjectsSystemIPVersion	1.3.6.1.2.1.4.40.1.1.1.1
+O	saviObjectsSystemIPVersionDefinition	INET-ADDRESS-MIB::InetVersion
+O	saviObjectsSystemMaxDadDelay	1.3.6.1.2.1.4.40.1.1.1.3
+O	saviObjectsSystemMaxDadPrepareDelay	1.3.6.1.2.1.4.40.1.1.1.4
+O	saviObjectsSystemMode	1.3.6.1.2.1.4.40.1.1.1.2
+O	saviObjectsSystemModeDefinition	SAVI-MIB::saviObjectsSystemMode
+O	saviObjectsSystemTable	1.3.6.1.2.1.4.40.1.1
+X
+D	saviObjectsBindingState
+d	1	start
+d	2	live
+d	3	detection
+d	4	query
+d	5	bound
+D	saviObjectsBindingType
+d	1	static
+d	2	slaac
+d	3	dhcp
+D	saviObjectsIfTrustStatus
+d	1	no-trust
+d	2	dhcp-trust
+d	3	ra-trust
+d	4	dhcp-ra-trust
+D	saviObjectsIfValidationStatus
+d	1	enable
+d	2	disable
+D	saviObjectsSystemMode
+d	1	savi-disable
+d	2	savi-default
+d	3	savi-dhcp-only
+d	4	savi-slaac-only
+d	5	savi-dhcp-slaac-mix

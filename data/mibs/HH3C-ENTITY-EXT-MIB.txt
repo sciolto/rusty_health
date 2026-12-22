@@ -1,0 +1,29 @@
+M	HH3C-ENTITY-EXT-MIB
+K
+O	hh3cEntityExtCpuAvgUsage	1.3.6.1.4.1.25506.2.6.1.1.1.1.26
+O	hh3cEntityExtCpuUsage	1.3.6.1.4.1.25506.2.6.1.1.1.1.6
+O	hh3cEntityExtErrorStatus	1.3.6.1.4.1.25506.2.6.1.1.1.1.19
+O	hh3cEntityExtErrorStatusDefinition	HH3C-ENTITY-EXT-MIB::hh3cEntityExtErrorStatusValue
+O	hh3cEntityExtMemAvgUsage	1.3.6.1.4.1.25506.2.6.1.1.1.1.27
+O	hh3cEntityExtStateEntry	1.3.6.1.4.1.25506.2.6.1.1.1.1
+O	hh3cEntityExtStateTable	1.3.6.1.4.1.25506.2.6.1.1.1
+O	hh3cEntityExtTemperature	1.3.6.1.4.1.25506.2.6.1.1.1.1.12
+X
+D	hh3cEntityExtErrorStatusValue
+d	1	notSupported
+d	11	poeError
+d	2	normal
+d	21	stackError
+d	22	stackPortBlocked
+d	23	stackPortFailed
+d	3	postFailure
+d	31	sfpRecvError
+d	32	sfpSendError
+d	33	sfpBothError
+d	4	entityAbsent
+d	41	fanError
+d	51	psuError
+d	61	rpsError
+d	71	moduleFaulty
+d	81	sensorError
+d	91	hardwareFaulty

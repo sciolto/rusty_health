@@ -1,0 +1,20 @@
+M	BLUECOAT-AV-MIB
+K
+O	avEngineVersion	1.3.6.1.4.1.3417.2.10.1.5.0
+O	avErrorCode	1.3.6.1.4.1.3417.2.10.2.5.0
+O	avErrorDetails	1.3.6.1.4.1.3417.2.10.2.6.0
+O	avFilesScanned	1.3.6.1.4.1.3417.2.10.1.1.0
+O	avICTMWarningReason	1.3.6.1.4.1.3417.2.10.2.8.0
+O	avInstalledFirmwareVersion	1.3.6.1.4.1.3417.2.10.1.9.0
+O	avLicenseDaysRemaining	1.3.6.1.4.1.3417.2.10.1.7.0
+O	avPatternDateTime	1.3.6.1.4.1.3417.2.10.1.4.0
+O	avPatternVersion	1.3.6.1.4.1.3417.2.10.1.3.0
+O	avPreviousFirmwareVersion	1.3.6.1.4.1.3417.2.10.2.7.0
+O	avPublishedFirmwareVersion	1.3.6.1.4.1.3417.2.10.1.8.0
+O	avSlowICAPConnections	1.3.6.1.4.1.3417.2.10.1.10.0
+O	avUpdateFailureReason	1.3.6.1.4.1.3417.2.10.2.1.0
+O	avUrl	1.3.6.1.4.1.3417.2.10.2.2.0
+O	avVendorName	1.3.6.1.4.1.3417.2.10.1.6.0
+O	avVirusDetails	1.3.6.1.4.1.3417.2.10.2.4.0
+O	avVirusName	1.3.6.1.4.1.3417.2.10.2.3.0
+O	avVirusesDetected	1.3.6.1.4.1.3417.2.10.1.2.0

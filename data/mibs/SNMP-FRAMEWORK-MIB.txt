@@ -1,0 +1,6 @@
+M	SNMP-FRAMEWORK-MIB
+K
+O	snmpEngineBoots	1.3.6.1.6.3.10.2.1.2.0
+O	snmpEngineID	1.3.6.1.6.3.10.2.1.1.0
+O	snmpEngineMaxMessageSize	1.3.6.1.6.3.10.2.1.4.0
+O	snmpEngineTime	1.3.6.1.6.3.10.2.1.3.0

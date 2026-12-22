@@ -1,0 +1,58 @@
+M	NETSWITCH-MIB
+I	1.3.6.1.4.1.11.2.14.11.5.1.1
+K
+O	hpBuf	1.3.6.1.4.1.11.2.14.11.5.1.1.1
+O	hpGlobalMem	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2
+O	hpGlobalMemAllocBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.7
+O	hpGlobalMemAllocSegCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.4
+O	hpGlobalMemEntry	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1
+O	hpGlobalMemFreeBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.6
+O	hpGlobalMemFreeSegCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.3
+O	hpGlobalMemSlabCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.2
+O	hpGlobalMemSlotIndex	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.1
+O	hpGlobalMemTable	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1
+O	hpGlobalMemTotalBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.2.1.1.5
+O	hpLocalMem	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1
+O	hpLocalMemAllocBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.7
+O	hpLocalMemAllocSegCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.4
+O	hpLocalMemEntry	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1
+O	hpLocalMemFreeBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.6
+O	hpLocalMemFreeSegCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.3
+O	hpLocalMemSlabCnt	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.2
+O	hpLocalMemSlotIndex	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.1
+O	hpLocalMemTable	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1
+O	hpLocalMemTotalBytes	1.3.6.1.4.1.11.2.14.11.5.1.1.2.1.1.1.5
+O	hpMem	1.3.6.1.4.1.11.2.14.11.5.1.1.2
+O	hpMsgBuf	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1
+O	hpMsgBufCorrupted	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.2
+O	hpMsgBufEntry	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1
+O	hpMsgBufFree	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.3
+O	hpMsgBufInit	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.4
+O	hpMsgBufMin	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.5
+O	hpMsgBufMiss	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.6
+O	hpMsgBufSize	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.7
+O	hpMsgBufSlotIndex	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1.1.1
+O	hpMsgBufTable	1.3.6.1.4.1.11.2.14.11.5.1.1.1.1.1
+O	hpOpSystem	1.3.6.1.4.1.11.2.14.11.5.1.1
+O	hpPktBuf	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2
+O	hpPktBufCorrupted	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.2
+O	hpPktBufEntry	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1
+O	hpPktBufFree	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.3
+O	hpPktBufInit	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.4
+O	hpPktBufMin	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.5
+O	hpPktBufMiss	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.6
+O	hpPktBufSize	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.7
+O	hpPktBufSlotIndex	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1.1.1
+O	hpPktBufTable	1.3.6.1.4.1.11.2.14.11.5.1.1.1.2.1
+O	hpSwitchBaseMACAddress	1.3.6.1.4.1.11.2.14.11.5.1.1.6
+O	hpSwitchOsVersion	1.3.6.1.4.1.11.2.14.11.5.1.1.3
+O	hpSwitchRomVersion	1.3.6.1.4.1.11.2.14.11.5.1.1.4
+O	hpSwitchSmartCardType	1.3.6.1.4.1.11.2.14.11.5.1.1.5
+O	hpSwitchSmartCardTypeDefinition	NETSWITCH-MIB::hpSwitchSmartCardType
+X
+D	hpSwitchSmartCardType
+d	1	none
+d	2	fddi
+d	3	atm
+d	4	fddiAndATM
+d	5	other

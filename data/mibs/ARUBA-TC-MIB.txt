@@ -1,0 +1,9 @@
+M	ARUBA-TC-MIB
+X
+D	ArubaActiveState
+d	1	active
+d	2	inactive
+D	ArubaSwitchRole
+d	1	master
+d	2	local
+d	3	backupmaster

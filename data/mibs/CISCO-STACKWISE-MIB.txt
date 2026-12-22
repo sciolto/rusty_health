@@ -1,0 +1,121 @@
+M	CISCO-STACKWISE-MIB
+I	1.3.6.1.4.1.9.9.500.1
+K
+O	ciscoStackWiseMIB	1.3.6.1.4.1.9.9.500
+O	ciscoStackWiseMIBConform	1.3.6.1.4.1.9.9.500.2
+O	ciscoStackWiseMIBNotifs	1.3.6.1.4.1.9.9.500.0
+O	ciscoStackWiseMIBObjects	1.3.6.1.4.1.9.9.500.1
+O	cswDSLindex	1.3.6.1.4.1.9.9.500.1.2.3.1.1
+O	cswDistrStackLinkBundleOperStatus	1.3.6.1.4.1.9.9.500.1.2.3.1.2
+O	cswDistrStackLinkBundleOperStatusDefinition	CISCO-STACKWISE-MIB::cswDistrStackLinkBundleOperStatus
+O	cswDistrStackLinkInfoEntry	1.3.6.1.4.1.9.9.500.1.2.3.1
+O	cswDistrStackLinkInfoTable	1.3.6.1.4.1.9.9.500.1.2.3
+O	cswDistrStackPhyPort	1.3.6.1.4.1.9.9.500.1.2.4.1.1
+O	cswDistrStackPhyPortInfoEntry	1.3.6.1.4.1.9.9.500.1.2.4.1
+O	cswDistrStackPhyPortInfoTable	1.3.6.1.4.1.9.9.500.1.2.4
+O	cswDistrStackPhyPortNbr	1.3.6.1.4.1.9.9.500.1.2.4.1.3
+O	cswDistrStackPhyPortNbrsw	1.3.6.1.4.1.9.9.500.1.2.4.1.4
+O	cswDistrStackPhyPortOperStatus	1.3.6.1.4.1.9.9.500.1.2.4.1.2
+O	cswDistrStackPhyPortOperStatusDefinition	CISCO-STACKWISE-MIB::cswDistrStackPhyPortOperStatus
+O	cswEnableIndividualStackNotifications	1.3.6.1.4.1.9.9.500.1.1.5
+O	cswEnableStackNotifications	1.3.6.1.4.1.9.9.500.1.1.4
+O	cswGlobals	1.3.6.1.4.1.9.9.500.1.1
+O	cswMIBNotifications	1.3.6.1.4.1.9.9.500.0.0
+O	cswMaxSwitchConfigPriority	1.3.6.1.4.1.9.9.500.1.1.2
+O	cswMaxSwitchNum	1.3.6.1.4.1.9.9.500.1.1.1
+O	cswRingRedundant	1.3.6.1.4.1.9.9.500.1.1.3
+O	cswRingRedundantDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	cswStackBandWidth	1.3.6.1.4.1.9.9.500.1.1.8
+O	cswStackDomainNum	1.3.6.1.4.1.9.9.500.1.1.6
+O	cswStackInfo	1.3.6.1.4.1.9.9.500.1.2
+O	cswStackPortInfoEntry	1.3.6.1.4.1.9.9.500.1.2.2.1
+O	cswStackPortInfoTable	1.3.6.1.4.1.9.9.500.1.2.2
+O	cswStackPortNeighbor	1.3.6.1.4.1.9.9.500.1.2.2.1.2
+O	cswStackPortOperStatus	1.3.6.1.4.1.9.9.500.1.2.2.1.1
+O	cswStackPortOperStatusDefinition	CISCO-STACKWISE-MIB::cswStackPortOperStatus
+O	cswStackPowerInfo	1.3.6.1.4.1.9.9.500.1.3
+O	cswStackPowerInfoEntry	1.3.6.1.4.1.9.9.500.1.3.1.1
+O	cswStackPowerInfoTable	1.3.6.1.4.1.9.9.500.1.3.1
+O	cswStackPowerMasterMacAddress	1.3.6.1.4.1.9.9.500.1.3.1.1.3
+O	cswStackPowerMasterSwitchNum	1.3.6.1.4.1.9.9.500.1.3.1.1.4
+O	cswStackPowerMode	1.3.6.1.4.1.9.9.500.1.3.1.1.2
+O	cswStackPowerModeDefinition	CISCO-STACKWISE-MIB::CswPowerStackMode
+O	cswStackPowerName	1.3.6.1.4.1.9.9.500.1.3.1.1.7
+O	cswStackPowerNumMembers	1.3.6.1.4.1.9.9.500.1.3.1.1.5
+O	cswStackPowerPortIndex	1.3.6.1.4.1.9.9.500.1.3.2.1.1
+O	cswStackPowerPortInfoEntry	1.3.6.1.4.1.9.9.500.1.3.2.1
+O	cswStackPowerPortInfoTable	1.3.6.1.4.1.9.9.500.1.3.2
+O	cswStackPowerPortLinkStatus	1.3.6.1.4.1.9.9.500.1.3.2.1.5
+O	cswStackPowerPortLinkStatusDefinition	CISCO-STACKWISE-MIB::cswStackPowerPortLinkStatus
+O	cswStackPowerPortName	1.3.6.1.4.1.9.9.500.1.3.2.1.7
+O	cswStackPowerPortNeighborMacAddress	1.3.6.1.4.1.9.9.500.1.3.2.1.3
+O	cswStackPowerPortNeighborSwitchNum	1.3.6.1.4.1.9.9.500.1.3.2.1.4
+O	cswStackPowerPortOperStatus	1.3.6.1.4.1.9.9.500.1.3.2.1.2
+O	cswStackPowerPortOperStatusDefinition	CISCO-STACKWISE-MIB::cswStackPowerPortOperStatus
+O	cswStackPowerPortOverCurrentThreshold	1.3.6.1.4.1.9.9.500.1.3.2.1.6
+O	cswStackPowerStackNumber	1.3.6.1.4.1.9.9.500.1.3.1.1.1
+O	cswStackPowerType	1.3.6.1.4.1.9.9.500.1.3.1.1.6
+O	cswStackPowerTypeDefinition	CISCO-STACKWISE-MIB::CswPowerStackType
+O	cswStackType	1.3.6.1.4.1.9.9.500.1.1.7
+O	cswStackWiseMIBCompliances	1.3.6.1.4.1.9.9.500.2.1
+O	cswStackWiseMIBGroups	1.3.6.1.4.1.9.9.500.2.2
+O	cswSwitchHwPriority	1.3.6.1.4.1.9.9.500.1.2.1.1.5
+O	cswSwitchInfoEntry	1.3.6.1.4.1.9.9.500.1.2.1.1
+O	cswSwitchInfoTable	1.3.6.1.4.1.9.9.500.1.2.1
+O	cswSwitchMacAddress	1.3.6.1.4.1.9.9.500.1.2.1.1.7
+O	cswSwitchNumCurrent	1.3.6.1.4.1.9.9.500.1.2.1.1.1
+O	cswSwitchNumNextReload	1.3.6.1.4.1.9.9.500.1.2.1.1.2
+O	cswSwitchPoeDevicesHighPriority	1.3.6.1.4.1.9.9.500.1.2.1.1.13
+O	cswSwitchPoeDevicesLowPriority	1.3.6.1.4.1.9.9.500.1.2.1.1.12
+O	cswSwitchPowerAllocated	1.3.6.1.4.1.9.9.500.1.2.1.1.14
+O	cswSwitchPowerBudget	1.3.6.1.4.1.9.9.500.1.2.1.1.9
+O	cswSwitchPowerCommited	1.3.6.1.4.1.9.9.500.1.2.1.1.10
+O	cswSwitchRole	1.3.6.1.4.1.9.9.500.1.2.1.1.3
+O	cswSwitchRoleDefinition	CISCO-STACKWISE-MIB::cswSwitchRole
+O	cswSwitchSoftwareImage	1.3.6.1.4.1.9.9.500.1.2.1.1.8
+O	cswSwitchState	1.3.6.1.4.1.9.9.500.1.2.1.1.6
+O	cswSwitchStateDefinition	CISCO-STACKWISE-MIB::cswSwitchState
+O	cswSwitchSwPriority	1.3.6.1.4.1.9.9.500.1.2.1.1.4
+O	cswSwitchSystemPowerPriority	1.3.6.1.4.1.9.9.500.1.2.1.1.11
+X
+D	CswPowerStackMode
+d	1	powerSharing
+d	2	redundant
+d	3	powerSharingStrict
+d	4	redundantStrict
+D	CswPowerStackType
+d	1	ring
+d	2	star
+D	cswDistrStackLinkBundleOperStatus
+d	1	up
+d	2	down
+D	cswDistrStackPhyPortOperStatus
+d	1	up
+d	2	down
+D	cswStackPortOperStatus
+d	1	up
+d	2	down
+d	3	forcedDown
+D	cswStackPowerPortLinkStatus
+d	1	up
+d	2	down
+D	cswStackPowerPortOperStatus
+d	1	enabled
+d	2	disabled
+D	cswSwitchRole
+d	1	master
+d	2	member
+d	3	notMember
+d	4	standby
+D	cswSwitchState
+d	1	waiting
+d	10	invalid
+d	11	removed
+d	2	progressing
+d	3	added
+d	4	ready
+d	5	sdmMismatch
+d	6	verMismatch
+d	7	featureMismatch
+d	8	newMasterInit
+d	9	provisioned

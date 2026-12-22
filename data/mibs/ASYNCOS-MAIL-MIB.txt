@@ -1,0 +1,71 @@
+M	ASYNCOS-MAIL-MIB
+I	1.3.6.1.4.1.15497.1.1.1
+R	SNMPv2-TC-v1-MIB
+K
+O	asyncOSMailObjects	1.3.6.1.4.1.15497.1.1.1
+O	degreesCelsius	1.3.6.1.4.1.15497.1.1.1.9.1.2
+O	fanEntry	1.3.6.1.4.1.15497.1.1.1.10.1
+O	fanIndex	1.3.6.1.4.1.15497.1.1.1.10.1.1
+O	fanName	1.3.6.1.4.1.15497.1.1.1.10.1.3
+O	fanRPMs	1.3.6.1.4.1.15497.1.1.1.10.1.2
+O	fanTable	1.3.6.1.4.1.15497.1.1.1.10
+O	keyDescription	1.3.6.1.4.1.15497.1.1.1.12.1.2
+O	keyExpirationEntry	1.3.6.1.4.1.15497.1.1.1.12.1
+O	keyExpirationIndex	1.3.6.1.4.1.15497.1.1.1.12.1.1
+O	keyExpirationTable	1.3.6.1.4.1.15497.1.1.1.12
+O	keyIsPerpetual	1.3.6.1.4.1.15497.1.1.1.12.1.3
+O	keyIsPerpetualDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	keySecondsUntilExpire	1.3.6.1.4.1.15497.1.1.1.12.1.4
+O	mailTransferThreads	1.3.6.1.4.1.15497.1.1.1.20.0
+O	memoryAvailabilityStatus	1.3.6.1.4.1.15497.1.1.1.7.0
+H	memoryAvailabilityStatusDefinition
+h	1	memoryAvailable
+h	2	memoryShortage
+h	3	memoryFull
+O	oldestMessageAge	1.3.6.1.4.1.15497.1.1.1.14.0
+O	openFilesOrSockets	1.3.6.1.4.1.15497.1.1.1.19.0
+O	outstandingDNSRequests	1.3.6.1.4.1.15497.1.1.1.15.0
+O	pendingDNSRequests	1.3.6.1.4.1.15497.1.1.1.16.0
+O	perCentCPUUtilization	1.3.6.1.4.1.15497.1.1.1.2.0
+O	perCentDiskIOUtilization	1.3.6.1.4.1.15497.1.1.1.3.0
+O	perCentMemoryUtilization	1.3.6.1.4.1.15497.1.1.1.1.0
+O	perCentQueueUtilization	1.3.6.1.4.1.15497.1.1.1.4.0
+O	powerSupplyEntry	1.3.6.1.4.1.15497.1.1.1.8.1
+O	powerSupplyIndex	1.3.6.1.4.1.15497.1.1.1.8.1.1
+O	powerSupplyName	1.3.6.1.4.1.15497.1.1.1.8.1.4
+O	powerSupplyRedundancy	1.3.6.1.4.1.15497.1.1.1.8.1.3
+O	powerSupplyStatus	1.3.6.1.4.1.15497.1.1.1.8.1.2
+H	powerSupplyStatusDefinition
+h	1	powerSupplyNotInstalled
+h	2	powerSupplyHealthy
+h	3	powerSupplyNoAC
+h	4	powerSupplyFaulty
+O	powerSupplyTable	1.3.6.1.4.1.15497.1.1.1.8
+O	queueAvailabilityStatus	1.3.6.1.4.1.15497.1.1.1.5.0
+H	queueAvailabilityStatusDefinition
+h	1	queueSpaceAvailable
+h	2	queueSpaceShortage
+h	3	queueFull
+O	raidEntry	1.3.6.1.4.1.15497.1.1.1.18.1
+O	raidEvents	1.3.6.1.4.1.15497.1.1.1.17.0
+O	raidID	1.3.6.1.4.1.15497.1.1.1.18.1.3
+O	raidIndex	1.3.6.1.4.1.15497.1.1.1.18.1.1
+O	raidLastError	1.3.6.1.4.1.15497.1.1.1.18.1.4
+O	raidStatus	1.3.6.1.4.1.15497.1.1.1.18.1.2
+H	raidStatusDefinition
+h	1	driveHealthy
+h	2	driveFailure
+h	3	driveRebuild
+O	raidTable	1.3.6.1.4.1.15497.1.1.1.18
+O	resourceConservationReason	1.3.6.1.4.1.15497.1.1.1.6.0
+O	temperatureEntry	1.3.6.1.4.1.15497.1.1.1.9.1
+O	temperatureIndex	1.3.6.1.4.1.15497.1.1.1.9.1.1
+O	temperatureName	1.3.6.1.4.1.15497.1.1.1.9.1.3
+O	temperatureTable	1.3.6.1.4.1.15497.1.1.1.9
+O	updateEntry	1.3.6.1.4.1.15497.1.1.1.13.1
+O	updateFailures	1.3.6.1.4.1.15497.1.1.1.13.1.4
+O	updateIndex	1.3.6.1.4.1.15497.1.1.1.13.1.1
+O	updateServiceName	1.3.6.1.4.1.15497.1.1.1.13.1.2
+O	updateTable	1.3.6.1.4.1.15497.1.1.1.13
+O	updates	1.3.6.1.4.1.15497.1.1.1.13.1.3
+O	workQueueMessages	1.3.6.1.4.1.15497.1.1.1.11.0

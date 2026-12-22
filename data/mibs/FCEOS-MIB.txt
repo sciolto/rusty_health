@@ -1,0 +1,67 @@
+M	FCEOS-MIB
+K
+O	fcEosCTACounter	1.3.6.1.4.1.289.2.1.1.2.6.1.1.11
+O	fcEosFruCode	1.3.6.1.4.1.289.2.1.1.2.2.1.1.1
+H	fcEosFruCodeDefinition
+h	1	fru-bkplane
+h	10	fru-gxxl
+h	11	fru-gsf1
+h	12	fru-gsf2
+h	13	fru-glsr
+h	14	fru-gsmr
+h	15	fru-gxxr
+h	16	fru-fint1
+h	2	fru-ctp
+h	3	fru-sbar
+h	4	fru-fan2
+h	5	fru-fan
+h	6	fru-power
+h	7	fru-reserved
+h	8	fru-glsl
+h	9	fru-gsml
+O	fcEosFruEntry	1.3.6.1.4.1.289.2.1.1.2.2.1.1
+O	fcEosFruPartNumber	1.3.6.1.4.1.289.2.1.1.2.2.1.1.4
+O	fcEosFruPosition	1.3.6.1.4.1.289.2.1.1.2.2.1.1.2
+O	fcEosFruPowerOnHours	1.3.6.1.4.1.289.2.1.1.2.2.1.1.6
+O	fcEosFruSerialNumber	1.3.6.1.4.1.289.2.1.1.2.2.1.1.5
+O	fcEosFruStatus	1.3.6.1.4.1.289.2.1.1.2.2.1.1.3
+H	fcEosFruStatusDefinition
+h	0	unknown
+h	1	active
+h	2	backup
+h	3	update-busy
+h	4	failed
+O	fcEosFruTable	1.3.6.1.4.1.289.2.1.1.2.2.1
+O	fcEosFruTestDate	1.3.6.1.4.1.289.2.1.1.2.2.1.1.7
+O	fcEosSysAdmStatus	1.3.6.1.4.1.289.2.1.1.2.1.12.0
+O	fcEosSysBootDate	1.3.6.1.4.1.289.2.1.1.2.1.2.0
+O	fcEosSysConfigSpeed	1.3.6.1.4.1.289.2.1.1.2.1.13.0
+O	fcEosSysCurrentDate	1.3.6.1.4.1.289.2.1.1.2.1.1.0
+O	fcEosSysEcLevel	1.3.6.1.4.1.289.2.1.1.2.1.8.0
+O	fcEosSysFirmwareVersion	1.3.6.1.4.1.289.2.1.1.2.1.3.0
+O	fcEosSysMfg	1.3.6.1.4.1.289.2.1.1.2.1.6.0
+O	fcEosSysModelNum	1.3.6.1.4.1.289.2.1.1.2.1.5.0
+O	fcEosSysOpenTrunking	1.3.6.1.4.1.289.2.1.1.2.1.14.0
+O	fcEosSysOperStatus	1.3.6.1.4.1.289.2.1.1.2.1.10.0
+H	fcEosSysOperStatusDefinition
+h	1	operational
+h	2	redundant-failure
+h	3	minor-failure
+h	4	major-failure
+h	5	not-operational
+O	fcEosSysPlantOfMfg	1.3.6.1.4.1.289.2.1.1.2.1.7.0
+O	fcEosSysSerialNum	1.3.6.1.4.1.289.2.1.1.2.1.9.0
+O	fcEosSysState	1.3.6.1.4.1.289.2.1.1.2.1.11.0
+O	fcEosSysTypeNum	1.3.6.1.4.1.289.2.1.1.2.1.4.0
+O	fcEosTAEntry	1.3.6.1.4.1.289.2.1.1.2.6.1.1
+O	fcEosTAIndex	1.3.6.1.4.1.289.2.1.1.2.6.1.1.1
+O	fcEosTAInterval	1.3.6.1.4.1.289.2.1.1.2.6.1.1.7
+O	fcEosTAName	1.3.6.1.4.1.289.2.1.1.2.6.1.1.2
+O	fcEosTAPortList	1.3.6.1.4.1.289.2.1.1.2.6.1.1.6
+O	fcEosTAPortType	1.3.6.1.4.1.289.2.1.1.2.6.1.1.5
+O	fcEosTAState	1.3.6.1.4.1.289.2.1.1.2.6.1.1.3
+O	fcEosTATable	1.3.6.1.4.1.289.2.1.1.2.6.1
+O	fcEosTATriggerValue	1.3.6.1.4.1.289.2.1.1.2.6.1.1.8
+O	fcEosTAType	1.3.6.1.4.1.289.2.1.1.2.6.1.1.4
+O	fcEosTTADirection	1.3.6.1.4.1.289.2.1.1.2.6.1.1.9
+O	fcEosTTATriggerDuration	1.3.6.1.4.1.289.2.1.1.2.6.1.1.10

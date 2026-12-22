@@ -1,0 +1,59 @@
+M	ENTITY-SENSOR-MIB
+I	1.3.6.1.2.1.99
+K
+O	entPhySensorEntry	1.3.6.1.2.1.99.1.1.1
+O	entPhySensorOperStatus	1.3.6.1.2.1.99.1.1.1.5
+O	entPhySensorOperStatusDefinition	ENTITY-SENSOR-MIB::EntitySensorStatus
+O	entPhySensorPrecision	1.3.6.1.2.1.99.1.1.1.3
+O	entPhySensorScale	1.3.6.1.2.1.99.1.1.1.2
+O	entPhySensorScaleDefinition	ENTITY-SENSOR-MIB::EntitySensorDataScale
+O	entPhySensorTable	1.3.6.1.2.1.99.1.1
+O	entPhySensorType	1.3.6.1.2.1.99.1.1.1.1
+O	entPhySensorTypeDefinition	ENTITY-SENSOR-MIB::EntitySensorDataType
+O	entPhySensorUnitsDisplay	1.3.6.1.2.1.99.1.1.1.6
+O	entPhySensorValue	1.3.6.1.2.1.99.1.1.1.4
+O	entPhySensorValueDefinition	ENTITY-SENSOR-MIB::entPhySensorValue(entPhySensorScale,entPhySensorType)
+O	entPhySensorValueTimeStamp	1.3.6.1.2.1.99.1.1.1.7
+O	entPhySensorValueUpdateRate	1.3.6.1.2.1.99.1.1.1.8
+O	entitySensorCompliances	1.3.6.1.2.1.99.3.1
+O	entitySensorConformance	1.3.6.1.2.1.99.3
+O	entitySensorGroups	1.3.6.1.2.1.99.3.2
+O	entitySensorMIB	1.3.6.1.2.1.99
+O	entitySensorObjects	1.3.6.1.2.1.99.1
+X
+D	EntitySensorDataScale
+d	1	yocto
+d	10	kilo
+d	11	mega
+d	12	giga
+d	13	tera
+d	14	exa
+d	15	peta
+d	16	zetta
+d	17	yotta
+d	2	zepto
+d	3	atto
+d	4	femto
+d	5	pico
+d	6	nano
+d	7	micro
+d	8	milli
+d	9	units
+D	EntitySensorDataType
+d	1	other
+d	10	rpm
+d	11	cmm
+d	12	truthvalue
+d	2	unknown
+d	3	voltsAC
+d	4	voltsDC
+d	5	amperes
+d	6	watts
+d	7	hertz
+d	8	celsius
+d	9	percentRH
+D	EntitySensorStatus
+d	1	ok
+d	2	unavailable
+d	3	nonoperational
+C	entPhySensorValue

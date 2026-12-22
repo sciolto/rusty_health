@@ -1,0 +1,12 @@
+M	VORMETRIC-MIB
+I	1.3.6.1.4.1.21513.1
+K
+O	diskUsage	1.3.6.1.4.1.21513.7
+O	fingerPrint	1.3.6.1.4.1.21513.2
+O	licenses	1.3.6.1.4.1.21513.5
+O	serverHA	1.3.6.1.4.1.21513.6
+O	serverTime	1.3.6.1.4.1.21513.3
+O	version	1.3.6.1.4.1.21513.1
+O	vmstat	1.3.6.1.4.1.21513.8
+O	vormetric	1.3.6.1.4.1.21513
+X

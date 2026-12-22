@@ -1,0 +1,87 @@
+M	VRRP-MIB
+R	SNMPv2-TC-v1-MIB
+K
+O	vrrpAssoIpAddr	1.3.6.1.2.1.68.1.4.1.1
+O	vrrpAssoIpAddrEntry	1.3.6.1.2.1.68.1.4.1
+O	vrrpAssoIpAddrRowStatus	1.3.6.1.2.1.68.1.4.1.2
+O	vrrpAssoIpAddrRowStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	vrrpAssoIpAddrTable	1.3.6.1.2.1.68.1.4
+O	vrrpConformance	1.3.6.1.2.1.68.3
+O	vrrpMIB	1.3.6.1.2.1.68
+O	vrrpMIBCompliance	1.3.6.1.2.1.68.3.1.1
+O	vrrpMIBCompliances	1.3.6.1.2.1.68.3.1
+O	vrrpMIBGroups	1.3.6.1.2.1.68.3.2
+O	vrrpNodeVersion	1.3.6.1.2.1.68.1.1
+O	vrrpNotificationCntl	1.3.6.1.2.1.68.1.2
+O	vrrpNotificationGroup	1.3.6.1.2.1.68.3.2.4
+O	vrrpNotifications	1.3.6.1.2.1.68.0
+O	vrrpOperAdminState	1.3.6.1.2.1.68.1.3.1.4
+O	vrrpOperAdminStateDefinition	VRRP-MIB::vrrpOperAdminState
+O	vrrpOperAdvertisementInterval	1.3.6.1.2.1.68.1.3.1.11
+O	vrrpOperAuthKey	1.3.6.1.2.1.68.1.3.1.10
+O	vrrpOperAuthType	1.3.6.1.2.1.68.1.3.1.9
+O	vrrpOperAuthTypeDefinition	VRRP-MIB::vrrpOperAuthType
+O	vrrpOperEntry	1.3.6.1.2.1.68.1.3.1
+O	vrrpOperGroup	1.3.6.1.2.1.68.3.2.1
+O	vrrpOperIpAddrCount	1.3.6.1.2.1.68.1.3.1.6
+O	vrrpOperMasterIpAddr	1.3.6.1.2.1.68.1.3.1.7
+O	vrrpOperPreemptMode	1.3.6.1.2.1.68.1.3.1.12
+O	vrrpOperPrimaryIpAddr	1.3.6.1.2.1.68.1.3.1.8
+O	vrrpOperPriority	1.3.6.1.2.1.68.1.3.1.5
+O	vrrpOperProtocol	1.3.6.1.2.1.68.1.3.1.14
+O	vrrpOperProtocolDefinition	VRRP-MIB::vrrpOperProtocol
+O	vrrpOperRowStatus	1.3.6.1.2.1.68.1.3.1.15
+O	vrrpOperRowStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	vrrpOperState	1.3.6.1.2.1.68.1.3.1.3
+O	vrrpOperStateDefinition	VRRP-MIB::vrrpOperState
+O	vrrpOperTable	1.3.6.1.2.1.68.1.3
+O	vrrpOperVirtualMacAddr	1.3.6.1.2.1.68.1.3.1.2
+O	vrrpOperVirtualRouterUpTime	1.3.6.1.2.1.68.1.3.1.13
+O	vrrpOperVrId	1.3.6.1.2.1.68.1.3.1.1
+O	vrrpOperations	1.3.6.1.2.1.68.1
+O	vrrpRouterChecksumErrors	1.3.6.1.2.1.68.2.1
+O	vrrpRouterStatsEntry	1.3.6.1.2.1.68.2.4.1
+O	vrrpRouterStatsTable	1.3.6.1.2.1.68.2.4
+O	vrrpRouterVersionErrors	1.3.6.1.2.1.68.2.2
+O	vrrpRouterVrIdErrors	1.3.6.1.2.1.68.2.3
+O	vrrpStatistics	1.3.6.1.2.1.68.2
+O	vrrpStatsAddressListErrors	1.3.6.1.2.1.68.2.4.1.9
+O	vrrpStatsAdvertiseIntervalErrors	1.3.6.1.2.1.68.2.4.1.3
+O	vrrpStatsAdvertiseRcvd	1.3.6.1.2.1.68.2.4.1.2
+O	vrrpStatsAuthFailures	1.3.6.1.2.1.68.2.4.1.4
+O	vrrpStatsAuthTypeMismatch	1.3.6.1.2.1.68.2.4.1.11
+O	vrrpStatsBecomeMaster	1.3.6.1.2.1.68.2.4.1.1
+O	vrrpStatsGroup	1.3.6.1.2.1.68.3.2.2
+O	vrrpStatsInvalidAuthType	1.3.6.1.2.1.68.2.4.1.10
+O	vrrpStatsInvalidTypePktsRcvd	1.3.6.1.2.1.68.2.4.1.8
+O	vrrpStatsIpTtlErrors	1.3.6.1.2.1.68.2.4.1.5
+O	vrrpStatsPacketLengthErrors	1.3.6.1.2.1.68.2.4.1.12
+O	vrrpStatsPriorityZeroPktsRcvd	1.3.6.1.2.1.68.2.4.1.6
+O	vrrpStatsPriorityZeroPktsSent	1.3.6.1.2.1.68.2.4.1.7
+O	vrrpTrapAuthErrorType	1.3.6.1.2.1.68.1.6
+O	vrrpTrapAuthErrorTypeDefinition	VRRP-MIB::vrrpTrapAuthErrorType
+O	vrrpTrapAuthFailure	1.3.6.1.2.1.68.0.2
+O	vrrpTrapGroup	1.3.6.1.2.1.68.3.2.3
+O	vrrpTrapNewMaster	1.3.6.1.2.1.68.0.1
+O	vrrpTrapPacketSrc	1.3.6.1.2.1.68.1.5
+X
+D	vrrpOperAdminState
+d	1	up
+d	2	down
+D	vrrpOperAuthType
+d	1	noAuthentication
+d	2	simpleTextPassword
+d	3	ipAuthenticationHeader
+D	vrrpOperProtocol
+d	1	ip
+d	2	bridge
+d	3	decnet
+d	4	other
+D	vrrpOperState
+d	1	initialize
+d	2	backup
+d	3	master
+D	vrrpTrapAuthErrorType
+d	1	invalidAuthType
+d	2	authTypeMismatch
+d	3	authFailure

@@ -1,0 +1,23 @@
+M	ENTITY-STATE-TC-MIB
+X
+D	EntityAdminState
+d	1	unknown
+d	2	locked
+d	3	shuttingDown
+d	4	unlocked
+C	EntityAlarmStatus
+D	EntityOperState
+d	1	unknown
+d	2	disabled
+d	3	enabled
+d	4	testing
+D	EntityStandbyStatus
+d	1	unknown
+d	2	hotStandby
+d	3	coldStandby
+d	4	providingService
+D	EntityUsageState
+d	1	unknown
+d	2	idle
+d	3	active
+d	4	busy

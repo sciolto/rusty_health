@@ -1,0 +1,38 @@
+M	IANA-RTPROTO-MIB
+K
+O	ianaRtProtoMIB	0.84
+X
+D	IANAipMRouteProtocol
+d	1	other
+d	10	igmpOnly
+d	11	bgmp
+d	12	msdp
+d	2	local
+d	3	netmgmt
+d	4	dvmrp
+d	5	mospf
+d	6	pimSparseDense
+d	7	cbt
+d	8	pimSparseMode
+d	9	pimDenseMode
+D	IANAipRouteProtocol
+d	1	other
+d	10	esIs
+d	11	ciscoIgrp
+d	12	bbnSpfIgp
+d	13	ospf
+d	14	bgp
+d	15	idpr
+d	16	ciscoEigrp
+d	17	dvmrp
+d	18	rpl
+d	19	dhcp
+d	2	local
+d	20	ttdp
+d	3	netmgmt
+d	4	icmp
+d	5	egp
+d	6	ggp
+d	7	hello
+d	8	rip
+d	9	isIs

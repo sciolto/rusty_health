@@ -1,0 +1,75 @@
+M	CISCOSB-SYSMNG-MIB
+K
+O	rlSysmngMib	1.3.6.1.4.1.9.6.1.101.204
+O	rlSysmngResource	1.3.6.1.4.1.9.6.1.101.204.2
+O	rlSysmngResourceCurrentMax	1.3.6.1.4.1.9.6.1.101.204.2.1.1.4
+O	rlSysmngResourceCurrentMaxHw	1.3.6.1.4.1.9.6.1.101.204.2.1.1.5
+O	rlSysmngResourceCurrentNexthopMax	1.3.6.1.4.1.9.6.1.101.204.2.1.1.8
+O	rlSysmngResourceCurrentNexthopMaxHw	1.3.6.1.4.1.9.6.1.101.204.2.1.1.9
+O	rlSysmngResourceCurrentNexthopUse	1.3.6.1.4.1.9.6.1.101.204.2.1.1.10
+O	rlSysmngResourceCurrentNexthopUseHw	1.3.6.1.4.1.9.6.1.101.204.2.1.1.11
+O	rlSysmngResourceCurrentUse	1.3.6.1.4.1.9.6.1.101.204.2.1.1.2
+O	rlSysmngResourceCurrentUseHw	1.3.6.1.4.1.9.6.1.101.204.2.1.1.3
+O	rlSysmngResourceEntry	1.3.6.1.4.1.9.6.1.101.204.2.1.1
+O	rlSysmngResourcePerUnit	1.3.6.1.4.1.9.6.1.101.204.5
+O	rlSysmngResourcePerUnitCurrentMax	1.3.6.1.4.1.9.6.1.101.204.5.1.1.5
+O	rlSysmngResourcePerUnitCurrentMaxHw	1.3.6.1.4.1.9.6.1.101.204.5.1.1.6
+O	rlSysmngResourcePerUnitCurrentNexthopMax	1.3.6.1.4.1.9.6.1.101.204.5.1.1.9
+O	rlSysmngResourcePerUnitCurrentNexthopMaxHw	1.3.6.1.4.1.9.6.1.101.204.5.1.1.10
+O	rlSysmngResourcePerUnitCurrentNexthopUse	1.3.6.1.4.1.9.6.1.101.204.5.1.1.11
+O	rlSysmngResourcePerUnitCurrentNexthopUseHw	1.3.6.1.4.1.9.6.1.101.204.5.1.1.12
+O	rlSysmngResourcePerUnitCurrentUse	1.3.6.1.4.1.9.6.1.101.204.5.1.1.3
+O	rlSysmngResourcePerUnitCurrentUseHw	1.3.6.1.4.1.9.6.1.101.204.5.1.1.4
+O	rlSysmngResourcePerUnitEntry	1.3.6.1.4.1.9.6.1.101.204.5.1.1
+O	rlSysmngResourcePerUnitRouteType	1.3.6.1.4.1.9.6.1.101.204.5.1.1.1
+O	rlSysmngResourcePerUnitRouteTypeDefinition	CISCOSB-SYSMNG-MIB::SysmngResourceRouteType
+O	rlSysmngResourcePerUnitTable	1.3.6.1.4.1.9.6.1.101.204.5.1
+O	rlSysmngResourcePerUnitTemporaryMax	1.3.6.1.4.1.9.6.1.101.204.5.1.1.7
+O	rlSysmngResourcePerUnitTemporaryMaxHw	1.3.6.1.4.1.9.6.1.101.204.5.1.1.8
+O	rlSysmngResourcePerUnitUnitId	1.3.6.1.4.1.9.6.1.101.204.5.1.1.2
+O	rlSysmngResourceRouteType	1.3.6.1.4.1.9.6.1.101.204.2.1.1.1
+O	rlSysmngResourceRouteTypeDefinition	CISCOSB-SYSMNG-MIB::SysmngResourceRouteType
+O	rlSysmngResourceTable	1.3.6.1.4.1.9.6.1.101.204.2.1
+O	rlSysmngResourceTemporaryMax	1.3.6.1.4.1.9.6.1.101.204.2.1.1.6
+O	rlSysmngResourceTemporaryMaxHw	1.3.6.1.4.1.9.6.1.101.204.2.1.1.7
+O	rlSysmngResourceUsage	1.3.6.1.4.1.9.6.1.101.204.4
+O	rlSysmngResourceUsageEntry	1.3.6.1.4.1.9.6.1.101.204.4.1.1
+O	rlSysmngResourceUsageNum	1.3.6.1.4.1.9.6.1.101.204.4.1.1.2
+O	rlSysmngResourceUsageTable	1.3.6.1.4.1.9.6.1.101.204.4.1
+O	rlSysmngResourceUsageType	1.3.6.1.4.1.9.6.1.101.204.4.1.1.1
+O	rlSysmngResourceUsageTypeDefinition	CISCOSB-SYSMNG-MIB::SysmngResourceRouteUsageType
+O	rlSysmngRouterResourceAction	1.3.6.1.4.1.9.6.1.101.204.3
+O	rlSysmngTcamAllocInUseEntries	1.3.6.1.4.1.9.6.1.101.204.1.1.1.5
+O	rlSysmngTcamAllocMinRequiredEntries	1.3.6.1.4.1.9.6.1.101.204.1.1.1.3
+O	rlSysmngTcamAllocPoolSize	1.3.6.1.4.1.9.6.1.101.204.1.1.1.6
+O	rlSysmngTcamAllocPoolType	1.3.6.1.4.1.9.6.1.101.204.1.1.1.2
+O	rlSysmngTcamAllocPoolTypeDefinition	CISCOSB-SYSMNG-MIB::SysmngPoolType
+O	rlSysmngTcamAllocProfileName	1.3.6.1.4.1.9.6.1.101.204.1.1.1.1
+O	rlSysmngTcamAllocStaticConfigEntries	1.3.6.1.4.1.9.6.1.101.204.1.1.1.4
+O	rlSysmngTcamAllocations	1.3.6.1.4.1.9.6.1.101.204.1
+O	rlSysmngTcamAllocationsEntry	1.3.6.1.4.1.9.6.1.101.204.1.1.1
+O	rlSysmngTcamAllocationsTable	1.3.6.1.4.1.9.6.1.101.204.1.1
+X
+D	SysmngPoolType
+d	1	router
+d	2	iscsi
+d	3	voip
+d	4	misc
+D	SysmngResourceRouteType
+d	1	ipv4
+d	2	ipv6
+d	3	ipmv4
+d	4	ipmv6
+d	5	nonIp
+D	SysmngResourceRouteUsageType
+d	1	ipv4Neighbor
+d	10	ipmv6Route
+d	11	ipmv6RouteStarG
+d	2	ipv4Address
+d	3	ipv4Route
+d	4	ipv6Neighbor
+d	5	ipv6Address
+d	6	ipv6OnlinkPrefix
+d	7	ipv6Route
+d	8	ipmv4Route
+d	9	ipmv4RouteStarG

@@ -1,0 +1,38 @@
+M	CISCO-VTP-MIB
+K
+O	vlanTrunkPortDot1qTunnel	1.3.6.1.4.1.9.9.46.1.6.1.1.29
+O	vlanTrunkPortDynamicState	1.3.6.1.4.1.9.9.46.1.6.1.1.13
+O	vlanTrunkPortDynamicStatus	1.3.6.1.4.1.9.9.46.1.6.1.1.14
+H	vlanTrunkPortDynamicStatusDefinition
+h	1	trunking
+h	2	notTrunking
+O	vlanTrunkPortEncapsulationOperType	1.3.6.1.4.1.9.9.46.1.6.1.1.16
+O	vlanTrunkPortEncapsulationType	1.3.6.1.4.1.9.9.46.1.6.1.1.3
+O	vlanTrunkPortEntry	1.3.6.1.4.1.9.9.46.1.6.1.1
+O	vlanTrunkPortIfIndex	1.3.6.1.4.1.9.9.46.1.6.1.1.1
+O	vlanTrunkPortInJoins	1.3.6.1.4.1.9.9.46.1.6.1.1.7
+O	vlanTrunkPortManagementDomain	1.3.6.1.4.1.9.9.46.1.6.1.1.2
+O	vlanTrunkPortNativeVlan	1.3.6.1.4.1.9.9.46.1.6.1.1.5
+O	vlanTrunkPortOldAdverts	1.3.6.1.4.1.9.9.46.1.6.1.1.9
+O	vlanTrunkPortOutJoins	1.3.6.1.4.1.9.9.46.1.6.1.1.8
+O	vlanTrunkPortRowStatus	1.3.6.1.4.1.9.9.46.1.6.1.1.6
+O	vlanTrunkPortTable	1.3.6.1.4.1.9.9.46.1.6.1
+O	vlanTrunkPortVlansActiveFirst2k	1.3.6.1.4.1.9.9.46.1.6.1.1.30
+O	vlanTrunkPortVlansActiveSecond2k	1.3.6.1.4.1.9.9.46.1.6.1.1.31
+O	vlanTrunkPortVlansEnabled	1.3.6.1.4.1.9.9.46.1.6.1.1.4
+O	vlanTrunkPortVlansEnabled2k	1.3.6.1.4.1.9.9.46.1.6.1.1.17
+O	vlanTrunkPortVlansEnabled3k	1.3.6.1.4.1.9.9.46.1.6.1.1.18
+O	vlanTrunkPortVlansEnabled4k	1.3.6.1.4.1.9.9.46.1.6.1.1.19
+O	vlanTrunkPortVlansPruningEligible	1.3.6.1.4.1.9.9.46.1.6.1.1.10
+O	vlanTrunkPortVlansRcvJoined	1.3.6.1.4.1.9.9.46.1.6.1.1.12
+O	vlanTrunkPortVlansRcvJoined2k	1.3.6.1.4.1.9.9.46.1.6.1.1.26
+O	vlanTrunkPortVlansRcvJoined3k	1.3.6.1.4.1.9.9.46.1.6.1.1.27
+O	vlanTrunkPortVlansRcvJoined4k	1.3.6.1.4.1.9.9.46.1.6.1.1.28
+O	vlanTrunkPortVlansXmitJoined	1.3.6.1.4.1.9.9.46.1.6.1.1.11
+O	vlanTrunkPortVlansXmitJoined2k	1.3.6.1.4.1.9.9.46.1.6.1.1.23
+O	vlanTrunkPortVlansXmitJoined3k	1.3.6.1.4.1.9.9.46.1.6.1.1.24
+O	vlanTrunkPortVlansXmitJoined4k	1.3.6.1.4.1.9.9.46.1.6.1.1.25
+O	vlanTrunkPortVtpEnabled	1.3.6.1.4.1.9.9.46.1.6.1.1.15
+O	vtpVlansPruningEligible2k	1.3.6.1.4.1.9.9.46.1.6.1.1.20
+O	vtpVlansPruningEligible3k	1.3.6.1.4.1.9.9.46.1.6.1.1.21
+O	vtpVlansPruningEligible4k	1.3.6.1.4.1.9.9.46.1.6.1.1.22

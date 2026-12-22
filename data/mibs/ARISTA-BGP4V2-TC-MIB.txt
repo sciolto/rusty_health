@@ -1,0 +1,10 @@
+M	ARISTA-BGP4V2-TC-MIB
+X
+D	AristaBgp4V2AddressFamilyIdentifierTC
+d	1	ipv4
+d	2	ipv6
+C	AristaBgp4V2IdentifierTC
+D	AristaBgp4V2SubsequentAddressFamilyIdentifierTC
+d	1	unicast
+d	2	multicast
+d	4	mpls

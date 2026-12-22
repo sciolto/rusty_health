@@ -1,0 +1,14 @@
+M	PROXY-MIB
+K
+O	proxyAdmin	1.3.6.1.3.25.17.2.1.0
+O	proxyConfig	1.3.6.1.3.25.17.2
+O	proxyCpuLoad	1.3.6.1.3.25.17.3.1.1.0
+O	proxyCpuUsage	1.3.6.1.3.25.17.1.3.0
+O	proxyMemUsage	1.3.6.1.3.25.17.1.1.0
+O	proxyNumObjects	1.3.6.1.3.25.17.3.1.2.0
+O	proxyProtoPerf	1.3.6.1.3.25.17.3.2
+O	proxySoftware	1.3.6.1.3.25.17.2.2.0
+O	proxyStorage	1.3.6.1.3.25.17.1.2.0
+O	proxySysPerf	1.3.6.1.3.25.17.3.1
+O	proxyUpTime	1.3.6.1.3.25.17.1.4.0
+O	proxyVersion	1.3.6.1.3.25.17.2.3.0

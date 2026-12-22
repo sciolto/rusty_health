@@ -1,0 +1,76 @@
+M	HP-ICF-CHASSIS
+I	1.3.6.1.4.1.11.2.14.11.1.2.6
+K
+O	hpChassisTemperature	1.3.6.1.4.1.11.2.14.11.1.2.8
+O	hpSystemAirAvgTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.8
+O	hpSystemAirCurrentTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.3
+O	hpSystemAirEntPhysicalIndex	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.9
+O	hpSystemAirMaxTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.4
+O	hpSystemAirMinTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.5
+O	hpSystemAirName	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.2
+O	hpSystemAirOverTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.6
+O	hpSystemAirOverTempDefinition	HP-ICF-CHASSIS::hpSystemAirOverTemp
+O	hpSystemAirSensor	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.1
+O	hpSystemAirTempEntry	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1
+O	hpSystemAirTempTable	1.3.6.1.4.1.11.2.14.11.1.2.8.1
+O	hpSystemAirThresholdTemp	1.3.6.1.4.1.11.2.14.11.1.2.8.1.1.7
+O	hpicfChasAddrAddress	1.3.6.1.4.1.11.2.14.11.1.2.7.1.2
+O	hpicfChasAddrEntity	1.3.6.1.4.1.11.2.14.11.1.2.7.1.3
+O	hpicfChasAddrType	1.3.6.1.4.1.11.2.14.11.1.2.7.1.1
+O	hpicfChasAddrTypeDefinition	HP-ICF-CHASSIS::hpicfChasAddrType
+O	hpicfChassis	1.3.6.1.4.1.11.2.14.11.1.2
+O	hpicfChassisAddrEntry	1.3.6.1.4.1.11.2.14.11.1.2.7.1
+O	hpicfChassisAddrTable	1.3.6.1.4.1.11.2.14.11.1.2.7
+O	hpicfChassisCompliances	1.3.6.1.4.1.11.2.14.10.2.3.1.1
+O	hpicfChassisConformance	1.3.6.1.4.1.11.2.14.10.2.3.1
+O	hpicfChassisGroups	1.3.6.1.4.1.11.2.14.10.2.3.1.2
+O	hpicfChassisId	1.3.6.1.4.1.11.2.14.11.1.2.1
+O	hpicfChassisMib	1.3.6.1.4.1.11.2.14.10.2.3
+O	hpicfChassisNumSlots	1.3.6.1.4.1.11.2.14.11.1.2.2
+O	hpicfEntityDescr	1.3.6.1.4.1.11.2.14.11.1.2.4.1.4
+O	hpicfEntityEntry	1.3.6.1.4.1.11.2.14.11.1.2.4.1
+O	hpicfEntityFunction	1.3.6.1.4.1.11.2.14.11.1.2.4.1.2
+O	hpicfEntityIndex	1.3.6.1.4.1.11.2.14.11.1.2.4.1.1
+O	hpicfEntityObjectId	1.3.6.1.4.1.11.2.14.11.1.2.4.1.3
+O	hpicfEntityTable	1.3.6.1.4.1.11.2.14.11.1.2.4
+O	hpicfEntityTimestamp	1.3.6.1.4.1.11.2.14.11.1.2.4.1.5
+O	hpicfFanTrayType	1.3.6.1.4.1.11.2.14.11.1.2.9
+O	hpicfFanTrayTypeDefinition	HP-ICF-CHASSIS::hpicfFanTrayType
+O	hpicfOpacityShieldInstalled	1.3.6.1.4.1.11.2.14.11.1.2.10
+O	hpicfSensorDescr	1.3.6.1.4.1.11.2.14.11.1.2.6.1.7
+O	hpicfSensorEntry	1.3.6.1.4.1.11.2.14.11.1.2.6.1
+O	hpicfSensorFailures	1.3.6.1.4.1.11.2.14.11.1.2.6.1.6
+O	hpicfSensorIndex	1.3.6.1.4.1.11.2.14.11.1.2.6.1.1
+O	hpicfSensorNumber	1.3.6.1.4.1.11.2.14.11.1.2.6.1.3
+O	hpicfSensorObjectId	1.3.6.1.4.1.11.2.14.11.1.2.6.1.2
+O	hpicfSensorStatus	1.3.6.1.4.1.11.2.14.11.1.2.6.1.4
+O	hpicfSensorStatusDefinition	HP-ICF-CHASSIS::hpicfSensorStatus
+O	hpicfSensorTable	1.3.6.1.4.1.11.2.14.11.1.2.6
+O	hpicfSensorWarnings	1.3.6.1.4.1.11.2.14.11.1.2.6.1.5
+O	hpicfSlotDescr	1.3.6.1.4.1.11.2.14.11.1.2.3.1.4
+O	hpicfSlotEntry	1.3.6.1.4.1.11.2.14.11.1.2.3.1
+O	hpicfSlotIndex	1.3.6.1.4.1.11.2.14.11.1.2.3.1.1
+O	hpicfSlotLastChange	1.3.6.1.4.1.11.2.14.11.1.2.3.1.3
+O	hpicfSlotMapEntity	1.3.6.1.4.1.11.2.14.11.1.2.5.1.2
+O	hpicfSlotMapEntry	1.3.6.1.4.1.11.2.14.11.1.2.5.1
+O	hpicfSlotMapSlot	1.3.6.1.4.1.11.2.14.11.1.2.5.1.1
+O	hpicfSlotMapTable	1.3.6.1.4.1.11.2.14.11.1.2.5
+O	hpicfSlotObjectId	1.3.6.1.4.1.11.2.14.11.1.2.3.1.2
+O	hpicfSlotTable	1.3.6.1.4.1.11.2.14.11.1.2.3
+X
+D	hpSystemAirOverTemp
+d	1	yes
+d	2	no
+D	hpicfChasAddrType
+d	1	ipAddr
+d	2	ipxAddr
+d	3	macAddr
+D	hpicfFanTrayType
+d	1	standard
+d	2	highPerformance
+D	hpicfSensorStatus
+d	1	unknown
+d	2	bad
+d	3	warning
+d	4	good
+d	5	notPresent

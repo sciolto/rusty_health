@@ -1,0 +1,46 @@
+M	CISCO-FEATURE-CONTROL-MIB
+K
+O	cfcFeatureCtrlAction	CISCO-FEATURE-CONTROL-MIB::CiscoFeatureAction
+O	cfcFeatureCtrlEntry	1.3.6.1.4.1.9.9.377.1.1.1.1
+O	cfcFeatureCtrlIndex	CISCO-FEATURE-CONTROL-MIB::CiscoOptionalFeature
+O	cfcFeatureCtrlLastAction	CISCO-FEATURE-CONTROL-MIB::CiscoFeatureAction
+O	cfcFeatureCtrlLastActionResult	CISCO-FEATURE-CONTROL-MIB::CiscoFeatureActionResult
+O	cfcFeatureCtrlLastFailureReason	1.3.6.1.4.1.9.9.377.1.1.1.1.6
+O	cfcFeatureCtrlName	1.3.6.1.4.1.9.9.377.1.1.1.1.2
+O	cfcFeatureCtrlOpStatus	CISCO-FEATURE-CONTROL-MIB::CiscoFeatureStatus
+O	cfcFeatureCtrlOpStatusReason	1.3.6.1.4.1.9.9.377.1.1.1.1.8
+O	cfcFeatureCtrlTable	1.3.6.1.4.1.9.9.377.1.1.1
+X
+D	CiscoFeatureAction
+d	1	noOp
+d	2	enable
+d	3	disable
+D	CiscoFeatureActionResult
+d	1	none
+d	2	actionSuccess
+d	3	actionFailed
+d	4	actionInProgress
+D	CiscoFeatureStatus
+d	1	unknown
+d	2	enabled
+d	3	disabled
+D	CiscoOptionalFeature
+d	1	ivr
+d	10	iscsiInterfaceVsanMembership
+d	11	ike
+d	12	isns
+d	13	ipSec
+d	14	portTracker
+d	15	scheduler
+d	16	npiv
+d	17	sanExtTuner
+d	18	dpvm
+d	19	extenedCredit
+d	2	fcip
+d	3	fcsp
+d	4	ficon
+d	5	iscsi
+d	6	tacacs
+d	7	qosManager
+d	8	portSecurity
+d	9	fabricBinding

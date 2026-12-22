@@ -1,0 +1,6 @@
+M	F5-COMMON-SMI-MIB
+K
+O	f5Compliance	1.3.6.1.4.1.12276.2
+O	f5networks	1.3.6.1.4.1.12276
+O	platform	1.3.6.1.4.1.12276.1
+X

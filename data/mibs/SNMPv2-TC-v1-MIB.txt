@@ -1,0 +1,12 @@
+M	SNMPv2-TC-v1-MIB
+X
+D	RowStatus
+d	1	active
+d	2	notInService
+d	3	notReady
+d	4	createAndGo
+d	5	createAndWait
+d	6	destroy
+D	TruthValue
+d	1	true
+d	2	false

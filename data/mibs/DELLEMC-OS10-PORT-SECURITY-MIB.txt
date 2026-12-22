@@ -1,0 +1,81 @@
+M	DELLEMC-OS10-PORT-SECURITY-MIB
+I	1.3.6.1.4.1.674.11000.5000.100.5
+K
+O	os10PortSecurityCompliances	1.3.6.1.4.1.674.11000.5000.100.5.2.1
+O	os10PortSecurityGlobalClearSecureMacAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.1.6
+O	os10PortSecurityGlobalClearSecureMacAddressesDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::SecureMacAddrType
+O	os10PortSecurityGlobalEnable	1.3.6.1.4.1.674.11000.5000.100.5.1.1.1
+O	os10PortSecurityGlobalEnableDefinition	SNMPv2-TC::TruthValue
+O	os10PortSecurityGlobalObjects	1.3.6.1.4.1.674.11000.5000.100.5.1.1
+O	os10PortSecurityGlobalResetViolation	1.3.6.1.4.1.674.11000.5000.100.5.1.1.7
+O	os10PortSecurityGlobalResetViolationDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::SecureMacViolationType
+O	os10PortSecurityGlobalTotalSecureAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.1.2
+O	os10PortSecurityGlobalTotalSecureDynamicAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.1.3
+O	os10PortSecurityGlobalTotalSecureStaticAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.1.5
+O	os10PortSecurityGlobalTotalSecureStickyAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.1.4
+O	os10PortSecurityGroups	1.3.6.1.4.1.674.11000.5000.100.5.2.2
+O	os10PortSecurityIfClearSecureMacAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.9
+O	os10PortSecurityIfClearSecureMacAddressesDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::SecureMacAddrType
+O	os10PortSecurityIfConfigEntry	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1
+O	os10PortSecurityIfConfigTable	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1
+O	os10PortSecurityIfIndex	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.1
+O	os10PortSecurityIfMacViolationAction	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.6
+O	os10PortSecurityIfMacViolationActionDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::os10PortSecurityIfMacViolationAction
+O	os10PortSecurityIfPortSecurityEnable	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.2
+O	os10PortSecurityIfPortSecurityEnableDefinition	SNMPv2-TC::TruthValue
+O	os10PortSecurityIfSecureMacAgeEnable	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.10
+O	os10PortSecurityIfSecureMacAgeEnableDefinition	SNMPv2-TC::TruthValue
+O	os10PortSecurityIfSecureMacLearnLimit	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.4
+O	os10PortSecurityIfStationMoveEnable	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.5
+O	os10PortSecurityIfStationMoveEnableDefinition	SNMPv2-TC::TruthValue
+O	os10PortSecurityIfStickyEnable	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.8
+O	os10PortSecurityIfStickyEnableDefinition	SNMPv2-TC::TruthValue
+O	os10PortSecurityIfStmvViolationAction	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.7
+O	os10PortSecurityIfStmvViolationActionDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::os10PortSecurityIfStmvViolationAction
+O	os10PortSecurityIfTotalSecureAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.11
+O	os10PortSecurityIfTotalSecureDynamicAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.12
+O	os10PortSecurityIfTotalSecureStaticAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.14
+O	os10PortSecurityIfTotalSecureStickyAddresses	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.13
+O	os10PortSecurityIfViolationStatus	1.3.6.1.4.1.674.11000.5000.100.5.1.2.1.1.3
+O	os10PortSecurityIfViolationStatusDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::os10PortSecurityIfViolationStatus
+O	os10PortSecurityInterfaceObjects	1.3.6.1.4.1.674.11000.5000.100.5.1.2
+O	os10PortSecurityMacObjects	1.3.6.1.4.1.674.11000.5000.100.5.1.3
+O	os10PortSecurityMib	1.3.6.1.4.1.674.11000.5000.100.5
+O	os10PortSecurityMibConformance	1.3.6.1.4.1.674.11000.5000.100.5.2
+O	os10PortSecurityMibObjects	1.3.6.1.4.1.674.11000.5000.100.5.1
+O	os10PortSecuritySecureMacAddrEntry	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1.1
+O	os10PortSecuritySecureMacAddrTable	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1
+O	os10PortSecuritySecureMacAddrType	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1.1.4
+O	os10PortSecuritySecureMacAddrTypeDefinition	DELLEMC-OS10-PORT-SECURITY-MIB::os10PortSecuritySecureMacAddrType
+O	os10PortSecuritySecureMacAddress	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1.1.2
+O	os10PortSecuritySecureMacIfIndex	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1.1.3
+O	os10PortSecuritySecureMacVlanId	1.3.6.1.4.1.674.11000.5000.100.5.1.3.1.1.1
+X
+D	SecureMacAddrType
+d	0	none
+d	1	dynamic
+d	2	sticky
+d	3	all
+D	SecureMacViolationType
+d	0	none
+d	1	macLimitViolation
+d	2	stmvViolation
+D	os10PortSecurityIfMacViolationAction
+d	1	drop
+d	2	dropAndNotify
+d	3	shutdown
+d	4	forward
+D	os10PortSecurityIfStmvViolationAction
+d	1	drop
+d	2	dropAndNotify
+d	3	shutdownOrigPort
+d	4	shutDownOffendingPort
+d	5	shutdownBoth
+D	os10PortSecurityIfViolationStatus
+d	1	normal
+d	2	macLearnLimitErrDisable
+d	3	stationMoveErrDisable
+D	os10PortSecuritySecureMacAddrType
+d	1	static
+d	2	dynamic
+d	3	sticky

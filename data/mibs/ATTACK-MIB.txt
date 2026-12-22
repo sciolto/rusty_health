@@ -1,0 +1,11 @@
+M	ATTACK-MIB
+K
+O	deviceAttackEntry	1.3.6.1.4.1.3417.2.3.1.1.1.1
+O	deviceAttackIndex	1.3.6.1.4.1.3417.2.3.1.1.1.1.1
+O	deviceAttackName	1.3.6.1.4.1.3417.2.3.1.1.1.1.2
+O	deviceAttackStatus	1.3.6.1.4.1.3417.2.3.1.1.1.1.3
+H	deviceAttackStatusDefinition
+h	1	no-attack
+h	2	under-attack
+O	deviceAttackTable	1.3.6.1.4.1.3417.2.3.1.1.1
+O	deviceAttackTime	1.3.6.1.4.1.3417.2.3.1.1.1.1.4

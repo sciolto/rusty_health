@@ -1,0 +1,59 @@
+M	FORTINET-CORE-MIB
+I	1.3.6.1.4.1.12356.100
+K
+O	fnAdmin	1.3.6.1.4.1.12356.100.1.2.100
+O	fnAdminAddr	1.3.6.1.4.1.12356.100.1.2.100.2.1.4
+O	fnAdminAddrType	1.3.6.1.4.1.12356.100.1.2.100.2.1.3
+O	fnAdminAddrTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	fnAdminEntry	1.3.6.1.4.1.12356.100.1.2.100.2.1
+O	fnAdminIndex	1.3.6.1.4.1.12356.100.1.2.100.2.1.1
+O	fnAdminMask	1.3.6.1.4.1.12356.100.1.2.100.2.1.5
+O	fnAdminName	1.3.6.1.4.1.12356.100.1.2.100.2.1.2
+O	fnAdminNumber	1.3.6.1.4.1.12356.100.1.2.100.1
+O	fnAdminTable	1.3.6.1.4.1.12356.100.1.2.100.2
+O	fnCommon	1.3.6.1.4.1.12356.100.1
+O	fnCoreMib	1.3.6.1.4.1.12356.100
+O	fnGenTrapMsg	1.3.6.1.4.1.12356.100.1.3.1.1
+O	fnMIBConformance	1.3.6.1.4.1.12356.100.10
+O	fnMgmt	1.3.6.1.4.1.12356.100.1.2
+O	fnMgmtLanguage	1.3.6.1.4.1.12356.100.1.2.1
+O	fnMgmtLanguageDefinition	FORTINET-CORE-MIB::FnLanguage
+O	fnSysSerial	1.3.6.1.4.1.12356.100.1.1.1
+O	fnSystem	1.3.6.1.4.1.12356.100.1.1
+O	fnTrapObjects	1.3.6.1.4.1.12356.100.1.3.1
+O	fnTraps	1.3.6.1.4.1.12356.100.1.3
+O	fnTrapsPrefix	1.3.6.1.4.1.12356.100.1.3.0
+O	fortinet	1.3.6.1.4.1.12356
+X
+D	FnBoolState
+d	1	disabled
+d	2	enabled
+D	FnLanguage
+d	1	english
+d	2	simplifiedChinese
+d	255	undefined
+d	3	japanese
+d	4	korean
+d	5	spanish
+d	6	traditionalChinese
+d	7	french
+d	8	portuguese
+D	FnSessionProto
+d	0	ip
+d	1	icmp
+d	103	pim
+d	108	comp
+d	12	pup
+d	17	udp
+d	2	igmp
+d	22	idp
+d	255	raw
+d	4	ipip
+d	41	ipv6
+d	46	rsvp
+d	47	gre
+d	50	esp
+d	51	ah
+d	6	tcp
+d	8	egp
+d	89	ospf

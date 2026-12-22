@@ -1,0 +1,3 @@
+M	OLD-STATISTICS-MIB
+K
+O	hpSwitchCpuStat	1.3.6.1.2.1.1.7.11.12.9.6.1.0

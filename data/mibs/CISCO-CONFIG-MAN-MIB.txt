@@ -1,0 +1,12 @@
+M	CISCO-CONFIG-MAN-MIB
+K
+O	ccmCLICfg	1.3.6.1.4.1.9.9.43.1.3
+O	ccmCLIHistory	1.3.6.1.4.1.9.9.43.1.2
+O	ccmCTIDObjects	1.3.6.1.4.1.9.9.43.1.4
+O	ccmHistory	1.3.6.1.4.1.9.9.43.1.1
+O	ccmHistoryEventEntriesBumped	1.3.6.1.4.1.9.9.43.1.1.5.0
+O	ccmHistoryMaxEventEntries	1.3.6.1.4.1.9.9.43.1.1.4.0
+O	ccmHistoryRunningLastChanged	1.3.6.1.4.1.9.9.43.1.1.1.0
+O	ccmHistoryRunningLastSaved	1.3.6.1.4.1.9.9.43.1.1.2.0
+O	ccmHistoryStartupLastChanged	1.3.6.1.4.1.9.9.43.1.1.3.0
+O	ciscoConfigManMIBObjects	1.3.6.1.4.1.9.9.43.1

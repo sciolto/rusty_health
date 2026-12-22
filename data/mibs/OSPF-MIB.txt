@@ -1,0 +1,403 @@
+M	OSPF-MIB
+R	SNMPv2-TC-v1-MIB
+K
+O	ospf	1.3.6.1.2.1.14
+O	ospfASBdrRtrStatus	1.3.6.1.2.1.14.1.5
+O	ospfAddressLessIf	1.3.6.1.2.1.14.7.1.2
+O	ospfAdminStat	1.3.6.1.2.1.14.1.2
+O	ospfAreaAggregateAreaID	1.3.6.1.2.1.14.14.1.1
+O	ospfAreaAggregateEffect	1.3.6.1.2.1.14.14.1.6
+O	ospfAreaAggregateEffectDefinition	OSPF-MIB::ospfAreaAggregateEffect
+O	ospfAreaAggregateEntry	1.3.6.1.2.1.14.14.1
+O	ospfAreaAggregateExtRouteTag	1.3.6.1.2.1.14.14.1.7
+O	ospfAreaAggregateLsdbType	1.3.6.1.2.1.14.14.1.2
+O	ospfAreaAggregateLsdbTypeDefinition	OSPF-MIB::ospfAreaAggregateLsdbType
+O	ospfAreaAggregateMask	1.3.6.1.2.1.14.14.1.4
+O	ospfAreaAggregateNet	1.3.6.1.2.1.14.14.1.3
+O	ospfAreaAggregateStatus	1.3.6.1.2.1.14.14.1.5
+O	ospfAreaAggregateTable	1.3.6.1.2.1.14.14
+O	ospfAreaBdrRtrCount	1.3.6.1.2.1.14.2.1.5
+O	ospfAreaBdrRtrStatus	1.3.6.1.2.1.14.1.4
+O	ospfAreaEntry	1.3.6.1.2.1.14.2.1
+O	ospfAreaId	1.3.6.1.2.1.14.2.1.1
+O	ospfAreaLsaCksumSum	1.3.6.1.2.1.14.2.1.8
+O	ospfAreaLsaCount	1.3.6.1.2.1.14.2.1.7
+O	ospfAreaLsaCountAreaId	1.3.6.1.2.1.14.20.1.1
+O	ospfAreaLsaCountEntry	1.3.6.1.2.1.14.20.1
+O	ospfAreaLsaCountLsaType	1.3.6.1.2.1.14.20.1.2
+O	ospfAreaLsaCountLsaTypeDefinition	OSPF-MIB::ospfAreaLsaCountLsaType
+O	ospfAreaLsaCountNumber	1.3.6.1.2.1.14.20.1.3
+O	ospfAreaLsaCountTable	1.3.6.1.2.1.14.20
+O	ospfAreaNssaTranslatorEvents	1.3.6.1.2.1.14.2.1.14
+O	ospfAreaNssaTranslatorRole	1.3.6.1.2.1.14.2.1.11
+O	ospfAreaNssaTranslatorRoleDefinition	OSPF-MIB::ospfAreaNssaTranslatorRole
+O	ospfAreaNssaTranslatorStabilityInterval	1.3.6.1.2.1.14.2.1.13
+O	ospfAreaNssaTranslatorState	1.3.6.1.2.1.14.2.1.12
+O	ospfAreaNssaTranslatorStateDefinition	OSPF-MIB::ospfAreaNssaTranslatorState
+O	ospfAreaRangeAreaId	1.3.6.1.2.1.14.5.1.1
+O	ospfAreaRangeEffect	1.3.6.1.2.1.14.5.1.5
+O	ospfAreaRangeEffectDefinition	OSPF-MIB::ospfAreaRangeEffect
+O	ospfAreaRangeEntry	1.3.6.1.2.1.14.5.1
+O	ospfAreaRangeMask	1.3.6.1.2.1.14.5.1.3
+O	ospfAreaRangeNet	1.3.6.1.2.1.14.5.1.2
+O	ospfAreaRangeStatus	1.3.6.1.2.1.14.5.1.4
+O	ospfAreaRangeTable	1.3.6.1.2.1.14.5
+O	ospfAreaStatus	1.3.6.1.2.1.14.2.1.10
+O	ospfAreaStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	ospfAreaSummary	1.3.6.1.2.1.14.2.1.9
+O	ospfAreaSummaryDefinition	OSPF-MIB::ospfAreaSummary
+O	ospfAreaTable	1.3.6.1.2.1.14.2
+O	ospfAsBdrRtrCount	1.3.6.1.2.1.14.2.1.6
+O	ospfAsLsaCksumSum	1.3.6.1.2.1.14.1.25
+O	ospfAsLsaCount	1.3.6.1.2.1.14.1.24
+O	ospfAsLsdbAdvertisement	1.3.6.1.2.1.14.19.1.7
+O	ospfAsLsdbAge	1.3.6.1.2.1.14.19.1.5
+O	ospfAsLsdbChecksum	1.3.6.1.2.1.14.19.1.6
+O	ospfAsLsdbEntry	1.3.6.1.2.1.14.19.1
+O	ospfAsLsdbLsid	1.3.6.1.2.1.14.19.1.2
+O	ospfAsLsdbRouterId	1.3.6.1.2.1.14.19.1.3
+O	ospfAsLsdbSequence	1.3.6.1.2.1.14.19.1.4
+O	ospfAsLsdbTable	1.3.6.1.2.1.14.19
+O	ospfAsLsdbType	1.3.6.1.2.1.14.19.1.1
+O	ospfAsLsdbTypeDefinition	OSPF-MIB::ospfAsLsdbType
+O	ospfAuthType	1.3.6.1.2.1.14.2.1.2
+H	ospfAuthTypeDefinition
+h	0	none
+h	1	simplePassword
+h	2	md5
+O	ospfCompliances	1.3.6.1.2.1.14.15.2
+O	ospfConformance	1.3.6.1.2.1.14.15
+O	ospfDemandExtensions	1.3.6.1.2.1.14.1.14
+O	ospfDiscontinuityTime	1.3.6.1.2.1.14.1.28
+O	ospfExitOverflowInterval	1.3.6.1.2.1.14.1.13
+O	ospfExtLsdbAdvertisement	1.3.6.1.2.1.14.12.1.7
+O	ospfExtLsdbAge	1.3.6.1.2.1.14.12.1.5
+O	ospfExtLsdbChecksum	1.3.6.1.2.1.14.12.1.6
+O	ospfExtLsdbEntry	1.3.6.1.2.1.14.12.1
+O	ospfExtLsdbLimit	1.3.6.1.2.1.14.1.11
+O	ospfExtLsdbLsid	1.3.6.1.2.1.14.12.1.2
+O	ospfExtLsdbRouterId	1.3.6.1.2.1.14.12.1.3
+O	ospfExtLsdbSequence	1.3.6.1.2.1.14.12.1.4
+O	ospfExtLsdbTable	1.3.6.1.2.1.14.12
+O	ospfExtLsdbType	1.3.6.1.2.1.14.12.1.1
+O	ospfExtLsdbTypeDefinition	OSPF-MIB::ospfExtLsdbType
+O	ospfExternLsaCksumSum	1.3.6.1.2.1.14.1.7
+O	ospfExternLsaCount	1.3.6.1.2.1.14.1.6
+O	ospfExternalType1	1.3.6.1.2.1.14.13.3
+O	ospfExternalType2	1.3.6.1.2.1.14.13.4
+O	ospfGeneralGroup	1.3.6.1.2.1.14.1
+O	ospfGroups	1.3.6.1.2.1.14.15.1
+O	ospfHostAreaID	1.3.6.1.2.1.14.6.1.5
+O	ospfHostCfgAreaID	1.3.6.1.2.1.14.6.1.6
+O	ospfHostEntry	1.3.6.1.2.1.14.6.1
+O	ospfHostIpAddress	1.3.6.1.2.1.14.6.1.1
+O	ospfHostMetric	1.3.6.1.2.1.14.6.1.3
+O	ospfHostStatus	1.3.6.1.2.1.14.6.1.4
+O	ospfHostStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	ospfHostTOS	1.3.6.1.2.1.14.6.1.2
+O	ospfHostTable	1.3.6.1.2.1.14.6
+O	ospfIfAdminStat	1.3.6.1.2.1.14.7.1.5
+O	ospfIfAdminStatDefinition	OSPF-MIB::Status
+O	ospfIfAreaId	1.3.6.1.2.1.14.7.1.3
+O	ospfIfAuthKey	1.3.6.1.2.1.14.7.1.16
+O	ospfIfAuthType	1.3.6.1.2.1.14.7.1.20
+O	ospfIfAuthTypeDefinition	OSPF-MIB::AuType
+O	ospfIfBackupDesignatedRouter	1.3.6.1.2.1.14.7.1.14
+O	ospfIfBackupDesignatedRouterId	1.3.6.1.2.1.14.7.1.24
+O	ospfIfDemand	1.3.6.1.2.1.14.7.1.19
+O	ospfIfDemandDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	ospfIfDesignatedRouter	1.3.6.1.2.1.14.7.1.13
+O	ospfIfDesignatedRouterId	1.3.6.1.2.1.14.7.1.23
+O	ospfIfEntry	1.3.6.1.2.1.14.7.1
+O	ospfIfEvents	1.3.6.1.2.1.14.7.1.15
+O	ospfIfHelloInterval	1.3.6.1.2.1.14.7.1.9
+O	ospfIfIpAddress	1.3.6.1.2.1.14.7.1.1
+O	ospfIfLsaCksumSum	1.3.6.1.2.1.14.7.1.22
+O	ospfIfLsaCount	1.3.6.1.2.1.14.7.1.21
+O	ospfIfMetricAddressLessIf	1.3.6.1.2.1.14.8.1.2
+O	ospfIfMetricEntry	1.3.6.1.2.1.14.8.1
+O	ospfIfMetricIpAddress	1.3.6.1.2.1.14.8.1.1
+O	ospfIfMetricStatus	1.3.6.1.2.1.14.8.1.5
+O	ospfIfMetricStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	ospfIfMetricTOS	1.3.6.1.2.1.14.8.1.3
+O	ospfIfMetricTable	1.3.6.1.2.1.14.8
+O	ospfIfMetricValue	1.3.6.1.2.1.14.8.1.4
+O	ospfIfMulticastForwarding	1.3.6.1.2.1.14.7.1.18
+O	ospfIfMulticastForwardingDefinition	OSPF-MIB::ospfIfMulticastForwarding
+O	ospfIfPollInterval	1.3.6.1.2.1.14.7.1.11
+O	ospfIfRetransInterval	1.3.6.1.2.1.14.7.1.8
+O	ospfIfRtrDeadInterval	1.3.6.1.2.1.14.7.1.10
+O	ospfIfRtrPriority	1.3.6.1.2.1.14.7.1.6
+O	ospfIfState	1.3.6.1.2.1.14.7.1.12
+O	ospfIfStateDefinition	OSPF-MIB::ospfIfState
+O	ospfIfStatus	1.3.6.1.2.1.14.7.1.17
+O	ospfIfStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	ospfIfTable	1.3.6.1.2.1.14.7
+O	ospfIfTransitDelay	1.3.6.1.2.1.14.7.1.7
+O	ospfIfType	1.3.6.1.2.1.14.7.1.4
+O	ospfIfTypeDefinition	OSPF-MIB::ospfIfType
+O	ospfImportAsExtern	1.3.6.1.2.1.14.2.1.3
+O	ospfImportAsExternDefinition	OSPF-MIB::ospfImportAsExtern
+O	ospfInterArea	1.3.6.1.2.1.14.13.2
+O	ospfIntraArea	1.3.6.1.2.1.14.13.1
+O	ospfLocalLsdbAddressLessIf	1.3.6.1.2.1.14.17.1.2
+O	ospfLocalLsdbAdvertisement	1.3.6.1.2.1.14.17.1.9
+O	ospfLocalLsdbAge	1.3.6.1.2.1.14.17.1.7
+O	ospfLocalLsdbChecksum	1.3.6.1.2.1.14.17.1.8
+O	ospfLocalLsdbEntry	1.3.6.1.2.1.14.17.1
+O	ospfLocalLsdbIpAddress	1.3.6.1.2.1.14.17.1.1
+O	ospfLocalLsdbLsid	1.3.6.1.2.1.14.17.1.4
+O	ospfLocalLsdbRouterId	1.3.6.1.2.1.14.17.1.5
+O	ospfLocalLsdbSequence	1.3.6.1.2.1.14.17.1.6
+O	ospfLocalLsdbTable	1.3.6.1.2.1.14.17
+O	ospfLocalLsdbType	1.3.6.1.2.1.14.17.1.3
+O	ospfLocalLsdbTypeDefinition	OSPF-MIB::ospfLocalLsdbType
+O	ospfLsdbAdvertisement	1.3.6.1.2.1.14.4.1.8
+O	ospfLsdbAge	1.3.6.1.2.1.14.4.1.6
+O	ospfLsdbAreaId	1.3.6.1.2.1.14.4.1.1
+O	ospfLsdbChecksum	1.3.6.1.2.1.14.4.1.7
+O	ospfLsdbEntry	1.3.6.1.2.1.14.4.1
+O	ospfLsdbLsid	1.3.6.1.2.1.14.4.1.3
+O	ospfLsdbRouterId	1.3.6.1.2.1.14.4.1.4
+O	ospfLsdbSequence	1.3.6.1.2.1.14.4.1.5
+O	ospfLsdbTable	1.3.6.1.2.1.14.4
+O	ospfLsdbType	1.3.6.1.2.1.14.4.1.2
+O	ospfLsdbTypeDefinition	OSPF-MIB::ospfLsdbType
+O	ospfMulticastExtensions	1.3.6.1.2.1.14.1.12
+O	ospfNbmaNbrPermanence	1.3.6.1.2.1.14.10.1.10
+O	ospfNbmaNbrPermanenceDefinition	OSPF-MIB::ospfNbmaNbrPermanence
+O	ospfNbmaNbrStatus	1.3.6.1.2.1.14.10.1.9
+O	ospfNbmaNbrStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	ospfNbrAddressLessIndex	1.3.6.1.2.1.14.10.1.2
+O	ospfNbrEntry	1.3.6.1.2.1.14.10.1
+O	ospfNbrEvents	1.3.6.1.2.1.14.10.1.7
+O	ospfNbrHelloSuppressed	1.3.6.1.2.1.14.10.1.11
+O	ospfNbrHelloSuppressedDefinition	SNMPv2-TC-v1-MIB::TruthValue
+O	ospfNbrIpAddr	1.3.6.1.2.1.14.10.1.1
+O	ospfNbrLsRetransQLen	1.3.6.1.2.1.14.10.1.8
+O	ospfNbrOptions	1.3.6.1.2.1.14.10.1.4
+O	ospfNbrPriority	1.3.6.1.2.1.14.10.1.5
+O	ospfNbrRestartHelperAge	1.3.6.1.2.1.14.10.1.13
+O	ospfNbrRestartHelperExitReason	1.3.6.1.2.1.14.10.1.14
+O	ospfNbrRestartHelperExitReasonDefinition	OSPF-MIB::ospfNbrRestartHelperExitReason
+O	ospfNbrRestartHelperStatus	1.3.6.1.2.1.14.10.1.12
+O	ospfNbrRestartHelperStatusDefinition	OSPF-MIB::ospfNbrRestartHelperStatus
+O	ospfNbrRtrId	1.3.6.1.2.1.14.10.1.3
+O	ospfNbrState	1.3.6.1.2.1.14.10.1.6
+O	ospfNbrStateDefinition	OSPF-MIB::ospfNbrState
+O	ospfNbrTable	1.3.6.1.2.1.14.10
+O	ospfOpaqueLsaSupport	1.3.6.1.2.1.14.1.16
+O	ospfOriginateNewLsas	1.3.6.1.2.1.14.1.9
+O	ospfRFC1583Compatibility	1.3.6.1.2.1.14.1.15
+O	ospfReferenceBandwidth	1.3.6.1.2.1.14.1.17
+O	ospfRestartAge	1.3.6.1.2.1.14.1.22
+O	ospfRestartExitReason	1.3.6.1.2.1.14.1.23
+O	ospfRestartExitReasonDefinition	OSPF-MIB::ospfRestartExitReason
+O	ospfRestartInterval	1.3.6.1.2.1.14.1.19
+O	ospfRestartStatus	1.3.6.1.2.1.14.1.21
+O	ospfRestartStatusDefinition	OSPF-MIB::ospfRestartStatus
+O	ospfRestartStrictLsaChecking	1.3.6.1.2.1.14.1.20
+O	ospfRestartSupport	1.3.6.1.2.1.14.1.18
+O	ospfRestartSupportDefinition	OSPF-MIB::ospfRestartSupport
+O	ospfRouteGroup	1.3.6.1.2.1.14.13
+O	ospfRouterId	1.3.6.1.2.1.14.1.1
+O	ospfRxNewLsas	1.3.6.1.2.1.14.1.10
+O	ospfSpfRuns	1.3.6.1.2.1.14.2.1.4
+O	ospfStubAreaEntry	1.3.6.1.2.1.14.3.1
+O	ospfStubAreaId	1.3.6.1.2.1.14.3.1.1
+O	ospfStubAreaTable	1.3.6.1.2.1.14.3
+O	ospfStubMetric	1.3.6.1.2.1.14.3.1.3
+O	ospfStubMetricType	1.3.6.1.2.1.14.3.1.5
+O	ospfStubMetricTypeDefinition	OSPF-MIB::ospfStubMetricType
+O	ospfStubRouterAdvertisement	1.3.6.1.2.1.14.1.27
+O	ospfStubRouterAdvertisementDefinition	OSPF-MIB::ospfStubRouterAdvertisement
+O	ospfStubRouterSupport	1.3.6.1.2.1.14.1.26
+O	ospfStubStatus	1.3.6.1.2.1.14.3.1.4
+O	ospfStubTOS	1.3.6.1.2.1.14.3.1.2
+O	ospfTOSSupport	1.3.6.1.2.1.14.1.8
+O	ospfVersionNumber	1.3.6.1.2.1.14.1.3
+O	ospfVersionNumberDefinition	OSPF-MIB::ospfVersionNumber
+O	ospfVirtIfAreaId	1.3.6.1.2.1.14.9.1.1
+O	ospfVirtIfAuthKey	1.3.6.1.2.1.14.9.1.9
+O	ospfVirtIfAuthType	1.3.6.1.2.1.14.9.1.11
+O	ospfVirtIfEntry	1.3.6.1.2.1.14.9.1
+O	ospfVirtIfEvents	1.3.6.1.2.1.14.9.1.8
+O	ospfVirtIfHelloInterval	1.3.6.1.2.1.14.9.1.5
+O	ospfVirtIfLsaCksumSum	1.3.6.1.2.1.14.9.1.13
+O	ospfVirtIfLsaCount	1.3.6.1.2.1.14.9.1.12
+O	ospfVirtIfNeighbor	1.3.6.1.2.1.14.9.1.2
+O	ospfVirtIfRetransInterval	1.3.6.1.2.1.14.9.1.4
+O	ospfVirtIfRtrDeadInterval	1.3.6.1.2.1.14.9.1.6
+O	ospfVirtIfState	1.3.6.1.2.1.14.9.1.7
+O	ospfVirtIfStateDefinition	OSPF-MIB::ospfVirtIfState
+O	ospfVirtIfStatus	1.3.6.1.2.1.14.9.1.10
+O	ospfVirtIfTable	1.3.6.1.2.1.14.9
+O	ospfVirtIfTransitDelay	1.3.6.1.2.1.14.9.1.3
+O	ospfVirtLocalLsdbAdvertisement	1.3.6.1.2.1.14.18.1.9
+O	ospfVirtLocalLsdbAge	1.3.6.1.2.1.14.18.1.7
+O	ospfVirtLocalLsdbChecksum	1.3.6.1.2.1.14.18.1.8
+O	ospfVirtLocalLsdbEntry	1.3.6.1.2.1.14.18.1
+O	ospfVirtLocalLsdbLsid	1.3.6.1.2.1.14.18.1.4
+O	ospfVirtLocalLsdbNeighbor	1.3.6.1.2.1.14.18.1.2
+O	ospfVirtLocalLsdbRouterId	1.3.6.1.2.1.14.18.1.5
+O	ospfVirtLocalLsdbSequence	1.3.6.1.2.1.14.18.1.6
+O	ospfVirtLocalLsdbTable	1.3.6.1.2.1.14.18
+O	ospfVirtLocalLsdbTransitArea	1.3.6.1.2.1.14.18.1.1
+O	ospfVirtLocalLsdbType	1.3.6.1.2.1.14.18.1.3
+O	ospfVirtLocalLsdbTypeDefinition	OSPF-MIB::ospfVirtLocalLsdbType
+O	ospfVirtNbrArea	1.3.6.1.2.1.14.11.1.1
+O	ospfVirtNbrEntry	1.3.6.1.2.1.14.11.1
+O	ospfVirtNbrEvents	1.3.6.1.2.1.14.11.1.6
+O	ospfVirtNbrHelloSuppressed	1.3.6.1.2.1.14.11.1.8
+O	ospfVirtNbrIpAddr	1.3.6.1.2.1.14.11.1.3
+O	ospfVirtNbrLsRetransQLen	1.3.6.1.2.1.14.11.1.7
+O	ospfVirtNbrOptions	1.3.6.1.2.1.14.11.1.4
+O	ospfVirtNbrOptionsDefinition	OSPF-MIB::ospfVirtNbrOptions
+O	ospfVirtNbrRestartHelperAge	1.3.6.1.2.1.14.11.1.10
+O	ospfVirtNbrRestartHelperExitReason	1.3.6.1.2.1.14.11.1.11
+O	ospfVirtNbrRestartHelperExitReasonDefinition	OSPF-MIB::ospfVirtNbrRestartHelperExitReason
+O	ospfVirtNbrRestartHelperStatus	1.3.6.1.2.1.14.11.1.9
+O	ospfVirtNbrRestartHelperStatusDefinition	OSPF-MIB::ospfVirtNbrRestartHelperStatus
+O	ospfVirtNbrRtrId	1.3.6.1.2.1.14.11.1.2
+O	ospfVirtNbrState	1.3.6.1.2.1.14.11.1.5
+O	ospfVirtNbrStateDefinition	OSPF-MIB::ospfVirtNbrState
+O	ospfVirtNbrTable	1.3.6.1.2.1.14.11
+X
+D	AuType
+d	0	Null authentication
+d	1	Simple password
+D	Status
+d	1	enabled
+d	2	disabled
+D	ospfAreaAggregateEffect
+d	1	advertiseMatching
+d	2	doNotAdvertiseMatching
+D	ospfAreaAggregateLsdbType
+d	3	summaryLink
+d	7	nssaExternalLink
+D	ospfAreaLsaCountLsaType
+d	1	routerLink
+d	10	areaOpaqueLink
+d	2	networkLink
+d	3	summaryLink
+d	4	asSummaryLink
+d	6	multicastLink
+d	7	nssaExternalLink
+D	ospfAreaNssaTranslatorRole
+d	1	always
+d	2	candidate
+D	ospfAreaNssaTranslatorState
+d	1	enabled
+d	2	elected
+d	3	disabled
+D	ospfAreaRangeEffect
+d	1	advertiseMatching
+d	2	doNotAdvertiseMatching
+D	ospfAreaSummary
+d	1	noAreaSummary
+d	2	sendAreaSummary
+D	ospfAsLsdbType
+d	11	asOpaqueLink
+d	5	asExternalLink
+D	ospfExtLsdbType
+d	5	asExternalLink
+D	ospfIfMulticastForwarding
+d	1	blocked
+d	2	multicast
+d	3	unicast
+D	ospfIfState
+d	1	down
+d	2	loopback
+d	3	waiting
+d	4	pointToPoint
+d	5	designatedRouter
+d	6	backupDesignatedRouter
+d	7	otherDesignatedRouter
+D	ospfIfType
+d	1	broadcast
+d	2	nbma
+d	3	pointToPoint
+d	5	pointToMultipoint
+D	ospfImportAsExtern
+d	1	importExternal
+d	2	importNoExternal
+d	3	importNssa
+D	ospfLocalLsdbType
+d	9	localOpaqueLink
+D	ospfLsdbType
+d	1	routerLink
+d	10	areaOpaqueLink
+d	2	networkLink
+d	3	summaryLink
+d	4	asSummaryLink
+d	5	asExternalLink
+d	6	multicastLink
+d	7	nssaExternalLink
+D	ospfNbmaNbrPermanence
+d	1	dynamic
+d	2	permanent
+D	ospfNbrRestartHelperExitReason
+d	1	none
+d	2	inProgress
+d	3	completed
+d	4	timedOut
+d	5	topologyChanged
+D	ospfNbrRestartHelperStatus
+d	1	notHelping
+d	2	helping
+D	ospfNbrState
+d	1	down
+d	2	attempt
+d	3	init
+d	4	twoWay
+d	5	exchangeStart
+d	6	exchange
+d	7	loading
+d	8	full
+D	ospfRestartExitReason
+d	1	none
+d	2	inProgress
+d	3	completed
+d	4	timedOut
+d	5	topologyChanged
+D	ospfRestartStatus
+d	1	notRestarting
+d	2	plannedRestart
+d	3	unplannedRestart
+D	ospfRestartSupport
+d	1	none
+d	2	plannedOnly
+d	3	plannedAndUnplanned
+D	ospfStubMetricType
+d	1	ospfMetric
+d	2	comparableCost
+d	3	nonComparable
+D	ospfStubRouterAdvertisement
+d	1	doNotAdvertise
+d	2	advertise
+D	ospfVersionNumber
+d	2	version2
+D	ospfVirtIfState
+d	1	down
+d	4	pointToPoint
+D	ospfVirtLocalLsdbType
+d	9	localOpaqueLink
+D	ospfVirtNbrOptions
+D	ospfVirtNbrRestartHelperExitReason
+d	1	none
+d	2	inProgress
+d	3	completed
+d	4	timedOut
+d	5	topologyChanged
+D	ospfVirtNbrRestartHelperStatus
+d	1	notHelping
+d	2	helping
+D	ospfVirtNbrState
+d	1	down
+d	2	attempt
+d	3	init
+d	4	twoWay
+d	5	exchangeStart
+d	6	exchange
+d	7	loading
+d	8	full

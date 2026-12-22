@@ -1,0 +1,102 @@
+none --mode uptime
+none --mode foo
+none --mode uptime --nope
+none --help
+none
+if --mode uptime
+if --mode uptime --report short
+if --mode uptime --warning 1: --critical 100000:
+if --mode uptime --verbose
+if --mode uptime --isvalidtime 0
+if --mode uptime --negate ok=critical
+if --mode uptime --morphmessage 'Generic'='Special' --morphperfdata 'uptime'='up'
+if --mode list-interfaces
+if --mode list-interfaces --name GigabitEthernet --regexp
+if --mode list-interfaces-detail
+if --mode interface-status
+if --mode interface-status --name gigabitethernet0/1
+if --mode interface-status --name 'GigabitEthernet0/\d' --regexp
+if --mode interface-status --name 1
+if --mode interface-status --name nothing
+if --mode interface-status --name2 Gi0/2
+if --mode interface-status --name3 'server a'
+if --mode interface-status --name3 ifName::Gi0/2
+if --mode interface-status --mitigation ok
+if --mode interface-status --mitigation warning --report short
+if --mode interface-status --name _adminup_
+if --mode interface-status --name _operup_
+if --mode interface-status --blacklist INTERFACE_2
+if --mode interface-status --multiline --verbose
+ifx3 --mode interface-usage
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --units MB
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --units Mbit
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --units KBi
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --warning 1 --critical 2
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --warningx 'GigabitEthernet0/1_traffic_in'=10 --criticalx '.*_traffic_out'=50
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --warningx 'GigabitEthernet0/1_usage_in'=0:0.01
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --ifspeed 1000000
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --ifspeedin 1000000
+ifx3 --mode interface-usage --name GigabitEthernet0/1 --ifspeedout 1000000
+ifx3 --mode interface-usage --name Vlan10
+ifx3 --mode interface-usage --name dup --regexp
+ifx3 --mode interface-usage --name 'dup 8'
+ifx3 --mode interface-usage --report short
+ifx3 --mode interface-errors
+ifx3 --mode interface-errors --name GigabitEthernet0/1 --warning 40 --critical 50
+ifx3 --mode interface-discards
+ifx3 --mode interface-broadcast
+ifx3 --mode interface-broadcast --name TenGigabitEthernet0/1
+ifx3 --mode interface-health
+ifx3 --mode interface-health --name GigabitEthernet0/1 --selectedperfdata usage
+ifx3 --mode interface-health --name TenGigabitEthernet0/1 --verbose
+ifx3 --mode interface-health --report short --mitigation ok
+if --mode interface-availability
+if --mode interface-availability --name GigabitEthernet --regexp
+if --mode interface-availability --lookback 100
+if --mode interface-uptime
+if --mode interface-duplex
+if --mode interface-etherstats
+if --mode interface-stack-status
+if --mode interface-stack-status --name Port-channel1
+if --mode interface-stack-status --name Port-channel2 --mitigation ok
+if --mode interface-stack-status --name GigabitEthernet0/1
+if --mode interface-stack-status --report short
+if --mode interface-stack-availability
+if --mode link-aggregation-availability --name grp,GigabitEthernet0/1,GigabitEthernet0/2
+if --mode link-aggregation-availability --name grp,GigabitEthernet0/1,GigabitEthernet0/3,TenGigabitEthernet0/1
+if --mode link-aggregation-availability --name grp,Gigabit.* --regexp
+if --mode link-aggregation-availability --name grp,none
+if --mode list-arp
+if --mode list-routes
+if --mode bgp-peer-status
+if --mode ospf-neighbor-status
+if --mode vrrp-state
+if --mode hsrp-state
+if --mode hardware-health
+if --mode snmpget --name 1.3.6.1.2.1.1.1.0
+if --mode snmpget --name 1.3.6.1.2.1.2.2.1.5.1
+if --mode snmpget --name IFMIB::ifDescr.1
+if --mode snmpget --name IFMIB::ifOperStatus.1 --name3 up
+if --mode snmpget --name IFMIB::ifOperStatus.1 --name3 'd.*' --regexp
+if --mode snmpget --name IFMIB::ifSpeed.1 --warning 5 --name2 speed_pct
+if --mode snmpget --name IFMIB::nix
+if --mode snmpget --name 1.3.6.1.2.1.99.1
+if --mode snmpget
+if --mode snmpget --name 'foo bar'
+if --mode supportedmibs
+if --mode supportedoids
+ifx --mode interface-duplex
+ifx --mode interface-duplex --name GigabitEthernet0/2
+ifxx3 --mode interface-etherstats
+ifxx3 --mode interface-etherstats --name GigabitEthernet0/1
+ifxx3 --mode interface-etherstats --report dot3StatsFCSErrors
+ifxx3 --mode interface-etherstats --report etherStatsCRCAlignErrors --name TenGigabitEthernet0/1
+ifxx3 --mode interface-etherstats --name _operup_
+ifx --mode interface-status --report long+vlan
+ifx --mode interface-status --report short+address
+ifx --mode interface-status --report long+address --name Vlan10
+ifx --mode list-interfaces --report long+vlan
+ifx --mode interface-savi-trust-status
+ifx --mode interface-savi-trust-status --role no-trust,missing
+ifx --mode interface-savi-trust-status --role foo
+ifx --mode interface-savi-trust-status --name GigabitEthernet0/1 --role dhcp-trust

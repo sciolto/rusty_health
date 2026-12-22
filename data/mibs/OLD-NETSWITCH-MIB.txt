@@ -1,0 +1,20 @@
+M	OLD-NETSWITCH-MIB
+K
+O	hpGlobalMemAllocBytes	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.7
+O	hpGlobalMemAllocSegCnt	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.4
+O	hpGlobalMemEntry	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1
+O	hpGlobalMemFreeBytes	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.6
+O	hpGlobalMemFreeSegCnt	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.3
+O	hpGlobalMemSlabCnt	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.2
+O	hpGlobalMemSlotIndex	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.1
+O	hpGlobalMemTable	1.3.6.1.2.1.1.7.11.12.1.2.2.1
+O	hpGlobalMemTotalBytes	1.3.6.1.2.1.1.7.11.12.1.2.2.1.1.5
+O	hpLocalMemAllocBytes	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.7
+O	hpLocalMemAllocSegCnt	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.4
+O	hpLocalMemEntry	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1
+O	hpLocalMemFreeBytes	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.6
+O	hpLocalMemFreeSegCnt	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.3
+O	hpLocalMemSlabCnt	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.2
+O	hpLocalMemSlotIndex	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.1
+O	hpLocalMemTable	1.3.6.1.2.1.1.7.11.12.1.2.1.1
+O	hpLocalMemTotalBytes	1.3.6.1.2.1.1.7.11.12.1.2.1.1.1.5

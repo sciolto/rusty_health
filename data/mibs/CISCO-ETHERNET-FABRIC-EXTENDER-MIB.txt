@@ -1,0 +1,36 @@
+M	CISCO-ETHERNET-FABRIC-EXTENDER-MIB
+R	SNMPv2-TC-v1-MIB
+K
+O	cEthernetFabricExtenderMIBCompliances	1.3.6.1.4.1.9.9.691.2.1
+O	cEthernetFabricExtenderMIBGroups	1.3.6.1.4.1.9.9.691.2.1.1.1
+O	cefexBindingCreationTime	1.3.6.1.4.1.9.9.691.1.1.1.1.3
+O	cefexBindingEntry	1.3.6.1.4.1.9.9.691.1.1.1.1
+O	cefexBindingExtenderIndex	1.3.6.1.4.1.9.9.691.1.1.1.1.2
+O	cefexBindingInterfaceOnCoreSwitch	1.3.6.1.4.1.9.9.691.1.1.1.1.1
+O	cefexBindingRowStatus	1.3.6.1.4.1.9.9.691.1.1.1.1.4
+O	cefexBindingRowStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	cefexBindingTable	1.3.6.1.4.1.9.9.691.1.1.1
+O	cefexConfig	1.3.6.1.4.1.9.9.691.1.1
+O	cefexConfigCreationTime	1.3.6.1.4.1.9.9.691.1.1.2.1.6
+H	cefexConfigDefinition
+h	1	static
+O	cefexConfigEntry	1.3.6.1.4.1.9.9.691.1.1.2.1
+O	cefexConfigExtenderName	1.3.6.1.4.1.9.9.691.1.1.2.1.1
+O	cefexConfigPinningFailOverMode	1.3.6.1.4.1.9.9.691.1.1.2.1.4
+O	cefexConfigPinningFailOverModeDefinition	CISCO-ETHERNET-FABRIC-EXTENDER-MIB::CiscoPortPinningMode
+O	cefexConfigPinningMaxLinks	1.3.6.1.4.1.9.9.691.1.1.2.1.5
+O	cefexConfigRowStatus	1.3.6.1.4.1.9.9.691.1.1.2.1.7
+O	cefexConfigRowStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	cefexConfigSerialNum	1.3.6.1.4.1.9.9.691.1.1.2.1.3
+O	cefexConfigSerialNumCheck	1.3.6.1.4.1.9.9.691.1.1.2.1.2
+O	cefexConfigTable	1.3.6.1.4.1.9.9.691.1.1.2
+O	cisco	1.3.6.1.4.1.9
+O	ciscoEthernetFabricExtenderMIB	1.3.6.1.4.1.9.9.691
+O	ciscoEthernetFabricExtenderMIBConformance	1.3.6.1.4.1.9.9.691.2
+O	ciscoEthernetFabricExtenderMIBNotifs	1.3.6.1.4.1.9.9.691.0
+O	ciscoEthernetFabricExtenderObjects	1.3.6.1.4.1.9.9.691.1
+O	enterprises	1.3.6.1.4.1
+O	hardware	1.3.6.1.4.1.3764.1.1.200
+X
+D	CiscoPortPinningMode
+d	1	static

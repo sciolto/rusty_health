@@ -1,0 +1,20 @@
+M	SNMPv2-TC
+K
+X
+C	DateAndTime
+D	RowStatus
+d	1	active
+d	2	notInService
+d	3	notReady
+d	4	createAndGo
+d	5	createAndWait
+d	6	destroy
+D	StorageType
+d	1	other
+d	2	volatile
+d	3	nonVolatile
+d	4	permanent
+d	5	readOnly
+D	TruthValue
+d	1	true
+d	2	false

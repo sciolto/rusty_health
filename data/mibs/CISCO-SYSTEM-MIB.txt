@@ -1,0 +1,41 @@
+M	CISCO-SYSTEM-MIB
+I	1.3.6.1.4.1.9.9.131
+K
+O	ciscoSystemMIB	1.3.6.1.4.1.9.9.131
+O	ciscoSystemMIBCompliances	1.3.6.1.4.1.9.9.131.3.1
+O	ciscoSystemMIBConformance	1.3.6.1.4.1.9.9.131.3
+O	ciscoSystemMIBGroups	1.3.6.1.4.1.9.9.131.3.2
+O	ciscoSystemMIBNotificationPrefix	1.3.6.1.4.1.9.9.131.2
+O	ciscoSystemMIBNotifications	1.3.6.1.4.1.9.9.131.2.0
+O	ciscoSystemMIBObjects	1.3.6.1.4.1.9.9.131.1
+O	csyClock	1.3.6.1.4.1.9.9.131.1.1
+O	csyClockDateAndTime	1.3.6.1.4.1.9.9.131.1.1.1
+O	csyClockLostOnReboot	1.3.6.1.4.1.9.9.131.1.1.2
+O	csyClockLostOnRebootDefinition	SNMPv2-TC::TruthValue
+O	csyGeneral	1.3.6.1.4.1.9.9.131.1.6
+O	csyLocation	1.3.6.1.4.1.9.9.131.1.2
+O	csyLocationCountry	1.3.6.1.4.1.9.9.131.1.2.1
+O	csyNotificationsEnable	1.3.6.1.4.1.9.9.131.1.6.1
+O	csyNotificationsEnableDefinition	SNMPv2-TC::TruthValue
+O	csyScheduledReset	1.3.6.1.4.1.9.9.131.1.4
+O	csyScheduledResetAction	1.3.6.1.4.1.9.9.131.1.4.2
+O	csyScheduledResetActionDefinition	CISCO-SYSTEM-MIB::csyScheduledResetAction
+O	csyScheduledResetReason	1.3.6.1.4.1.9.9.131.1.4.3
+O	csyScheduledResetTime	1.3.6.1.4.1.9.9.131.1.4.1
+O	csySnmpAuthFail	1.3.6.1.4.1.9.9.131.1.5.1
+O	csySnmpAuthFailAddress	1.3.6.1.4.1.9.9.131.1.5.3
+O	csySnmpAuthFailAddressType	1.3.6.1.4.1.9.9.131.1.5.2
+O	csySnmpAuthFailAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	csySnmpAuthentication	1.3.6.1.4.1.9.9.131.1.5
+O	csyStandardTmZnGMTOffset	1.3.6.1.4.1.9.9.131.1.3.5
+O	csySummerTime	1.3.6.1.4.1.9.9.131.1.3
+O	csySummerTimeOffset	1.3.6.1.4.1.9.9.131.1.3.2
+O	csySummerTimeRecurringEnd	1.3.6.1.4.1.9.9.131.1.3.4
+O	csySummerTimeRecurringStart	1.3.6.1.4.1.9.9.131.1.3.3
+O	csySummerTimeStatus	1.3.6.1.4.1.9.9.131.1.3.1
+O	csySummerTimeStatusDefinition	SNMPv2-TC::TruthValue
+O	csySummerTmZnGMTOffset	1.3.6.1.4.1.9.9.131.1.3.6
+X
+D	csyScheduledResetAction
+d	1	reset
+d	2	resetMinDown

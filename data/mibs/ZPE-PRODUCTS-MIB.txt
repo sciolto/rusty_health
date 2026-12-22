@@ -1,0 +1,30 @@
+M	ZPE-PRODUCTS-MIB
+I	1.3.6.1.4.1.42518.4.1.1
+K
+O	ngProductsMib	1.3.6.1.4.1.42518.4.1.1
+O	nodegridBold	1.3.6.1.4.1.42518.4.1.1.14
+O	nodegridBoldSR	1.3.6.1.4.1.42518.4.1.1.15
+O	nodegridC96	1.3.6.1.4.1.42518.4.1.1.13
+O	nodegridCompEx	1.3.6.1.4.1.42518.4.1.1.23
+O	nodegridGateSR	1.3.6.1.4.1.42518.4.1.1.19
+O	nodegridHiveSR	1.3.6.1.4.1.42518.4.1.1.18
+O	nodegridLinkSR	1.3.6.1.4.1.42518.4.1.1.17
+O	nodegridManager	1.3.6.1.4.1.42518.4.1.1.1
+O	nodegridMiniSR	1.3.6.1.4.1.42518.4.1.1.16
+O	nodegridNSC16	1.3.6.1.4.1.42518.4.1.1.2
+O	nodegridNSC32	1.3.6.1.4.1.42518.4.1.1.3
+O	nodegridNSC48	1.3.6.1.4.1.42518.4.1.1.4
+O	nodegridNSC96	1.3.6.1.4.1.42518.4.1.1.5
+O	nodegridNSCP16	1.3.6.1.4.1.42518.4.1.1.9
+O	nodegridNSCP16Core	1.3.6.1.4.1.42518.4.1.1.6
+O	nodegridNSCP32	1.3.6.1.4.1.42518.4.1.1.10
+O	nodegridNSCP32Core	1.3.6.1.4.1.42518.4.1.1.7
+O	nodegridNSCP48	1.3.6.1.4.1.42518.4.1.1.11
+O	nodegridNSCP48Core	1.3.6.1.4.1.42518.4.1.1.8
+O	nodegridNSCP96	1.3.6.1.4.1.42518.4.1.1.12
+O	nodegridNetSR	1.3.6.1.4.1.42518.4.1.1.20
+O	nodegridNetSR2U	1.3.6.1.4.1.42518.4.1.1.25
+O	nodegridNetSRPoE	1.3.6.1.4.1.42518.4.1.1.21
+O	nodegridNetSRlite	1.3.6.1.4.1.42518.4.1.1.22
+O	nodegridRuggedSR	1.3.6.1.4.1.42518.4.1.1.24
+X

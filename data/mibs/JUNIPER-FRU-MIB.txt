@@ -1,0 +1,27 @@
+M	JUNIPER-FRU-MIB
+I	1.3.6.1.4.1.2636.3.74.1
+K
+O	jnxFruCfg	1.3.6.1.4.1.2636.3.74.1.1
+O	jnxFruCfgAdminState	1.3.6.1.4.1.2636.3.74.1.1.1.1.6
+O	jnxFruCfgAdminStateDefinition	JUNIPER-FRU-MIB::JnxFruAdminStates
+O	jnxFruCfgContentsIndex	1.3.6.1.4.1.2636.3.74.1.1.1.1.1
+O	jnxFruCfgEntry	1.3.6.1.4.1.2636.3.74.1.1.1.1
+O	jnxFruCfgL1Index	1.3.6.1.4.1.2636.3.74.1.1.1.1.2
+O	jnxFruCfgL2Index	1.3.6.1.4.1.2636.3.74.1.1.1.1.3
+O	jnxFruCfgL3Index	1.3.6.1.4.1.2636.3.74.1.1.1.1.4
+O	jnxFruCfgOperState	1.3.6.1.4.1.2636.3.74.1.1.1.1.7
+O	jnxFruCfgOperStateDefinition	JUNIPER-FRU-MIB::JnxFruOperStates
+O	jnxFruCfgTable	1.3.6.1.4.1.2636.3.74.1.1.1
+O	jnxFruCfgType	1.3.6.1.4.1.2636.3.74.1.1.1.1.5
+O	jnxFruMib	1.3.6.1.4.1.2636.3.74.1
+X
+D	JnxFruAdminStates
+d	1	inService
+d	2	outOfService
+D	JnxFruOperStates
+d	1	unEquipped
+d	2	init
+d	3	normal
+d	4	mismatched
+d	5	fault
+d	6	swul

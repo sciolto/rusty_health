@@ -1,0 +1,36 @@
+M	LARA-MIB
+K
+O	Actions	1.3.6.1.4.1.244.1.11.1.3
+O	Common	1.3.6.1.4.1.244.1.11.3
+O	DummyTrap	1.3.6.1.4.1.244.1.11.4.1
+O	Gateway	1.3.6.1.4.1.244.1.11.1.1.5
+O	Generic	1.3.6.1.4.1.244.1.11.4.5
+O	HardwareRev	1.3.6.1.4.1.244.1.11.1.1.7
+O	HostActions	1.3.6.1.4.1.244.1.11.2.2
+O	HostInfo	1.3.6.1.4.1.244.1.11.2.1
+O	IP	1.3.6.1.4.1.244.1.11.1.1.3
+O	Info	1.3.6.1.4.1.244.1.11.1.1
+O	Loginfailed	1.3.6.1.4.1.244.1.11.4.2
+O	Loginsuccess	1.3.6.1.4.1.244.1.11.4.3
+O	MAC	1.3.6.1.4.1.244.1.11.1.1.6
+O	Netmask	1.3.6.1.4.1.244.1.11.1.1.4
+O	SecurityViolation	1.3.6.1.4.1.244.1.11.4.4
+O	Traps	1.3.6.1.4.1.244.1.11.4
+O	Users	1.3.6.1.4.1.244.1.11.1.2
+O	board	1.3.6.1.4.1.244.1.11.1
+O	checkHostPower	1.3.6.1.4.1.244.1.11.2.1.1
+H	checkHostPowerDefinition
+h	1	hasPower
+h	2	hasnoPower
+h	3	error
+h	4	notsupported
+O	eventDesc	1.3.6.1.4.1.244.1.11.1.1.9
+O	eventType	1.3.6.1.4.1.244.1.11.1.1.8
+O	firmwareVersion	1.3.6.1.4.1.244.1.11.1.1.1
+O	host	1.3.6.1.4.1.244.1.11.2
+O	lantronix	1.3.6.1.4.1.244
+O	products	1.3.6.1.4.1.244.1
+O	remoteHost	1.3.6.1.4.1.244.1.11.1.1.11
+O	serialNumber	1.3.6.1.4.1.244.1.11.1.1.2
+O	sls	1.3.6.1.4.1.244.1.11
+O	userLoginName	1.3.6.1.4.1.244.1.11.1.1.10

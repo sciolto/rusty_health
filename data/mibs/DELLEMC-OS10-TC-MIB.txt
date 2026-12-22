@@ -1,0 +1,101 @@
+M	DELLEMC-OS10-TC-MIB
+K
+O	os10TextualConventionsMib	1.3.6.1.4.1.674.11000.5000.100.1
+X
+D	Os10CardOperStatus
+d	1	ready
+d	2	cardMisMatch
+d	3	cardProblem
+d	4	diagMode
+d	5	cardAbsent
+d	6	offline
+D	Os10ChassisDefType
+d	1	s6000on
+d	10	s4148FEon
+d	11	s4148Uon
+d	12	s4200on
+d	13	mx5108Non
+d	14	mx9116Non
+d	15	s5148Fon
+d	16	z9100on
+d	17	s4248FBon
+d	18	s4248FBLon
+d	19	s4112Fon
+d	2	s4048on
+d	20	s4112Ton
+d	21	z9264Fon
+d	22	z9224Fon
+d	23	s5212Fon
+d	24	s5224Fon
+d	25	s5232Fon
+d	26	s5248Fon
+d	27	s5296Fon
+d	28	z9332Fon
+d	29	n3248TEon
+d	3	s4048Ton
+d	4	s3048on
+d	5	s6010on
+d	6	s4148Fon
+d	7	s4128Fon
+d	8	s4148Ton
+d	9	s4128Ton
+d	9999	unknown
+D	Os10CmnOperStatus
+d	1	up
+d	2	down
+d	3	testing
+d	4	unknown
+d	5	dormant
+d	6	notPresent
+d	7	lowerLayerDown
+d	8	failed
+D	Os10DeviceType
+d	1	chassis
+d	2	stack
+d	3	rpm
+d	4	supervisor
+d	5	linecard
+D	Os10InterfaceType
+d	1	ethernetManagement
+d	10	ethernet100GB
+d	11	fc
+d	2	ethernet100M
+d	3	ethernet1GB
+d	4	ethernet1GBCopper
+d	5	ethernet10GB
+d	6	ethernet10GBCopper
+d	7	ethernet25GB
+d	8	ethernet50GB
+d	9	ethernet40GB
+D	Os10SystemCardType
+d	0	notPresent
+d	1	s6000on
+d	10	s4148FEon
+d	11	s4148Uon
+d	12	s4200on
+d	13	mx5108Non
+d	14	mx9116Non
+d	15	s5148Fon
+d	16	z9100on
+d	17	s4248FBon
+d	18	s4248FBLon
+d	19	s4112Fon
+d	2	s4048on
+d	20	s4112Ton
+d	21	z9264Fon
+d	22	z9232Fon
+d	23	s5212Fon
+d	24	s5224Fon
+d	25	s5232Fon
+d	26	s5248Fon
+d	27	s5296Fon
+d	28	z9332Fon
+d	29	n3248TEon
+d	3	s4048Ton
+d	4	s3048on
+d	5	s6010on
+d	6	s4148Fon
+d	7	s4128Fon
+d	8	s4148Ton
+d	9	s4128Ton
+d	9999	unknown

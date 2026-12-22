@@ -1,0 +1,20 @@
+M	ARUBAWIRED-FAN-MIB
+I	1.3.6.1.4.1.47196.4.1.1.3.11.5
+K
+O	arubaWiredFan	1.3.6.1.4.1.47196.4.1.1.3.11.5
+O	arubaWiredFanAirflowDirection	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.9
+O	arubaWiredFanCompliances	1.3.6.1.4.1.47196.4.1.1.3.11.5.99.1
+O	arubaWiredFanConformance	1.3.6.1.4.1.47196.4.1.1.3.11.5.99
+O	arubaWiredFanEntry	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1
+O	arubaWiredFanGroupIndex	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.1
+O	arubaWiredFanGroups	1.3.6.1.4.1.47196.4.1.1.3.11.5.99.2
+O	arubaWiredFanName	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.4
+O	arubaWiredFanNotifications	1.3.6.1.4.1.47196.4.1.1.3.11.5.0
+O	arubaWiredFanProductName	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.6
+O	arubaWiredFanRPM	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.8
+O	arubaWiredFanSerialNumber	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.7
+O	arubaWiredFanSlotIndex	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.3
+O	arubaWiredFanState	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.5
+O	arubaWiredFanTable	1.3.6.1.4.1.47196.4.1.1.3.11.5.1
+O	arubaWiredFanTrayIndex	1.3.6.1.4.1.47196.4.1.1.3.11.5.1.1.2
+X

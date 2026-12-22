@@ -1,0 +1,44 @@
+M	ARUBAWIRED-VSF-MIB
+I	1.3.6.1.4.1.47196.4.1.1.3.10
+K
+O	arubaWiredVsfCompliances	1.3.6.1.4.1.47196.4.1.1.3.10.2.1
+O	arubaWiredVsfConfig	1.3.6.1.4.1.47196.4.1.1.3.10.0.1
+O	arubaWiredVsfConformance	1.3.6.1.4.1.47196.4.1.1.3.10.2
+O	arubaWiredVsfGroups	1.3.6.1.4.1.47196.4.1.1.3.10.2.2
+O	arubaWiredVsfLinkEntry	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1
+O	arubaWiredVsfLinkId	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.2
+O	arubaWiredVsfLinkMemberId	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.1
+O	arubaWiredVsfLinkOperStatus	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.3
+O	arubaWiredVsfLinkPeerLinkId	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.5
+O	arubaWiredVsfLinkPeerMemberId	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.4
+O	arubaWiredVsfLinkPortList	1.3.6.1.4.1.47196.4.1.1.3.10.0.4.1.6
+O	arubaWiredVsfLinkTable	1.3.6.1.4.1.47196.4.1.1.3.10.0.4
+O	arubaWiredVsfMIB	1.3.6.1.4.1.47196.4.1.1.3.10
+O	arubaWiredVsfMemberBootImage	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.8
+O	arubaWiredVsfMemberBootRomVersion	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.12
+O	arubaWiredVsfMemberBootTime	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.11
+O	arubaWiredVsfMemberCpuUtil	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.9
+O	arubaWiredVsfMemberCurrentUsage	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.14
+O	arubaWiredVsfMemberEntry	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1
+O	arubaWiredVsfMemberIndex	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.1
+O	arubaWiredVsfMemberMacAddr	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.5
+O	arubaWiredVsfMemberMemoryUtil	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.10
+O	arubaWiredVsfMemberPartNumber	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.4
+O	arubaWiredVsfMemberProductName	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.6
+O	arubaWiredVsfMemberRole	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.2
+O	arubaWiredVsfMemberSerialNum	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.7
+O	arubaWiredVsfMemberStatus	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.3
+O	arubaWiredVsfMemberTable	1.3.6.1.4.1.47196.4.1.1.3.10.0.3
+O	arubaWiredVsfMemberTotalMemory	1.3.6.1.4.1.47196.4.1.1.3.10.0.3.1.13
+O	arubaWiredVsfNotifications	1.3.6.1.4.1.47196.4.1.1.3.10.1
+O	arubaWiredVsfObjects	1.3.6.1.4.1.47196.4.1.1.3.10.0
+O	arubaWiredVsfOobmMADEnable	1.3.6.1.4.1.47196.4.1.1.3.10.0.1.2
+O	arubaWiredVsfOobmMADEnableDefinition	ARUBAWIRED-VSF-MIB::arubaWiredVsfOobmMADEnable
+O	arubaWiredVsfOperStatus	1.3.6.1.4.1.47196.4.1.1.3.10.0.2.1
+O	arubaWiredVsfStatus	1.3.6.1.4.1.47196.4.1.1.3.10.0.2
+O	arubaWiredVsfTopology	1.3.6.1.4.1.47196.4.1.1.3.10.0.2.2
+O	arubaWiredVsfTrapEnable	1.3.6.1.4.1.47196.4.1.1.3.10.0.1.1
+X
+D	arubaWiredVsfOobmMADEnable
+d	1	none
+d	2	mgmt

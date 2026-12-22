@@ -1,0 +1,7 @@
+M	OLD-CISCO-CPU-MIB
+K
+O	avgBusy1	1.3.6.1.4.1.9.2.1.57.0
+O	avgBusy5	1.3.6.1.4.1.9.2.1.58.0
+O	busyPer	1.3.6.1.4.1.9.2.1.56.0
+O	idleCount	1.3.6.1.4.1.9.2.1.59.0
+O	idleWired	1.3.6.1.4.1.9.2.1.60.0

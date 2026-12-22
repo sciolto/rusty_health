@@ -1,0 +1,11 @@
+M	CLAVISTER-MIB
+K
+O	clvHWSensorEntry	1.3.6.1.4.1.5089.1.2.1.11.1
+O	clvHWSensorIndex	1.3.6.1.4.1.5089.1.2.1.11.1.1
+O	clvHWSensorName	1.3.6.1.4.1.5089.1.2.1.11.1.2
+O	clvHWSensorTable	1.3.6.1.4.1.5089.1.2.1.11
+O	clvHWSensorUnit	1.3.6.1.4.1.5089.1.2.1.11.1.4
+O	clvHWSensorValue	1.3.6.1.4.1.5089.1.2.1.11.1.3
+O	clvSysCpuLoad	1.3.6.1.4.1.5089.1.2.1.1.0
+O	clvSysMemUsage	1.3.6.1.4.1.5089.1.2.1.12.0
+O	clvSystem	1.3.6.1.4.1.5089.1.2.1

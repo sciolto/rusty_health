@@ -1,0 +1,59 @@
+M	JUNIPER-POWER-SUPPLY-UNIT-MIB
+I	1.3.6.1.4.1.2636.3.58.1
+K
+O	jnxPsuAvailableAveragePowerSupply	1.3.6.1.4.1.2636.3.58.1.2.1.2
+O	jnxPsuAvailableDeviceCount	1.3.6.1.4.1.2636.3.58.1.2.1.1
+O	jnxPsuAvailableMaxPowerSupply	1.3.6.1.4.1.2636.3.58.1.2.1.3
+O	jnxPsuAvgPower	1.3.6.1.4.1.2636.3.58.1.2.2.1.1
+O	jnxPsuChassisPowerAllocated	1.3.6.1.4.1.2636.3.58.1.2.1.6
+O	jnxPsuChassisPowerConsumed	1.3.6.1.4.1.2636.3.58.1.2.1.9
+O	jnxPsuChassisPowerReserved	1.3.6.1.4.1.2636.3.58.1.2.1.5
+O	jnxPsuEntry	1.3.6.1.4.1.2636.3.58.1.2.2.1
+O	jnxPsuEnvironmentEntry	1.3.6.1.4.1.2636.3.58.1.2.3.1
+O	jnxPsuEnvironmentTable	1.3.6.1.4.1.2636.3.58.1.2.3
+O	jnxPsuFpcPowerAllocated	1.3.6.1.4.1.2636.3.58.1.2.5.1.2
+O	jnxPsuFpcPowerEntry	1.3.6.1.4.1.2636.3.58.1.2.5.1
+O	jnxPsuFpcPowerPriority	1.3.6.1.4.1.2636.3.58.1.2.5.1.1
+O	jnxPsuFpcPowerTable	1.3.6.1.4.1.2636.3.58.1.2.5
+O	jnxPsuHumidityValue	1.3.6.1.4.1.2636.3.58.1.2.3.1.2
+O	jnxPsuMIB	1.3.6.1.4.1.2636.3.58.1
+O	jnxPsuMaxPower	1.3.6.1.4.1.2636.3.58.1.2.2.1.2
+O	jnxPsuMode	1.3.6.1.4.1.2636.3.58.1.2.2.1.3
+O	jnxPsuModeDefinition	JUNIPER-POWER-SUPPLY-UNIT-MIB::jnxPsuMode
+O	jnxPsuNotifications	1.3.6.1.4.1.2636.3.58.1.1
+O	jnxPsuObjects	1.3.6.1.4.1.2636.3.58.1.2
+O	jnxPsuOutletAvgPower	1.3.6.1.4.1.2636.3.58.1.2.4.1.3
+O	jnxPsuOutletCount	1.3.6.1.4.1.2636.3.58.1.2.2.1.4
+O	jnxPsuOutletCurrent	1.3.6.1.4.1.2636.3.58.1.2.4.1.5
+O	jnxPsuOutletDescription	1.3.6.1.4.1.2636.3.58.1.2.4.1.2
+O	jnxPsuOutletEntry	1.3.6.1.4.1.2636.3.58.1.2.4.1
+O	jnxPsuOutletMaxPower	1.3.6.1.4.1.2636.3.58.1.2.4.1.4
+O	jnxPsuOutletName	1.3.6.1.4.1.2636.3.58.1.2.4.1.1
+O	jnxPsuOutletPowerConsumed	1.3.6.1.4.1.2636.3.58.1.2.4.1.11
+O	jnxPsuOutletPowerFactorValue	1.3.6.1.4.1.2636.3.58.1.2.4.1.10
+O	jnxPsuOutletStatus	1.3.6.1.4.1.2636.3.58.1.2.4.1.8
+O	jnxPsuOutletStatusDefinition	JUNIPER-POWER-SUPPLY-UNIT-MIB::jnxPsuOutletStatus
+O	jnxPsuOutletTable	1.3.6.1.4.1.2636.3.58.1.2.4
+O	jnxPsuOutletVoltage	1.3.6.1.4.1.2636.3.58.1.2.4.1.9
+O	jnxPsuRedundancy	1.3.6.1.4.1.2636.3.58.1.2.1.4
+O	jnxPsuRedundancyDefinition	JUNIPER-POWER-SUPPLY-UNIT-MIB::jnxPsuRedundancy
+O	jnxPsuRedundantPowerAvailable	1.3.6.1.4.1.2636.3.58.1.2.1.7
+O	jnxPsuScalars	1.3.6.1.4.1.2636.3.58.1.2.1
+O	jnxPsuTable	1.3.6.1.4.1.2636.3.58.1.2.2
+O	jnxPsuTemperatureInflow	1.3.6.1.4.1.2636.3.58.1.2.1.10
+O	jnxPsuTemperatureInflowSamples	1.3.6.1.4.1.2636.3.58.1.2.1.12
+O	jnxPsuTemperatureOutflow	1.3.6.1.4.1.2636.3.58.1.2.1.11
+O	jnxPsuTemperatureOutflowSamples	1.3.6.1.4.1.2636.3.58.1.2.1.13
+O	jnxPsuThermalValue	1.3.6.1.4.1.2636.3.58.1.2.3.1.1
+O	jnxPsuTotalPowerAvailable	1.3.6.1.4.1.2636.3.58.1.2.1.8
+X
+D	jnxPsuMode
+d	1	single
+d	3	three
+D	jnxPsuOutletStatus
+d	0	off
+d	1	on
+D	jnxPsuRedundancy
+d	1	nPlusNRedundancy
+d	2	nPlusOneRedundancy
+d	3	none

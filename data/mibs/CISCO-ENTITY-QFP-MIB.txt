@@ -1,0 +1,114 @@
+M	CISCO-ENTITY-QFP-MIB
+I	1.3.6.1.4.1.9.9.715
+K
+O	ceqfpFiveMinutesUtilAlgo	1.3.6.1.4.1.9.9.715.1.1.4
+O	ceqfpFiveMinutesUtilAlgoDefinition	CISCO-ENTITY-QFP-MIB::ceqfpFiveMinutesUtilAlgo
+O	ceqfpFiveSecondUtilAlgo	1.3.6.1.4.1.9.9.715.1.1.2
+O	ceqfpFiveSecondUtilAlgoDefinition	CISCO-ENTITY-QFP-MIB::ceqfpFiveSecondUtilAlgo
+O	ceqfpMemoryHCResFree	1.3.6.1.4.1.9.9.715.1.1.7.1.13
+O	ceqfpMemoryHCResInUse	1.3.6.1.4.1.9.9.715.1.1.7.1.11
+O	ceqfpMemoryHCResLowFreeWatermark	1.3.6.1.4.1.9.9.715.1.1.7.1.15
+O	ceqfpMemoryHCResTotal	1.3.6.1.4.1.9.9.715.1.1.7.1.9
+O	ceqfpMemoryResCurrentFallingThresh	1.3.6.1.4.1.9.9.715.1.2.3
+O	ceqfpMemoryResCurrentRisingThresh	1.3.6.1.4.1.9.9.715.1.2.2
+O	ceqfpMemoryResFallingThreshold	1.3.6.1.4.1.9.9.715.1.1.7.1.7
+O	ceqfpMemoryResFree	1.3.6.1.4.1.9.9.715.1.1.7.1.4
+O	ceqfpMemoryResFreeOvrflw	1.3.6.1.4.1.9.9.715.1.1.7.1.12
+O	ceqfpMemoryResInUse	1.3.6.1.4.1.9.9.715.1.1.7.1.3
+O	ceqfpMemoryResInUseOvrflw	1.3.6.1.4.1.9.9.715.1.1.7.1.10
+O	ceqfpMemoryResLowFreeWatermark	1.3.6.1.4.1.9.9.715.1.1.7.1.5
+O	ceqfpMemoryResLowFreeWatermarkOvrflw	1.3.6.1.4.1.9.9.715.1.1.7.1.14
+O	ceqfpMemoryResRisingThreshold	1.3.6.1.4.1.9.9.715.1.1.7.1.6
+O	ceqfpMemoryResThreshNotifEnabled	1.3.6.1.4.1.9.9.715.1.2.1
+O	ceqfpMemoryResThreshNotifEnabledDefinition	SNMPv2-TC::TruthValue
+O	ceqfpMemoryResTotal	1.3.6.1.4.1.9.9.715.1.1.7.1.2
+O	ceqfpMemoryResTotalOvrflw	1.3.6.1.4.1.9.9.715.1.1.7.1.8
+O	ceqfpMemoryResType	1.3.6.1.4.1.9.9.715.1.1.7.1.1
+O	ceqfpMemoryResTypeDefinition	CISCO-ENTITY-QFP-MIB::CiscoQfpMemoryResource
+O	ceqfpMemoryResourceEntry	1.3.6.1.4.1.9.9.715.1.1.7.1
+O	ceqfpMemoryResourceTable	1.3.6.1.4.1.9.9.715.1.1.7
+O	ceqfpNumberSystemLoads	1.3.6.1.4.1.9.9.715.1.1.1.1.3
+O	ceqfpOneMinuteUtilAlgo	1.3.6.1.4.1.9.9.715.1.1.3
+O	ceqfpOneMinuteUtilAlgoDefinition	CISCO-ENTITY-QFP-MIB::ceqfpOneMinuteUtilAlgo
+O	ceqfpSixtyMinutesUtilAlgo	1.3.6.1.4.1.9.9.715.1.1.5
+O	ceqfpSixtyMinutesUtilAlgoDefinition	CISCO-ENTITY-QFP-MIB::ceqfpSixtyMinutesUtilAlgo
+O	ceqfpSystemEntry	1.3.6.1.4.1.9.9.715.1.1.1.1
+O	ceqfpSystemLastLoadTime	1.3.6.1.4.1.9.9.715.1.1.1.1.4
+O	ceqfpSystemState	1.3.6.1.4.1.9.9.715.1.1.1.1.2
+O	ceqfpSystemStateDefinition	CISCO-ENTITY-QFP-MIB::ceqfpSystemState
+O	ceqfpSystemTable	1.3.6.1.4.1.9.9.715.1.1.1
+O	ceqfpSystemTrafficDirection	1.3.6.1.4.1.9.9.715.1.1.1.1.1
+O	ceqfpSystemTrafficDirectionDefinition	CISCO-ENTITY-QFP-MIB::ceqfpSystemTrafficDirection
+O	ceqfpThroughputAvgRate	1.3.6.1.4.1.9.9.715.1.1.8.1.5
+O	ceqfpThroughputEntry	1.3.6.1.4.1.9.9.715.1.1.8.1
+O	ceqfpThroughputInterval	1.3.6.1.4.1.9.9.715.1.1.8.1.3
+O	ceqfpThroughputLevel	1.3.6.1.4.1.9.9.715.1.1.8.1.2
+O	ceqfpThroughputLevelDefinition	CISCO-ENTITY-QFP-MIB::ceqfpThroughputLevel
+O	ceqfpThroughputLicensedBW	1.3.6.1.4.1.9.9.715.1.1.8.1.1
+O	ceqfpThroughputNotifEnabled	1.3.6.1.4.1.9.9.715.1.2.4
+O	ceqfpThroughputNotifEnabledDefinition	SNMPv2-TC::TruthValue
+O	ceqfpThroughputTable	1.3.6.1.4.1.9.9.715.1.1.8
+O	ceqfpThroughputThreshold	1.3.6.1.4.1.9.9.715.1.1.8.1.4
+O	ceqfpUtilInputNonPriorityBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.5
+O	ceqfpUtilInputNonPriorityPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.4
+O	ceqfpUtilInputPriorityBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.3
+O	ceqfpUtilInputPriorityPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.2
+O	ceqfpUtilInputTotalBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.7
+O	ceqfpUtilInputTotalPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.6
+O	ceqfpUtilOutputNonPriorityBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.11
+O	ceqfpUtilOutputNonPriorityPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.10
+O	ceqfpUtilOutputPriorityBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.9
+O	ceqfpUtilOutputPriorityPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.8
+O	ceqfpUtilOutputTotalBitRate	1.3.6.1.4.1.9.9.715.1.1.6.1.13
+O	ceqfpUtilOutputTotalPktRate	1.3.6.1.4.1.9.9.715.1.1.6.1.12
+O	ceqfpUtilProcessingLoad	1.3.6.1.4.1.9.9.715.1.1.6.1.14
+O	ceqfpUtilTimeInterval	1.3.6.1.4.1.9.9.715.1.1.6.1.1
+O	ceqfpUtilTimeIntervalDefinition	CISCO-ENTITY-QFP-MIB::CiscoQfpTimeInterval
+O	ceqfpUtilizationEntry	1.3.6.1.4.1.9.9.715.1.1.6.1
+O	ceqfpUtilizationTable	1.3.6.1.4.1.9.9.715.1.1.6
+O	ciscoEntityQfp	1.3.6.1.4.1.9.9.715.1.1
+O	ciscoEntityQfpMIB	1.3.6.1.4.1.9.9.715
+O	ciscoEntityQfpMIBCompliances	1.3.6.1.4.1.9.9.715.2.1
+O	ciscoEntityQfpMIBConform	1.3.6.1.4.1.9.9.715.2
+O	ciscoEntityQfpMIBGroups	1.3.6.1.4.1.9.9.715.2.2
+O	ciscoEntityQfpMIBNotifs	1.3.6.1.4.1.9.9.715.0
+O	ciscoEntityQfpMIBObjects	1.3.6.1.4.1.9.9.715.1
+O	ciscoEntityQfpNotif	1.3.6.1.4.1.9.9.715.1.2
+X
+D	CiscoQfpMemoryResource
+d	0	scheise
+d	1	dram
+D	CiscoQfpTimeInterval
+d	1	fiveSeconds
+d	2	oneMinute
+d	3	fiveMinutes
+d	4	sixtyMinutes
+D	ceqfpFiveMinutesUtilAlgo
+d	1	unknown
+d	2	fiveSecSMA
+D	ceqfpFiveSecondUtilAlgo
+d	1	unknown
+d	2	fiveSecSample
+D	ceqfpOneMinuteUtilAlgo
+d	1	unknown
+d	2	fiveSecSMA
+D	ceqfpSixtyMinutesUtilAlgo
+d	1	unknown
+d	2	fiveSecSMA
+D	ceqfpSystemState
+d	1	unknown
+d	2	reset
+d	3	init
+d	4	active
+d	5	activeSolo
+d	6	standby
+d	7	hotStandby
+D	ceqfpSystemTrafficDirection
+d	1	none
+d	2	ingress
+d	3	egress
+d	4	both
+D	ceqfpThroughputLevel
+d	1	normal
+d	2	warning
+d	3	exceed

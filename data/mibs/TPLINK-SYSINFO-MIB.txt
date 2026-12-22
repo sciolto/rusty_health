@@ -1,0 +1,20 @@
+M	TPLINK-SYSINFO-MIB
+I	1.3.6.1.4.1.11863.6.1
+K
+O	tpSysInfoContact	1.3.6.1.4.1.11863.6.1.1.4
+O	tpSysInfoDescription	1.3.6.1.4.1.11863.6.1.1.1
+O	tpSysInfoHostName	1.3.6.1.4.1.11863.6.1.1.2
+O	tpSysInfoHwVersion	1.3.6.1.4.1.11863.6.1.1.5
+O	tpSysInfoLocation	1.3.6.1.4.1.11863.6.1.1.3
+O	tpSysInfoMacAddr	1.3.6.1.4.1.11863.6.1.1.7
+O	tpSysInfoPortEntry	1.3.6.1.4.1.11863.6.1.1.11.1
+O	tpSysInfoPortRxUtilization	1.3.6.1.4.1.11863.6.1.1.11.1.1
+O	tpSysInfoPortTable	1.3.6.1.4.1.11863.6.1.1.11
+O	tpSysInfoPortTxUtilization	1.3.6.1.4.1.11863.6.1.1.11.1.2
+O	tpSysInfoSerialNum	1.3.6.1.4.1.11863.6.1.1.8
+O	tpSysInfoSwVersion	1.3.6.1.4.1.11863.6.1.1.6
+O	tpSysInfoUpTime	1.3.6.1.4.1.11863.6.1.1.9
+O	tplinkSysInfoMIB	1.3.6.1.4.1.11863.6.1
+O	tplinkSysInfoMIBObjects	1.3.6.1.4.1.11863.6.1.1
+O	tplinkSysInfoNotifications	1.3.6.1.4.1.11863.6.1.2
+X

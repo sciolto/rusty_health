@@ -1,0 +1,13 @@
+M	INET-ADDRESS-MIB
+K
+O	inetAddressMIB	1.3.6.1.2.1.76
+X
+C	InetAddress
+C	InetAddressMaker
+D	InetAddressType
+d	0	unknown
+d	1	ipv4
+d	16	dns
+d	2	ipv6
+d	3	ipv4z
+d	4	ipv6z

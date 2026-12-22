@@ -1,0 +1,59 @@
+M	RAPID-CITY-MIB
+I	1.3.6.1.4.1.2272
+K
+O	rc2kChassisAmbientLowerTemperature	1.3.6.1.4.1.2272.1.100.1.3.0
+O	rc2kChassisAmbientUpperTemperature	1.3.6.1.4.1.2272.1.100.1.4.0
+O	rc2kChassisPortOperStatus	1.3.6.1.4.1.2272.1.100.1.1.0
+O	rc2kChassisTemperature	1.3.6.1.4.1.2272.1.100.1.2.0
+O	rcChasFan	1.3.6.1.4.1.2272.1.4.7
+O	rcChasFanAmbientTemperature	1.3.6.1.4.1.2272.1.4.7.1.1.3
+O	rcChasFanEntry	1.3.6.1.4.1.2272.1.4.7.1.1
+O	rcChasFanId	1.3.6.1.4.1.2272.1.4.7.1.1.1
+O	rcChasFanOperStatus	1.3.6.1.4.1.2272.1.4.7.1.1.2
+H	rcChasFanOperStatusDefinition
+h	1	unknown
+h	2	up
+h	3	down
+O	rcChasFanTable	1.3.6.1.4.1.2272.1.4.7.1
+O	rcChasHardwareRevision	1.3.6.1.4.1.2272.1.4.3
+O	rcChasNumPorts	1.3.6.1.4.1.2272.1.4.5
+O	rcChasNumSlots	1.3.6.1.4.1.2272.1.4.4
+O	rcChasPowerSupply	1.3.6.1.4.1.2272.1.4.8
+O	rcChasPowerSupplyDetailDescription	1.3.6.1.4.1.2272.1.4.8.2.1.6
+O	rcChasPowerSupplyDetailEntry	1.3.6.1.4.1.2272.1.4.8.2.1
+O	rcChasPowerSupplyDetailHardwareRevision	1.3.6.1.4.1.2272.1.4.8.2.1.4
+O	rcChasPowerSupplyDetailId	1.3.6.1.4.1.2272.1.4.8.2.1.1
+O	rcChasPowerSupplyDetailPartNumber	1.3.6.1.4.1.2272.1.4.8.2.1.5
+O	rcChasPowerSupplyDetailSerialNumber	1.3.6.1.4.1.2272.1.4.8.2.1.3
+O	rcChasPowerSupplyDetailTable	1.3.6.1.4.1.2272.1.4.8.2
+O	rcChasPowerSupplyDetailType	1.3.6.1.4.1.2272.1.4.8.2.1.2
+H	rcChasPowerSupplyDetailTypeDefinition
+h	0	unknown
+h	1	ac
+h	2	dc
+O	rcChasPowerSupplyEntry	1.3.6.1.4.1.2272.1.4.8.1.1
+O	rcChasPowerSupplyId	1.3.6.1.4.1.2272.1.4.8.1.1.1
+O	rcChasPowerSupplyOperStatus	1.3.6.1.4.1.2272.1.4.8.1.1.2
+H	rcChasPowerSupplyOperStatusDefinition
+h	1	unknown
+h	2	empty
+h	3	up
+h	4	down
+O	rcChasPowerSupplyTable	1.3.6.1.4.1.2272.1.4.8.1
+O	rcChasSerialNumber	1.3.6.1.4.1.2272.1.4.2
+O	rcChasTestResult	1.3.6.1.4.1.2272.1.4.6
+H	rcChasTestResultDefinition
+h	1	other
+h	10	loopback
+h	2	ok
+h	3	crceeprom
+h	4	timer
+h	5	procdram
+h	6	led
+h	7	formaccpuaccess
+h	8	asiccpuaccess
+h	9	memory
+O	rcSysCpuUtil	1.3.6.1.4.1.2272.1.1.20
+O	rcSysDramFree	1.3.6.1.4.1.2272.1.1.48
+O	rcSysDramSize	1.3.6.1.4.1.2272.1.1.46
+O	rcSysDramUsed	1.3.6.1.4.1.2272.1.1.47

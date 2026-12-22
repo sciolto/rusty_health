@@ -1,0 +1,14 @@
+M	MIB-2-MIB
+K
+O	sysDescr	1.3.6.1.2.1.1.1
+O	sysName	1.3.6.1.2.1.1.5
+O	sysORDescr	1.3.6.1.2.1.1.9.1.3
+O	sysOREntry	1.3.6.1.2.1.1.9.1
+O	sysORID	1.3.6.1.2.1.1.9.1.2
+O	sysORIndex	1.3.6.1.2.1.1.9.1.1
+O	sysORTable	1.3.6.1.2.1.1.9
+O	sysORUpTime	1.3.6.1.2.1.1.9.1.4
+O	sysObjectID	1.3.6.1.2.1.1.2
+O	sysUpTime	1.3.6.1.2.1.1.3
+X
+C	DateAndTime

@@ -1,0 +1,108 @@
+M	FORTINET-FORTIMAIL-MIB
+I	1.3.6.1.4.1.12356.105
+K
+O	fmlHAEffectiveMode	1.3.6.1.4.1.12356.105.1.200.2
+O	fmlHAEffectiveModeDefinition	FORTINET-FORTIMAIL-MIB::FmlHAModeVal
+O	fmlHAEventId	1.3.6.1.4.1.12356.105.1.14
+O	fmlHAEventIdDefinition	FORTINET-FORTIMAIL-MIB::FmlHAEventIdVal
+O	fmlHAEventReason	1.3.6.1.4.1.12356.105.1.16
+O	fmlHAMode	1.3.6.1.4.1.12356.105.1.200.1
+O	fmlHAModeDefinition	FORTINET-FORTIMAIL-MIB::FmlHAModeVal
+O	fmlHAUnitIp	1.3.6.1.4.1.12356.105.1.15
+O	fmlHwSensorCount	1.3.6.1.4.1.12356.105.1.110.1
+O	fmlHwSensorEntAlarmStatus	1.3.6.1.4.1.12356.105.1.110.2.1.4
+O	fmlHwSensorEntAlarmStatusDefinition	FORTINET-FORTIMAIL-MIB::fmlHwSensorEntAlarmStatus
+O	fmlHwSensorEntIndex	1.3.6.1.4.1.12356.105.1.110.2.1.1
+O	fmlHwSensorEntName	1.3.6.1.4.1.12356.105.1.110.2.1.2
+O	fmlHwSensorEntValue	1.3.6.1.4.1.12356.105.1.110.2.1.3
+O	fmlHwSensorEntry	1.3.6.1.4.1.12356.105.1.110.2.1
+O	fmlHwSensorTable	1.3.6.1.4.1.12356.105.1.110.2
+O	fmlHwSensors	1.3.6.1.4.1.12356.105.1.110
+O	fmlIp	1.3.6.1.4.1.12356.105.1.102
+O	fmlIpSessEntry	1.3.6.1.4.1.12356.105.1.102.2.1
+O	fmlIpSessExp	1.3.6.1.4.1.12356.105.1.102.2.1.9
+O	fmlIpSessFromAddr	1.3.6.1.4.1.12356.105.1.102.2.1.3
+O	fmlIpSessFromPort	1.3.6.1.4.1.12356.105.1.102.2.1.5
+O	fmlIpSessIndex	1.3.6.1.4.1.12356.105.1.102.2.1.1
+O	fmlIpSessProto	1.3.6.1.4.1.12356.105.1.102.2.1.2
+O	fmlIpSessProtoDefinition	FORTINET-CORE-MIB::FnSessionProto
+O	fmlIpSessTable	1.3.6.1.4.1.12356.105.1.102.2
+O	fmlIpSessToAddr	1.3.6.1.4.1.12356.105.1.102.2.1.6
+O	fmlIpSessToPort	1.3.6.1.4.1.12356.105.1.102.2.1.8
+O	fmlIpv6SessFromAddr	1.3.6.1.4.1.12356.105.1.102.2.1.4
+O	fmlIpv6SessToAddr	1.3.6.1.4.1.12356.105.1.102.2.1.7
+O	fmlMIBConformance	1.3.6.1.4.1.12356.105.600
+O	fmlMailOptions	1.3.6.1.4.1.12356.105.1.103
+O	fmlMailOptionsDeferQueue	1.3.6.1.4.1.12356.105.1.103.1
+O	fmlMailQueueEntry	1.3.6.1.4.1.12356.105.1.103.2.1
+O	fmlMailQueueIndex	1.3.6.1.4.1.12356.105.1.103.2.1.1
+O	fmlMailQueueMailCount	1.3.6.1.4.1.12356.105.1.103.2.1.3
+O	fmlMailQueueMailSize	1.3.6.1.4.1.12356.105.1.103.2.1.4
+O	fmlMailQueueName	1.3.6.1.4.1.12356.105.1.103.2.1.2
+O	fmlMailQueueStatistics	1.3.6.1.4.1.12356.105.1.103.2
+O	fmlRAIDCode	1.3.6.1.4.1.12356.105.1.12
+O	fmlRAIDCodeDefinition	FORTINET-FORTIMAIL-MIB::FmlRAIDCodeVal
+O	fmlRAIDDevName	1.3.6.1.4.1.12356.105.1.13
+O	fmlRemoteStorageStatus	1.3.6.1.4.1.12356.105.1.31
+O	fmlRemoteStorageStatusDefinition	FORTINET-FORTIMAIL-MIB::fmlRemoteStorageStatus
+O	fmlSysCpuUsage	1.3.6.1.4.1.12356.105.1.6
+O	fmlSysEventCode	1.3.6.1.4.1.12356.105.1.11
+O	fmlSysEventCodeDefinition	FORTINET-FORTIMAIL-MIB::FmlSysEventCodeVal
+O	fmlSysHA	1.3.6.1.4.1.12356.105.1.200
+O	fmlSysLoad	1.3.6.1.4.1.12356.105.1.30
+O	fmlSysLogDiskUsage	1.3.6.1.4.1.12356.105.1.8
+O	fmlSysMailDiskUsage	1.3.6.1.4.1.12356.105.1.9
+O	fmlSysMemUsage	1.3.6.1.4.1.12356.105.1.7
+O	fmlSysModel	1.3.6.1.4.1.12356.105.1.1
+O	fmlSysOpMode	1.3.6.1.4.1.12356.105.1.5
+O	fmlSysOpModeDefinition	FORTINET-FORTIMAIL-MIB::FmlOpMode
+O	fmlSysOptAuthTimeout	1.3.6.1.4.1.12356.105.1.101.2
+O	fmlSysOptIdleTimeout	1.3.6.1.4.1.12356.105.1.101.1
+O	fmlSysOptions	1.3.6.1.4.1.12356.105.1.101
+O	fmlSysSerial	1.3.6.1.4.1.12356.105.1.2
+O	fmlSysSesCount	1.3.6.1.4.1.12356.105.1.10
+O	fmlSysVersion	1.3.6.1.4.1.12356.105.1.3
+O	fmlSysVersionAv	1.3.6.1.4.1.12356.105.1.4
+O	fmlSystem	1.3.6.1.4.1.12356.105.1
+O	fmlTraps	1.3.6.1.4.1.12356.105.0
+O	fnFortiMailMib	1.3.6.1.4.1.12356.105
+X
+D	FmlHAEventIdVal
+d	1	masterUnitSwitch
+d	2	slaveUnitSwitch
+d	3	unitShutdown
+D	FmlHAModeVal
+d	0	off
+d	1	master
+d	2	slave
+d	3	configMaster
+d	4	configSlave
+D	FmlOpMode
+d	1	gateway
+d	2	transparent
+d	3	server
+D	FmlRAIDCodeVal
+d	1	degradedArray
+d	2	sparesMissing
+d	3	rebuildStarted
+d	4	rebuildFinished
+d	5	fail
+d	6	failSpare
+d	7	spareActive
+D	FmlSysEventCodeVal
+d	1	systemHalt
+d	10	avDBUpdateFailure
+d	2	systemReboot
+d	3	systemReload
+d	4	systemUpgrade
+d	5	guiUpgrade
+d	6	logdiskFormat
+d	7	maildiskFormat
+d	8	avDBUpdateSuccess
+d	9	avDBUpdateNetworkError
+D	fmlHwSensorEntAlarmStatus
+d	0	false
+d	1	true
+D	fmlRemoteStorageStatus
+d	0	false
+d	1	true

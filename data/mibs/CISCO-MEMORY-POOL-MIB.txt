@@ -1,0 +1,17 @@
+M	CISCO-MEMORY-POOL-MIB
+K
+O	ciscoMemoryPoolAlternate	1.3.6.1.4.1.9.9.48.1.1.1.3
+O	ciscoMemoryPoolEntry	1.3.6.1.4.1.9.9.48.1.1.1
+O	ciscoMemoryPoolFree	1.3.6.1.4.1.9.9.48.1.1.1.6
+O	ciscoMemoryPoolLargestFree	1.3.6.1.4.1.9.9.48.1.1.1.7
+O	ciscoMemoryPoolName	1.3.6.1.4.1.9.9.48.1.1.1.2
+O	ciscoMemoryPoolTable	1.3.6.1.4.1.9.9.48.1.1
+O	ciscoMemoryPoolType	1.3.6.1.4.1.9.9.48.1.1.1.1
+H	ciscoMemoryPoolTypeDefinition
+h	1	processor memory
+h	2	i/o memory
+h	3	pci memory
+h	4	fast memory
+h	5	multibus memory
+O	ciscoMemoryPoolUsed	1.3.6.1.4.1.9.9.48.1.1.1.5
+O	ciscoMemoryPoolValid	1.3.6.1.4.1.9.9.48.1.1.1.4

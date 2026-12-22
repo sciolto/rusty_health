@@ -1,0 +1,90 @@
+M	CISCO-SYSTEM-EXT-MIB
+I	1.3.6.1.4.1.9.9.305
+K
+O	ciscoHaGroup	1.3.6.1.4.1.9.9.305.1.3
+O	ciscoSwFailureGroup	1.3.6.1.4.1.9.9.305.1.4
+O	ciscoSwFailureNotifControl	1.3.6.1.4.1.9.9.305.1.5
+O	ciscoSwFailureNotifEnable	1.3.6.1.4.1.9.9.305.1.5.1
+O	ciscoSwFailureNotifEnableDefinition	SNMPv2-TC::TruthValue
+O	ciscoSysErrorGroup	1.3.6.1.4.1.9.9.305.1.2
+O	ciscoSysInfoGroup	1.3.6.1.4.1.9.9.305.1.1
+O	ciscoSystemExtMIB	1.3.6.1.4.1.9.9.305
+O	ciscoSystemExtMIBCompliances	1.3.6.1.4.1.9.9.305.2.1
+O	ciscoSystemExtMIBConformance	1.3.6.1.4.1.9.9.305.2
+O	ciscoSystemExtMIBGroups	1.3.6.1.4.1.9.9.305.2.2
+O	ciscoSystemExtMIBNotifsPrefix	1.3.6.1.4.1.9.9.305.0
+O	ciscoSystemExtMIBObjects	1.3.6.1.4.1.9.9.305.1
+O	cseFailNotification	1.3.6.1.4.1.9.9.305.1.4.3
+O	cseFailNotificationPrefix	1.3.6.1.4.1.9.9.305.1.4.3.0
+O	cseHaNotification	1.3.6.1.4.1.9.9.305.1.3.5
+O	cseHaNotificationPrefix	1.3.6.1.4.1.9.9.305.1.3.5.0
+O	cseHaRestartReason	1.3.6.1.4.1.9.9.305.1.3.2
+O	cseHaRestartReasonDefinition	CISCO-SYSTEM-EXT-MIB::CseHaRestartReason
+O	cseHaRestartService	1.3.6.1.4.1.9.9.305.1.3.4
+O	cseHaRestartStateless	1.3.6.1.4.1.9.9.305.1.3.3
+O	cseHaRestartStatelessDefinition	SNMPv2-TC::TruthValue
+O	cseHaShutDownReason	1.3.6.1.4.1.9.9.305.1.3.6
+O	cseSnmpErrorAddress	1.3.6.1.4.1.9.9.305.1.2.1.1.2
+O	cseSnmpErrorAddressType	1.3.6.1.4.1.9.9.305.1.2.1.1.1
+O	cseSnmpErrorAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	cseSnmpErrorCode	1.3.6.1.4.1.9.9.305.1.2.1.1.4
+O	cseSnmpErrorDescription	1.3.6.1.4.1.9.9.305.1.2.1.1.5
+O	cseSnmpErrorEntry	1.3.6.1.4.1.9.9.305.1.2.1.1
+O	cseSnmpErrorRequestId	1.3.6.1.4.1.9.9.305.1.2.1.1.3
+O	cseSnmpErrorTable	1.3.6.1.4.1.9.9.305.1.2.1
+O	cseSwCorePath	1.3.6.1.4.1.9.9.305.1.4.1
+O	cseSwCoresEntry	1.3.6.1.4.1.9.9.305.1.4.2.1
+O	cseSwCoresFileName	1.3.6.1.4.1.9.9.305.1.4.2.1.7
+O	cseSwCoresInstance	1.3.6.1.4.1.9.9.305.1.4.2.1.3
+O	cseSwCoresModule	1.3.6.1.4.1.9.9.305.1.4.2.1.1
+O	cseSwCoresPID	1.3.6.1.4.1.9.9.305.1.4.2.1.4
+O	cseSwCoresProcName	1.3.6.1.4.1.9.9.305.1.4.2.1.2
+O	cseSwCoresSlotNum	1.3.6.1.4.1.9.9.305.1.4.2.1.6
+O	cseSwCoresTable	1.3.6.1.4.1.9.9.305.1.4.2
+O	cseSwCoresTimeCreated	1.3.6.1.4.1.9.9.305.1.4.2.1.5
+O	cseSysAutoSync	1.3.6.1.4.1.9.9.305.1.1.4
+O	cseSysAutoSyncDefinition	CISCO-SYSTEM-EXT-MIB::cseSysAutoSync
+O	cseSysAutoSyncState	1.3.6.1.4.1.9.9.305.1.1.5
+O	cseSysAutoSyncStateDefinition	CISCO-SYSTEM-EXT-MIB::cseSysAutoSyncState
+O	cseSysCPUUtilization	1.3.6.1.4.1.9.9.305.1.1.1
+O	cseSysConfLastChange	1.3.6.1.4.1.9.9.305.1.1.3
+O	cseSysConsolePortStatus	1.3.6.1.4.1.9.9.305.1.1.7
+O	cseSysConsolePortStatusDefinition	CISCO-SYSTEM-EXT-MIB::cseSysConsolePortStatus
+O	cseSysFIPSModeActivation	1.3.6.1.4.1.9.9.305.1.1.9
+O	cseSysFIPSModeActivationDefinition	SNMPv2-TC::TruthValue
+O	cseSysMemoryUtilization	1.3.6.1.4.1.9.9.305.1.1.2
+O	cseSysTelnetServiceActivation	1.3.6.1.4.1.9.9.305.1.1.8
+O	cseSysTelnetServiceActivationDefinition	SNMPv2-TC::TruthValue
+O	cseSysUpTime	1.3.6.1.4.1.9.9.305.1.1.10
+O	cseWriteErase	1.3.6.1.4.1.9.9.305.1.1.6
+O	cseWriteEraseDefinition	CISCO-SYSTEM-EXT-MIB::cseWriteErase
+X
+D	CseHaRestartReason
+d	1	unknown
+d	10	heartbeatFailure
+d	11	userTerminate
+d	12	gracefulExit
+d	13	noCallHomeFailure
+d	14	serviceTimeout
+d	2	ungracefulExit
+d	3	otherSignal
+d	4	sigterm
+d	5	softwareUpgrade
+d	6	configUpdate
+d	7	configRemove
+d	8	shutdown
+d	9	aborted
+D	cseSysAutoSync
+d	1	sync
+d	2	noSync
+D	cseSysAutoSyncState
+d	1	inProgress
+d	2	succeeded
+d	3	failed
+d	4	notStarted
+D	cseSysConsolePortStatus
+d	1	connected
+d	2	notConnected
+D	cseWriteErase
+d	1	noOp
+d	2	eraseAll

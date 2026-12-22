@@ -1,0 +1,32 @@
+M	CISCO-HSRP-MIB
+R	SNMPv2-TC-v1-MIB
+K
+O	cHsrpGrpActiveRouter	1.3.6.1.4.1.9.9.106.1.2.1.1.13
+O	cHsrpGrpAuth	1.3.6.1.4.1.9.9.106.1.2.1.1.2
+O	cHsrpGrpConfiguredHelloTime	1.3.6.1.4.1.9.9.106.1.2.1.1.7
+O	cHsrpGrpConfiguredHoldTime	1.3.6.1.4.1.9.9.106.1.2.1.1.8
+O	cHsrpGrpEntry	1.3.6.1.4.1.9.9.106.1.2.1.1
+O	cHsrpGrpEntryRowStatus	1.3.6.1.4.1.9.9.106.1.2.1.1.17
+O	cHsrpGrpEntryRowStatusDefinition	SNMPv2-TC-v1-MIB::RowStatus
+O	cHsrpGrpLearnedHelloTime	1.3.6.1.4.1.9.9.106.1.2.1.1.9
+O	cHsrpGrpLearnedHoldTime	1.3.6.1.4.1.9.9.106.1.2.1.1.10
+O	cHsrpGrpNumber	1.3.6.1.4.1.9.9.106.1.2.1.1.1
+O	cHsrpGrpPreempt	1.3.6.1.4.1.9.9.106.1.2.1.1.4
+O	cHsrpGrpPreemptDelay	1.3.6.1.4.1.9.9.106.1.2.1.1.5
+O	cHsrpGrpPriority	1.3.6.1.4.1.9.9.106.1.2.1.1.3
+O	cHsrpGrpStandbyRouter	1.3.6.1.4.1.9.9.106.1.2.1.1.14
+O	cHsrpGrpStandbyState	1.3.6.1.4.1.9.9.106.1.2.1.1.15
+O	cHsrpGrpStandbyStateDefinition	CISCO-HSRP-MIB::HsrpState
+O	cHsrpGrpTable	1.3.6.1.4.1.9.9.106.1.2.1
+O	cHsrpGrpUseConfigVirtualIpAddr	1.3.6.1.4.1.9.9.106.1.2.1.1.12
+O	cHsrpGrpUseConfiguredTimers	1.3.6.1.4.1.9.9.106.1.2.1.1.6
+O	cHsrpGrpVirtualIpAddr	1.3.6.1.4.1.9.9.106.1.2.1.1.11
+O	cHsrpGrpVirtualMacAddr	1.3.6.1.4.1.9.9.106.1.2.1.1.16
+X
+D	HsrpState
+d	1	initial
+d	2	learn
+d	3	listen
+d	4	speak
+d	5	standby
+d	6	active

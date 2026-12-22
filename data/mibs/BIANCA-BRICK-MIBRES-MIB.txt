@@ -1,0 +1,50 @@
+M	BIANCA-BRICK-MIBRES-MIB
+I	1.3.6.1.4.1.272.4.17.4
+K
+O	cpuDescr	1.3.6.1.4.1.272.4.17.4.1.1.2
+O	cpuEntry	1.3.6.1.4.1.272.4.17.4.1.1
+O	cpuLoadIdle	1.3.6.1.4.1.272.4.17.4.1.1.10
+O	cpuLoadIdle10s	1.3.6.1.4.1.272.4.17.4.1.1.14
+O	cpuLoadIdle60s	1.3.6.1.4.1.272.4.17.4.1.1.18
+O	cpuLoadStreams	1.3.6.1.4.1.272.4.17.4.1.1.9
+O	cpuLoadStreams10s	1.3.6.1.4.1.272.4.17.4.1.1.13
+O	cpuLoadStreams60s	1.3.6.1.4.1.272.4.17.4.1.1.17
+O	cpuLoadSystem	1.3.6.1.4.1.272.4.17.4.1.1.8
+O	cpuLoadSystem10s	1.3.6.1.4.1.272.4.17.4.1.1.12
+O	cpuLoadSystem60s	1.3.6.1.4.1.272.4.17.4.1.1.16
+O	cpuLoadUser	1.3.6.1.4.1.272.4.17.4.1.1.7
+O	cpuLoadUser10s	1.3.6.1.4.1.272.4.17.4.1.1.11
+O	cpuLoadUser60s	1.3.6.1.4.1.272.4.17.4.1.1.15
+O	cpuNumber	1.3.6.1.4.1.272.4.17.4.1.1.1
+O	cpuTable	1.3.6.1.4.1.272.4.17.4.1
+O	cpuTotalIdle	1.3.6.1.4.1.272.4.17.4.1.1.6
+O	cpuTotalStreams	1.3.6.1.4.1.272.4.17.4.1.1.5
+O	cpuTotalSystem	1.3.6.1.4.1.272.4.17.4.1.1.4
+O	cpuTotalUser	1.3.6.1.4.1.272.4.17.4.1.1.3
+O	dspCapabilities	1.3.6.1.4.1.272.4.17.4.3.1.4
+O	dspDescr	1.3.6.1.4.1.272.4.17.4.3.1.3
+O	dspEntry	1.3.6.1.4.1.272.4.17.4.3.1
+O	dspSlot	1.3.6.1.4.1.272.4.17.4.3.1.1
+O	dspTable	1.3.6.1.4.1.272.4.17.4.3
+O	dspTotalChannels	1.3.6.1.4.1.272.4.17.4.3.1.5
+O	dspUnit	1.3.6.1.4.1.272.4.17.4.3.1.2
+O	dspUsedChannels	1.3.6.1.4.1.272.4.17.4.3.1.6
+O	memoryBlockSize	1.3.6.1.4.1.272.4.17.4.2.1.3
+O	memoryDescr	1.3.6.1.4.1.272.4.17.4.2.1.2
+O	memoryDramUse	1.3.6.1.4.1.272.4.17.4.2.1.6
+O	memoryEntry	1.3.6.1.4.1.272.4.17.4.2.1
+O	memoryInuse	1.3.6.1.4.1.272.4.17.4.2.1.5
+O	memoryNAllocs	1.3.6.1.4.1.272.4.17.4.2.1.7
+O	memoryNFails	1.3.6.1.4.1.272.4.17.4.2.1.9
+O	memoryNFrees	1.3.6.1.4.1.272.4.17.4.2.1.8
+O	memoryTable	1.3.6.1.4.1.272.4.17.4.2
+O	memoryTotal	1.3.6.1.4.1.272.4.17.4.2.1.4
+O	memoryType	1.3.6.1.4.1.272.4.17.4.2.1.1
+O	memoryTypeDefinition	BIANCA-BRICK-MIBRES-MIB::memoryType
+O	resource	1.3.6.1.4.1.272.4.17.4.255
+O	resourceMIB	1.3.6.1.4.1.272.4.17.4.255
+X
+D	memoryType
+d	1	flash
+d	2	dram
+d	3	dpool

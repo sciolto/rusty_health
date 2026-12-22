@@ -1,0 +1,11 @@
+M	JUNIPER-HOSTRESOURCES-MIB
+I	1.3.6.1.4.1.2636.3.31
+K
+O	jnxHostResourcesMIB	1.3.6.1.4.1.2636.3.31
+O	jnxHrStorage	1.3.6.1.4.1.2636.3.31.1
+O	jnxHrStorageEntry	1.3.6.1.4.1.2636.3.31.1.1.1
+O	jnxHrStoragePercentUsed	1.3.6.1.4.1.2636.3.31.1.1.1.1
+O	jnxHrStorageTable	1.3.6.1.4.1.2636.3.31.1.1
+O	jnxHrSystem	1.3.6.1.4.1.2636.3.31.2
+O	jnxHrSystemOpenFiles	1.3.6.1.4.1.2636.3.31.2.1
+X

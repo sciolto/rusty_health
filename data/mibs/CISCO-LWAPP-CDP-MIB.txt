@@ -1,0 +1,62 @@
+M	CISCO-LWAPP-CDP-MIB
+I	1.3.6.1.4.1.9.9.623
+K
+O	ciscoLwappCdpMIB	1.3.6.1.4.1.9.9.623
+O	ciscoLwappCdpMIBCompliances	1.3.6.1.4.1.9.9.623.2.1
+O	ciscoLwappCdpMIBConform	1.3.6.1.4.1.9.9.623.2
+O	ciscoLwappCdpMIBGroups	1.3.6.1.4.1.9.9.623.2.2
+O	ciscoLwappCdpMIBNotifs	1.3.6.1.4.1.9.9.623.0
+O	ciscoLwappCdpMIBObjects	1.3.6.1.4.1.9.9.623.1
+O	clcCdpAdvtVersion	1.3.6.1.4.1.9.9.623.1.2.1
+O	clcCdpAdvtVersionDefinition	CISCO-LWAPP-TC-MIB::CLCdpAdvtVersionType
+O	clcCdpApCacheAdvtVersion	1.3.6.1.4.1.9.9.623.1.3.1.1.11
+O	clcCdpApCacheAdvtVersionDefinition	CISCO-LWAPP-TC-MIB::CLCdpAdvtVersionType
+O	clcCdpApCacheApAddress	1.3.6.1.4.1.9.9.623.1.3.1.1.4
+O	clcCdpApCacheApAddressType	1.3.6.1.4.1.9.9.623.1.3.1.1.3
+O	clcCdpApCacheApAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	clcCdpApCacheApName	1.3.6.1.4.1.9.9.623.1.3.1.1.2
+O	clcCdpApCacheCapabilities	1.3.6.1.4.1.9.9.623.1.3.1.1.13
+O	clcCdpApCacheConfig	1.3.6.1.4.1.9.9.623.1.4
+O	clcCdpApCacheDeviceIndex	1.3.6.1.4.1.9.9.623.1.3.1.1.1
+O	clcCdpApCacheDuplex	1.3.6.1.4.1.9.9.623.1.3.1.1.15
+O	clcCdpApCacheDuplexDefinition	CISCO-LWAPP-CDP-MIB::clcCdpApCacheDuplex
+O	clcCdpApCacheEntry	1.3.6.1.4.1.9.9.623.1.3.1.1
+O	clcCdpApCacheHoldtimeLeft	1.3.6.1.4.1.9.9.623.1.3.1.1.14
+O	clcCdpApCacheInterfaceSpeed	1.3.6.1.4.1.9.9.623.1.3.1.1.16
+O	clcCdpApCacheInterfaceSpeedDefinition	CISCO-LWAPP-CDP-MIB::clcCdpApCacheInterfaceSpeed
+O	clcCdpApCacheLocalInterface	1.3.6.1.4.1.9.9.623.1.3.1.1.5
+O	clcCdpApCacheNeighAddress	1.3.6.1.4.1.9.9.623.1.3.1.1.8
+O	clcCdpApCacheNeighAddressType	1.3.6.1.4.1.9.9.623.1.3.1.1.7
+O	clcCdpApCacheNeighAddressTypeDefinition	INET-ADDRESS-MIB::InetAddressType
+O	clcCdpApCacheNeighInterface	1.3.6.1.4.1.9.9.623.1.3.1.1.9
+O	clcCdpApCacheNeighName	1.3.6.1.4.1.9.9.623.1.3.1.1.6
+O	clcCdpApCacheNeighVersion	1.3.6.1.4.1.9.9.623.1.3.1.1.10
+O	clcCdpApCachePlatform	1.3.6.1.4.1.9.9.623.1.3.1.1.12
+O	clcCdpApCacheStatus	1.3.6.1.4.1.9.9.623.1.3
+O	clcCdpApCacheTable	1.3.6.1.4.1.9.9.623.1.3.1
+O	clcCdpApCdpEnable	1.3.6.1.4.1.9.9.623.1.4.1.1.1
+O	clcCdpApCdpEnableDefinition	SNMPv2-TC::TruthValue
+O	clcCdpApEntry	1.3.6.1.4.1.9.9.623.1.4.1.1
+O	clcCdpApTable	1.3.6.1.4.1.9.9.623.1.4.1
+O	clcCdpChecksumErrorPackets	1.3.6.1.4.1.9.9.623.1.1.3
+O	clcCdpGlobalConfig	1.3.6.1.4.1.9.9.623.1.2
+O	clcCdpGlobalEnable	1.3.6.1.4.1.9.9.623.1.2.3
+O	clcCdpGlobalEnableDefinition	SNMPv2-TC::TruthValue
+O	clcCdpInPackets	1.3.6.1.4.1.9.9.623.1.1.1
+O	clcCdpInvalidPackets	1.3.6.1.4.1.9.9.623.1.1.5
+O	clcCdpMessageInterval	1.3.6.1.4.1.9.9.623.1.2.2
+O	clcCdpNoMemoryPackets	1.3.6.1.4.1.9.9.623.1.1.4
+O	clcCdpOutPackets	1.3.6.1.4.1.9.9.623.1.1.2
+O	clcCdpTraffic	1.3.6.1.4.1.9.9.623.1.1
+X
+D	clcCdpApCacheDuplex
+d	1	unknown
+d	2	fullduplex
+d	3	halfduplex
+d	4	auto
+D	clcCdpApCacheInterfaceSpeed
+d	1	none
+d	2	tenMbps
+d	3	hundredMbps
+d	4	thousandMbps
+d	5	auto

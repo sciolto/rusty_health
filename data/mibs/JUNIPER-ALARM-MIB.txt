@@ -1,0 +1,29 @@
+M	JUNIPER-ALARM-MIB
+K
+O	jnxAlarmRelayMode	1.3.6.1.4.1.2636.3.4.2.1
+O	jnxAlarmRelayModeDefinition	JUNIPER-ALARM-MIB::jnxAlarmRelayMode
+O	jnxAlarms	1.3.6.1.4.1.2636.3.4
+O	jnxCraftAlarms	1.3.6.1.4.1.2636.3.4.2
+O	jnxRedAlarmCount	1.3.6.1.4.1.2636.3.4.2.3.2
+O	jnxRedAlarmLastChange	1.3.6.1.4.1.2636.3.4.2.3.3
+O	jnxRedAlarmState	1.3.6.1.4.1.2636.3.4.2.3.1
+O	jnxRedAlarmStateDefinition	JUNIPER-ALARM-MIB::jnxRedAlarmState
+O	jnxRedAlarms	1.3.6.1.4.1.2636.3.4.2.3
+O	jnxYellowAlarmCount	1.3.6.1.4.1.2636.3.4.2.2.2
+O	jnxYellowAlarmLastChange	1.3.6.1.4.1.2636.3.4.2.2.3
+O	jnxYellowAlarmState	1.3.6.1.4.1.2636.3.4.2.2.1
+O	jnxYellowAlarmStateDefinition	JUNIPER-ALARM-MIB::jnxYellowAlarmState
+O	jnxYellowAlarms	1.3.6.1.4.1.2636.3.4.2.2
+X
+D	jnxAlarmRelayMode
+d	1	other
+d	2	passOn
+d	3	cutOff
+D	jnxRedAlarmState
+d	1	other
+d	2	off
+d	3	on
+D	jnxYellowAlarmState
+d	1	other
+d	2	off
+d	3	on

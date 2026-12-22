@@ -1,0 +1,72 @@
+M	CISCO-ENTITY-ALARM-MIB
+I	1.3.6.1.4.1.9.9.138.1
+K
+O	ceAlarmAsserted	1.3.6.1.4.1.9.9.138.2.0.1
+O	ceAlarmCleared	1.3.6.1.4.1.9.9.138.2.0.2
+O	ceAlarmCriticalCount	1.3.6.1.4.1.9.9.138.1.2.1.0
+O	ceAlarmCutOff	1.3.6.1.4.1.9.9.138.1.2.4.0
+O	ceAlarmDescrAlarmType	1.3.6.1.4.1.9.9.138.1.1.2.1.1
+O	ceAlarmDescrEntry	1.3.6.1.4.1.9.9.138.1.1.2.1
+O	ceAlarmDescrIndex	1.3.6.1.4.1.9.9.138.1.1.1.1.1
+O	ceAlarmDescrMapEntry	1.3.6.1.4.1.9.9.138.1.1.1.1
+O	ceAlarmDescrMapTable	1.3.6.1.4.1.9.9.138.1.1.1
+O	ceAlarmDescrSeverity	1.3.6.1.4.1.9.9.138.1.1.2.1.2
+O	ceAlarmDescrSeverityDefinition	CISCO-ENTITY-ALARM-MIB::AlarmSeverityOrZero
+O	ceAlarmDescrTable	1.3.6.1.4.1.9.9.138.1.1.2
+O	ceAlarmDescrText	1.3.6.1.4.1.9.9.138.1.1.2.1.3
+O	ceAlarmDescrVendorType	1.3.6.1.4.1.9.9.138.1.1.1.1.2
+O	ceAlarmDescription	1.3.6.1.4.1.9.9.138.1.1
+O	ceAlarmEntry	1.3.6.1.4.1.9.9.138.1.2.5.1
+O	ceAlarmFilterAlarmsEnabled	1.3.6.1.4.1.9.9.138.1.4.4.1.4
+O	ceAlarmFilterAlias	1.3.6.1.4.1.9.9.138.1.4.4.1.3
+O	ceAlarmFilterIndex	1.3.6.1.4.1.9.9.138.1.4.4.1.1
+O	ceAlarmFilterNotifiesEnabled	1.3.6.1.4.1.9.9.138.1.4.4.1.5
+O	ceAlarmFilterProfile	1.3.6.1.4.1.9.9.138.1.2.5.1.1
+O	ceAlarmFilterProfileEntry	1.3.6.1.4.1.9.9.138.1.4.4.1
+O	ceAlarmFilterProfileIndexNext	1.3.6.1.4.1.9.9.138.1.4.3.0
+O	ceAlarmFilterProfileTable	1.3.6.1.4.1.9.9.138.1.4.4
+O	ceAlarmFilterStatus	1.3.6.1.4.1.9.9.138.1.4.4.1.2
+O	ceAlarmFilterSyslogEnabled	1.3.6.1.4.1.9.9.138.1.4.4.1.6
+O	ceAlarmFiltering	1.3.6.1.4.1.9.9.138.1.4
+O	ceAlarmHistAlarmType	1.3.6.1.4.1.9.9.138.1.3.3.1.4
+O	ceAlarmHistEntPhysicalIndex	1.3.6.1.4.1.9.9.138.1.3.3.1.3
+O	ceAlarmHistEntry	1.3.6.1.4.1.9.9.138.1.3.3.1
+O	ceAlarmHistIndex	1.3.6.1.4.1.9.9.138.1.3.3.1.1
+O	ceAlarmHistLastIndex	1.3.6.1.4.1.9.9.138.1.3.2.0
+O	ceAlarmHistSeverity	1.3.6.1.4.1.9.9.138.1.3.3.1.5
+O	ceAlarmHistSeverityDefinition	CISCO-ENTITY-ALARM-MIB::AlarmSeverityOrZero
+O	ceAlarmHistTable	1.3.6.1.4.1.9.9.138.1.3.3
+O	ceAlarmHistTableSize	1.3.6.1.4.1.9.9.138.1.3.1.0
+O	ceAlarmHistTimeStamp	1.3.6.1.4.1.9.9.138.1.3.3.1.6
+O	ceAlarmHistType	1.3.6.1.4.1.9.9.138.1.3.3.1.2
+H	ceAlarmHistTypeDefinition
+h	1	asserted
+h	2	cleared
+O	ceAlarmHistory	1.3.6.1.4.1.9.9.138.1.3
+O	ceAlarmList	1.3.6.1.4.1.9.9.138.1.2.5.1.3
+O	ceAlarmMajorCount	1.3.6.1.4.1.9.9.138.1.2.2.0
+O	ceAlarmMinorCount	1.3.6.1.4.1.9.9.138.1.2.3.0
+O	ceAlarmMonitoring	1.3.6.1.4.1.9.9.138.1.2
+O	ceAlarmNotifiesEnable	1.3.6.1.4.1.9.9.138.1.4.1.0
+O	ceAlarmSeverity	1.3.6.1.4.1.9.9.138.1.2.5.1.2
+O	ceAlarmSeverityDefinition	CISCO-ENTITY-ALARM-MIB::AlarmSeverityOrZero
+O	ceAlarmSyslogEnable	1.3.6.1.4.1.9.9.138.1.4.2.0
+O	ceAlarmTable	1.3.6.1.4.1.9.9.138.1.2.5
+O	ciscoEntityAlarmMIBCompliances	1.3.6.1.4.1.9.9.138.3.1
+O	ciscoEntityAlarmMIBConformance	1.3.6.1.4.1.9.9.138.3
+O	ciscoEntityAlarmMIBGroups	1.3.6.1.4.1.9.9.138.3.2
+O	ciscoEntityAlarmMIBNotifications	1.3.6.1.4.1.9.9.138.2.0
+O	ciscoEntityAlarmMIBNotificationsPrefix	1.3.6.1.4.1.9.9.138.2
+O	ciscoEntityAlarmMIBObjects	1.3.6.1.4.1.9.9.138.1
+X
+D	AlarmSeverity
+d	1	critical
+d	2	major
+d	3	minor
+d	4	info
+D	AlarmSeverityOrZero
+d	0	none
+d	1	critical
+d	2	major
+d	3	minor
+d	4	info

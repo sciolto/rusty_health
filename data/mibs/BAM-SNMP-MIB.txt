@@ -1,0 +1,69 @@
+M	BAM-SNMP-MIB
+I	1.3.6.1.4.1.13315.100.210
+K
+O	ackSent	1.3.6.1.4.1.13315.100.210.1.9.3
+O	activeThreadCount	1.3.6.1.4.1.13315.100.210.3.5
+O	app	1.3.6.1.4.1.13315.100.210.1
+O	bam	1.3.6.1.4.1.13315.100.210
+O	common	1.3.6.1.4.1.13315.100.210.1.1
+O	currentLatency	1.3.6.1.4.1.13315.100.210.1.8.8.1.3
+O	database	1.3.6.1.4.1.13315.100.210.1.2
+O	dbBackup	1.3.6.1.4.1.13315.100.210.1.10
+O	deployer	1.3.6.1.4.1.13315.100.210.1.3
+O	eventNotification	1.3.6.1.4.1.13315.100.210.1.4
+O	executingServerCount	1.3.6.1.4.1.13315.100.210.1.3.2
+O	freeMemory	1.3.6.1.4.1.13315.100.210.3.1
+O	gcTime	1.3.6.1.4.1.13315.100.210.3.3
+O	hostname	1.3.6.1.4.1.13315.100.210.1.8.8.1.1
+O	ipv4Address	1.3.6.1.4.1.13315.100.210.1.8.8.1.2
+O	jvm	1.3.6.1.4.1.13315.100.210.3
+O	lastSuccessfulBackupTime	1.3.6.1.4.1.13315.100.210.1.10.1
+O	lastSuccessfulBackupTimeDefinition	MIB-2-MIB::DateAndTime
+O	lastSuccessfulRemoteBackupTime	1.3.6.1.4.1.13315.100.210.1.10.2
+O	lastSuccessfulRemoteBackupTimeDefinition	MIB-2-MIB::DateAndTime
+O	maxMemory	1.3.6.1.4.1.13315.100.210.3.2
+O	maxPoolSize	1.3.6.1.4.1.13315.100.210.1.2.1
+O	messagesAccepted	1.3.6.1.4.1.13315.100.210.1.9.2
+O	messagesProcessed	1.3.6.1.4.1.13315.100.210.1.9.4
+O	messagesReceived	1.3.6.1.4.1.13315.100.210.1.9.1
+O	notification	1.3.6.1.4.1.13315.100.210.1.9
+O	notificationMessage	1.3.6.1.4.1.13315.100.210.1.1.3
+O	numConnections	1.3.6.1.4.1.13315.100.210.1.2.2
+O	numOfTimers	1.3.6.1.4.1.13315.100.210.1.6.1
+O	numberOfTasks	1.3.6.1.4.1.13315.100.210.1.3.3
+O	poolSize	1.3.6.1.4.1.13315.100.210.1.5.1
+O	queueCount	1.3.6.1.4.1.13315.100.210.1.4.1
+O	queueSize	1.3.6.1.4.1.13315.100.210.1.7.1
+O	reconciliation	1.3.6.1.4.1.13315.100.210.1.5
+O	replication	1.3.6.1.4.1.13315.100.210.1.8
+O	replicationAverageLatency	1.3.6.1.4.1.13315.100.210.1.8.3
+O	replicationBreakThreshold	1.3.6.1.4.1.13315.100.210.1.8.5
+O	replicationHealth	1.3.6.1.4.1.13315.100.210.1.8.8.1.4
+O	replicationHealthDefinition	BAM-SNMP-MIB::replicationHealth
+O	replicationLatencyCriticalThreshold	1.3.6.1.4.1.13315.100.210.1.8.7
+O	replicationLatencyWarningThreshold	1.3.6.1.4.1.13315.100.210.1.8.6
+O	replicationNodeStatus	1.3.6.1.4.1.13315.100.210.1.8.2
+O	replicationNodeStatusDefinition	BAM-SNMP-MIB::replicationNodeStatus
+O	replicationRole	1.3.6.1.4.1.13315.100.210.1.8.8.1.5
+O	replicationStatusEntry	1.3.6.1.4.1.13315.100.210.1.8.8.1
+O	replicationStatusTable	1.3.6.1.4.1.13315.100.210.1.8.8
+O	replicationWarningThreshold	1.3.6.1.4.1.13315.100.210.1.8.4
+O	running	1.3.6.1.4.1.13315.100.210.1.6.2
+O	scheduledDeployer	1.3.6.1.4.1.13315.100.210.1.6
+O	scheduledTaskService	1.3.6.1.4.1.13315.100.210.1.7
+O	serverCountInQueue	1.3.6.1.4.1.13315.100.210.1.3.1
+O	startTime	1.3.6.1.4.1.13315.100.210.1.1.2
+O	startTimeDefinition	MIB-2-MIB::DateAndTime
+O	traps	1.3.6.1.4.1.13315.100.210.255
+O	usageThresholdExceeded	1.3.6.1.4.1.13315.100.210.3.4
+O	version	1.3.6.1.4.1.13315.100.210.1.1.1
+O	walFilesTotalSize	1.3.6.1.4.1.13315.100.210.1.8.1
+X
+D	replicationHealth
+d	0	Not Replicating
+d	1	Initializing
+d	2	Replicating
+D	replicationNodeStatus
+d	0	standalone
+d	1	primary
+d	2	standby

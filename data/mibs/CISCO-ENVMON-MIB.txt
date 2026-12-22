@@ -1,0 +1,66 @@
+M	CISCO-ENVMON-MIB
+I	1.3.6.1.4.1.9.9.13
+K
+O	ciscoEnvMonAlarmContacts	1.3.6.1.4.1.9.9.13.1.6.0
+O	ciscoEnvMonFanState	1.3.6.1.4.1.9.9.13.1.4.1.3
+O	ciscoEnvMonFanStateDefinition	CISCO-ENVMON-MIB::ciscoEnvMonState
+O	ciscoEnvMonFanStatusDescr	1.3.6.1.4.1.9.9.13.1.4.1.2
+O	ciscoEnvMonFanStatusEntry	1.3.6.1.4.1.9.9.13.1.4.1
+O	ciscoEnvMonFanStatusIndex	1.3.6.1.4.1.9.9.13.1.4.1.1
+O	ciscoEnvMonFanStatusTable	1.3.6.1.4.1.9.9.13.1.4
+O	ciscoEnvMonPresent	1.3.6.1.4.1.9.9.13.1.1.0
+H	ciscoEnvMonPresentDefinition
+h	1	oldAgs
+h	10	c10000
+h	11	osr7600
+h	12	c7600
+h	13	c37xx
+h	14	other
+h	2	ags
+h	3	c7000
+h	4	ci
+h	6	cAccessMon
+h	7	cat6000
+h	8	ubr7200
+h	9	cat4000
+O	ciscoEnvMonSupplySource	1.3.6.1.4.1.9.9.13.1.5.1.4
+O	ciscoEnvMonSupplySourceDefinition	CISCO-ENVMON-MIB::ciscoEnvMonSupplySource
+O	ciscoEnvMonSupplyState	1.3.6.1.4.1.9.9.13.1.5.1.3
+O	ciscoEnvMonSupplyStateDefinition	CISCO-ENVMON-MIB::ciscoEnvMonState
+O	ciscoEnvMonSupplyStatusDescr	1.3.6.1.4.1.9.9.13.1.5.1.2
+O	ciscoEnvMonSupplyStatusEntry	1.3.6.1.4.1.9.9.13.1.5.1
+O	ciscoEnvMonSupplyStatusIndex	1.3.6.1.4.1.9.9.13.1.5.1.1
+O	ciscoEnvMonSupplyStatusTable	1.3.6.1.4.1.9.9.13.1.5
+O	ciscoEnvMonTemperatureLastShutdown	1.3.6.1.4.1.9.9.13.1.3.1.5
+O	ciscoEnvMonTemperatureState	1.3.6.1.4.1.9.9.13.1.3.1.6
+O	ciscoEnvMonTemperatureStateDefinition	CISCO-ENVMON-MIB::ciscoEnvMonState
+O	ciscoEnvMonTemperatureStatusDescr	1.3.6.1.4.1.9.9.13.1.3.1.2
+O	ciscoEnvMonTemperatureStatusEntry	1.3.6.1.4.1.9.9.13.1.3.1
+O	ciscoEnvMonTemperatureStatusIndex	1.3.6.1.4.1.9.9.13.1.3.1.1
+O	ciscoEnvMonTemperatureStatusTable	1.3.6.1.4.1.9.9.13.1.3
+O	ciscoEnvMonTemperatureStatusValue	1.3.6.1.4.1.9.9.13.1.3.1.3
+O	ciscoEnvMonTemperatureThreshold	1.3.6.1.4.1.9.9.13.1.3.1.4
+O	ciscoEnvMonVoltageLastShutdown	1.3.6.1.4.1.9.9.13.1.2.1.6
+O	ciscoEnvMonVoltageState	1.3.6.1.4.1.9.9.13.1.2.1.7
+O	ciscoEnvMonVoltageStateDefinition	CISCO-ENVMON-MIB::ciscoEnvMonState
+O	ciscoEnvMonVoltageStatusDescr	1.3.6.1.4.1.9.9.13.1.2.1.2
+O	ciscoEnvMonVoltageStatusEntry	1.3.6.1.4.1.9.9.13.1.2.1
+O	ciscoEnvMonVoltageStatusIndex	1.3.6.1.4.1.9.9.13.1.2.1.1
+O	ciscoEnvMonVoltageStatusTable	1.3.6.1.4.1.9.9.13.1.2
+O	ciscoEnvMonVoltageStatusValue	1.3.6.1.4.1.9.9.13.1.2.1.3
+O	ciscoEnvMonVoltageThresholdHigh	1.3.6.1.4.1.9.9.13.1.2.1.5
+O	ciscoEnvMonVoltageThresholdLow	1.3.6.1.4.1.9.9.13.1.2.1.4
+X
+D	ciscoEnvMonState
+d	1	normal
+d	2	warning
+d	3	critical
+d	4	shutdown
+d	5	notPresent
+d	6	notFunctioning
+D	ciscoEnvMonSupplySource
+d	1	unknown
+d	2	ac
+d	3	dc
+d	4	externalPowerSupply
+d	5	internalRedundant

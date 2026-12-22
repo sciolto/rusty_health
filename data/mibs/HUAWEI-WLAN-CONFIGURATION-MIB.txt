@@ -1,0 +1,3987 @@
+M	HUAWEI-WLAN-CONFIGURATION-MIB
+I	1.3.6.1.4.1.2011.6.139.11
+K
+O	hw2GRadioRu26ToleranceSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.76
+O	hw2GRadioRu26ToleranceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2GRadioRu26ToleranceSwitch
+O	hw2gRadioAgileAntennaPolarSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.64
+O	hw2gRadioAgileAntennaPolarSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioAgileAntennaPolarSwitch
+O	hw2gRadioAirScanProfile	1.3.6.1.4.1.2011.6.139.11.1.16.1.55
+O	hw2gRadioApEDCABEAIFSN	1.3.6.1.4.1.2011.6.139.11.1.16.1.31
+O	hw2gRadioApEDCABEAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.16.1.33
+O	hw2gRadioApEDCABEAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioApEDCABEAckPolicy
+O	hw2gRadioApEDCABEECWmax	1.3.6.1.4.1.2011.6.139.11.1.16.1.29
+O	hw2gRadioApEDCABEECWmin	1.3.6.1.4.1.2011.6.139.11.1.16.1.30
+O	hw2gRadioApEDCABETXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.16.1.32
+O	hw2gRadioApEDCABKAIFSN	1.3.6.1.4.1.2011.6.139.11.1.16.1.36
+O	hw2gRadioApEDCABKAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.16.1.38
+O	hw2gRadioApEDCABKAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioApEDCABKAckPolicy
+O	hw2gRadioApEDCABKECWmax	1.3.6.1.4.1.2011.6.139.11.1.16.1.34
+O	hw2gRadioApEDCABKECWmin	1.3.6.1.4.1.2011.6.139.11.1.16.1.35
+O	hw2gRadioApEDCABKTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.16.1.37
+O	hw2gRadioApEDCAVideoAIFSN	1.3.6.1.4.1.2011.6.139.11.1.16.1.26
+O	hw2gRadioApEDCAVideoAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.16.1.28
+O	hw2gRadioApEDCAVideoAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioApEDCAVideoAckPolicy
+O	hw2gRadioApEDCAVideoECWmax	1.3.6.1.4.1.2011.6.139.11.1.16.1.24
+O	hw2gRadioApEDCAVideoECWmin	1.3.6.1.4.1.2011.6.139.11.1.16.1.25
+O	hw2gRadioApEDCAVideoTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.16.1.27
+O	hw2gRadioApEDCAVoiceAIFSN	1.3.6.1.4.1.2011.6.139.11.1.16.1.21
+O	hw2gRadioApEDCAVoiceAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.16.1.23
+O	hw2gRadioApEDCAVoiceAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioApEDCAVoiceAckPolicy
+O	hw2gRadioApEDCAVoiceECWmax	1.3.6.1.4.1.2011.6.139.11.1.16.1.19
+O	hw2gRadioApEDCAVoiceECWmin	1.3.6.1.4.1.2011.6.139.11.1.16.1.20
+O	hw2gRadioApEDCAVoiceTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.16.1.22
+O	hw2gRadioAutoOffServiceEndTime	1.3.6.1.4.1.2011.6.139.11.1.16.1.49
+O	hw2gRadioAutoOffServiceStartTime	1.3.6.1.4.1.2011.6.139.11.1.16.1.48
+O	hw2gRadioAutoOffServiceSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.47
+O	hw2gRadioAutoOffServiceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioAutoOffServiceSwitch
+O	hw2gRadioAutonavigationBeaconInterval	1.3.6.1.4.1.2011.6.139.11.1.16.1.73
+O	hw2gRadioBeaconInterval	1.3.6.1.4.1.2011.6.139.11.1.16.1.6
+O	hw2gRadioBeamformingSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.43
+O	hw2gRadioBeamformingSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioBeamformingSwitch
+O	hw2gRadioChannelSwitchAnnouncementSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.45
+O	hw2gRadioChannelSwitchAnnouncementSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioChannelSwitchAnnouncementSwitch
+O	hw2gRadioChannelSwitchMode	1.3.6.1.4.1.2011.6.139.11.1.16.1.46
+O	hw2gRadioChannelSwitchModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioChannelSwitchMode
+O	hw2gRadioDot11axGuardIntervalMode	1.3.6.1.4.1.2011.6.139.11.1.16.1.71
+O	hw2gRadioDot11axGuardIntervalModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioDot11axGuardIntervalMode
+O	hw2gRadioDot11bgBasicRate	1.3.6.1.4.1.2011.6.139.11.1.16.1.15
+O	hw2gRadioDot11bgSupportRate	1.3.6.1.4.1.2011.6.139.11.1.16.1.16
+O	hw2gRadioFragmentationThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.12
+O	hw2gRadioGuardIntervalMode	1.3.6.1.4.1.2011.6.139.11.1.16.1.10
+O	hw2gRadioGuardIntervalModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioGuardIntervalMode
+O	hw2gRadioHighwayBssid	1.3.6.1.4.1.2011.6.139.11.1.16.1.72
+O	hw2gRadioHtAmpduMaxLengthExponent	1.3.6.1.4.1.2011.6.139.11.1.16.1.14
+O	hw2gRadioHtAmpduSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.13
+O	hw2gRadioHtAmpduSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioHtAmpduSwitch
+O	hw2gRadioInterferenceAdjacentFrequencyThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.52
+O	hw2gRadioInterferenceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.50
+O	hw2gRadioInterferenceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioInterferenceDetectSwitch
+O	hw2gRadioInterferenceIntraFrequencyThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.51
+O	hw2gRadioInterferenceStationThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.53
+O	hw2gRadioMulticastRate	1.3.6.1.4.1.2011.6.139.11.1.16.1.17
+O	hw2gRadioPowerAutoAdjustSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.42
+O	hw2gRadioPowerAutoAdjustSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioPowerAutoAdjustSwitch
+O	hw2gRadioProfileAutoOffTimeRange	1.3.6.1.4.1.2011.6.139.11.1.16.1.63
+O	hw2gRadioProfileCCAThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.65
+O	hw2gRadioProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.16.1
+O	hw2gRadioProfileName	1.3.6.1.4.1.2011.6.139.11.1.16.1.1
+O	hw2gRadioProfileRadioType	1.3.6.1.4.1.2011.6.139.11.1.16.1.59
+O	hw2gRadioProfileRadioTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioProfileRadioType
+O	hw2gRadioProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.16.1.56
+O	hw2gRadioProfileRxChainNum	1.3.6.1.4.1.2011.6.139.11.1.16.1.62
+O	hw2gRadioProfileSmartAntThruputTrainThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.70
+O	hw2gRadioProfileSmartAntennaEnable	1.3.6.1.4.1.2011.6.139.11.1.16.1.60
+O	hw2gRadioProfileSmartAntennaEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioProfileSmartAntennaEnable
+O	hw2gRadioProfileSmartAntennaHighPerThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.67
+O	hw2gRadioProfileSmartAntennaLowPerThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.66
+O	hw2gRadioProfileSmartAntennaTrainingInterval	1.3.6.1.4.1.2011.6.139.11.1.16.1.68
+O	hw2gRadioProfileSmartAntennaTrainingMPDUNum	1.3.6.1.4.1.2011.6.139.11.1.16.1.69
+O	hw2gRadioProfileTable	1.3.6.1.4.1.2011.6.139.11.1.16
+O	hw2gRadioProfileTxChainNum	1.3.6.1.4.1.2011.6.139.11.1.16.1.61
+O	hw2gRadioProfileUtmostPowerSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.57
+O	hw2gRadioProfileUtmostPowerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioProfileUtmostPowerSwitch
+O	hw2gRadioRrmProfile	1.3.6.1.4.1.2011.6.139.11.1.16.1.54
+O	hw2gRadioRtsCtsMode	1.3.6.1.4.1.2011.6.139.11.1.16.1.41
+O	hw2gRadioRtsCtsModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioRtsCtsMode
+O	hw2gRadioRtsCtsThreshold	1.3.6.1.4.1.2011.6.139.11.1.16.1.40
+O	hw2gRadioShortPreamble	1.3.6.1.4.1.2011.6.139.11.1.16.1.11
+O	hw2gRadioShortPreambleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioShortPreamble
+O	hw2gRadioVipUserBandwidthReservationRatio	1.3.6.1.4.1.2011.6.139.11.1.16.1.75
+O	hw2gRadioWifiLight	1.3.6.1.4.1.2011.6.139.11.1.16.1.44
+O	hw2gRadioWifiLightDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioWifiLight
+O	hw2gRadioWmmMandatorySwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.18
+O	hw2gRadioWmmMandatorySwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioWmmMandatorySwitch
+O	hw2gRadioWmmSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.39
+O	hw2gRadioWmmSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw2gRadioWmmSwitch
+O	hw5GRadioRu26ToleranceSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.80
+O	hw5GRadioRu26ToleranceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5GRadioRu26ToleranceSwitch
+O	hw5gRadioAgileAntennaPolarSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.69
+O	hw5gRadioAgileAntennaPolarSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioAgileAntennaPolarSwitch
+O	hw5gRadioAirScanProfile	1.3.6.1.4.1.2011.6.139.11.1.17.1.59
+O	hw5gRadioApEDCABEAIFSN	1.3.6.1.4.1.2011.6.139.11.1.17.1.35
+O	hw5gRadioApEDCABEAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.17.1.37
+O	hw5gRadioApEDCABEAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioApEDCABEAckPolicy
+O	hw5gRadioApEDCABEECWmax	1.3.6.1.4.1.2011.6.139.11.1.17.1.33
+O	hw5gRadioApEDCABEECWmin	1.3.6.1.4.1.2011.6.139.11.1.17.1.34
+O	hw5gRadioApEDCABETXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.17.1.36
+O	hw5gRadioApEDCABKAIFSN	1.3.6.1.4.1.2011.6.139.11.1.17.1.40
+O	hw5gRadioApEDCABKAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.17.1.42
+O	hw5gRadioApEDCABKAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioApEDCABKAckPolicy
+O	hw5gRadioApEDCABKECWmax	1.3.6.1.4.1.2011.6.139.11.1.17.1.38
+O	hw5gRadioApEDCABKECWmin	1.3.6.1.4.1.2011.6.139.11.1.17.1.39
+O	hw5gRadioApEDCABKTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.17.1.41
+O	hw5gRadioApEDCAVideoAIFSN	1.3.6.1.4.1.2011.6.139.11.1.17.1.30
+O	hw5gRadioApEDCAVideoAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.17.1.32
+O	hw5gRadioApEDCAVideoAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioApEDCAVideoAckPolicy
+O	hw5gRadioApEDCAVideoECWmax	1.3.6.1.4.1.2011.6.139.11.1.17.1.28
+O	hw5gRadioApEDCAVideoECWmin	1.3.6.1.4.1.2011.6.139.11.1.17.1.29
+O	hw5gRadioApEDCAVideoTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.17.1.31
+O	hw5gRadioApEDCAVoiceAIFSN	1.3.6.1.4.1.2011.6.139.11.1.17.1.25
+O	hw5gRadioApEDCAVoiceAckPolicy	1.3.6.1.4.1.2011.6.139.11.1.17.1.27
+O	hw5gRadioApEDCAVoiceAckPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioApEDCAVoiceAckPolicy
+O	hw5gRadioApEDCAVoiceECWmax	1.3.6.1.4.1.2011.6.139.11.1.17.1.23
+O	hw5gRadioApEDCAVoiceECWmin	1.3.6.1.4.1.2011.6.139.11.1.17.1.24
+O	hw5gRadioApEDCAVoiceTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.17.1.26
+O	hw5gRadioAutoOffServiceEndTime	1.3.6.1.4.1.2011.6.139.11.1.17.1.53
+O	hw5gRadioAutoOffServiceStartTime	1.3.6.1.4.1.2011.6.139.11.1.17.1.52
+O	hw5gRadioAutoOffServiceSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.51
+O	hw5gRadioAutoOffServiceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioAutoOffServiceSwitch
+O	hw5gRadioAutonavigationBeaconInterval	1.3.6.1.4.1.2011.6.139.11.1.17.1.78
+O	hw5gRadioBeaconInterval	1.3.6.1.4.1.2011.6.139.11.1.17.1.6
+O	hw5gRadioBeamformingSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.47
+O	hw5gRadioBeamformingSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioBeamformingSwitch
+O	hw5gRadioChannelSwitchAnnouncementSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.49
+O	hw5gRadioChannelSwitchAnnouncementSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioChannelSwitchAnnouncementSwitch
+O	hw5gRadioChannelSwitchMode	1.3.6.1.4.1.2011.6.139.11.1.17.1.50
+O	hw5gRadioChannelSwitchModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioChannelSwitchMode
+O	hw5gRadioDot11aBasicRate	1.3.6.1.4.1.2011.6.139.11.1.17.1.18
+O	hw5gRadioDot11aSupportRate	1.3.6.1.4.1.2011.6.139.11.1.17.1.19
+O	hw5gRadioDot11axGuardIntervalMode	1.3.6.1.4.1.2011.6.139.11.1.17.1.76
+O	hw5gRadioDot11axGuardIntervalModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioDot11axGuardIntervalMode
+O	hw5gRadioFragmentationThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.12
+O	hw5gRadioGuardIntervalMode	1.3.6.1.4.1.2011.6.139.11.1.17.1.10
+O	hw5gRadioGuardIntervalModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioGuardIntervalMode
+O	hw5gRadioHighwayBssid	1.3.6.1.4.1.2011.6.139.11.1.17.1.77
+O	hw5gRadioHtAmpduMaxLengthExponent	1.3.6.1.4.1.2011.6.139.11.1.17.1.14
+O	hw5gRadioHtAmpduSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.13
+O	hw5gRadioHtAmpduSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioHtAmpduSwitch
+O	hw5gRadioInterferenceAdjacentFrequencyThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.56
+O	hw5gRadioInterferenceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.54
+O	hw5gRadioInterferenceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioInterferenceDetectSwitch
+O	hw5gRadioInterferenceIntraFrequencyThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.55
+O	hw5gRadioInterferenceStationThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.57
+O	hw5gRadioMulticastRate	1.3.6.1.4.1.2011.6.139.11.1.17.1.20
+O	hw5gRadioPowerAutoAdjustSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.46
+O	hw5gRadioPowerAutoAdjustSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioPowerAutoAdjustSwitch
+O	hw5gRadioProfileAutoOffTimeRange	1.3.6.1.4.1.2011.6.139.11.1.17.1.68
+O	hw5gRadioProfileCCAThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.70
+O	hw5gRadioProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.17.1
+O	hw5gRadioProfileMuMIMOEnable	1.3.6.1.4.1.2011.6.139.11.1.17.1.65
+O	hw5gRadioProfileMuMIMOEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioProfileMuMIMOEnable
+O	hw5gRadioProfileName	1.3.6.1.4.1.2011.6.139.11.1.17.1.1
+O	hw5gRadioProfileRadioType	1.3.6.1.4.1.2011.6.139.11.1.17.1.63
+O	hw5gRadioProfileRadioTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioProfileRadioType
+O	hw5gRadioProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.17.1.60
+O	hw5gRadioProfileRxChainNum	1.3.6.1.4.1.2011.6.139.11.1.17.1.67
+O	hw5gRadioProfileSmartAntThruputTrainThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.75
+O	hw5gRadioProfileSmartAntennaEnable	1.3.6.1.4.1.2011.6.139.11.1.17.1.64
+O	hw5gRadioProfileSmartAntennaEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioProfileSmartAntennaEnable
+O	hw5gRadioProfileSmartAntennaHighPerThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.72
+O	hw5gRadioProfileSmartAntennaLowPerThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.71
+O	hw5gRadioProfileSmartAntennaTrainingInterval	1.3.6.1.4.1.2011.6.139.11.1.17.1.73
+O	hw5gRadioProfileSmartAntennaTrainingMPDUNum	1.3.6.1.4.1.2011.6.139.11.1.17.1.74
+O	hw5gRadioProfileTable	1.3.6.1.4.1.2011.6.139.11.1.17
+O	hw5gRadioProfileTxChainNum	1.3.6.1.4.1.2011.6.139.11.1.17.1.66
+O	hw5gRadioProfileUtmostPowerSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.61
+O	hw5gRadioProfileUtmostPowerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioProfileUtmostPowerSwitch
+O	hw5gRadioRrmProfile	1.3.6.1.4.1.2011.6.139.11.1.17.1.58
+O	hw5gRadioRtsCtsMode	1.3.6.1.4.1.2011.6.139.11.1.17.1.45
+O	hw5gRadioRtsCtsModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioRtsCtsMode
+O	hw5gRadioRtsCtsThreshold	1.3.6.1.4.1.2011.6.139.11.1.17.1.44
+O	hw5gRadioShortPreamble	1.3.6.1.4.1.2011.6.139.11.1.17.1.11
+O	hw5gRadioShortPreambleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioShortPreamble
+O	hw5gRadioVhtAmpduMaxLengthExponent	1.3.6.1.4.1.2011.6.139.11.1.17.1.15
+O	hw5gRadioVhtAmsduMaxFrameNum	1.3.6.1.4.1.2011.6.139.11.1.17.1.17
+O	hw5gRadioVhtAmsduSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.16
+O	hw5gRadioVhtAmsduSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioVhtAmsduSwitch
+O	hw5gRadioVhtNssMapMaxMcs	1.3.6.1.4.1.2011.6.139.11.1.17.1.21
+O	hw5gRadioVipUserBandwidthReservationRatio	1.3.6.1.4.1.2011.6.139.11.1.17.1.79
+O	hw5gRadioWifiLight	1.3.6.1.4.1.2011.6.139.11.1.17.1.48
+O	hw5gRadioWifiLightDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioWifiLight
+O	hw5gRadioWmmMandatorySwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.22
+O	hw5gRadioWmmMandatorySwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioWmmMandatorySwitch
+O	hw5gRadioWmmSwitch	1.3.6.1.4.1.2011.6.139.11.1.17.1.43
+O	hw5gRadioWmmSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hw5gRadioWmmSwitch
+O	hwAPBranchGroupFileEntry	1.3.6.1.4.1.2011.6.139.11.1.88.2.1
+O	hwAPBranchGroupFileStatus	1.3.6.1.4.1.2011.6.139.11.1.88.2.1.1
+O	hwAPBranchGroupFileStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPBranchGroupFileStatus
+O	hwAPBranchGroupFileTable	1.3.6.1.4.1.2011.6.139.11.1.88.2
+O	hwAPGroupCardEntry	1.3.6.1.4.1.2011.6.139.11.1.74.1
+O	hwAPGroupCardTable	1.3.6.1.4.1.2011.6.139.11.1.74
+O	hwAPGroupCardWiredPortProfile	1.3.6.1.4.1.2011.6.139.11.1.74.1.7
+O	hwAPGroupEntry	1.3.6.1.4.1.2011.6.139.11.1.3.1
+O	hwAPGroupName	1.3.6.1.4.1.2011.6.139.11.1.3.1.1
+O	hwAPGroupRadioCalibrateFlexibleRadio	1.3.6.1.4.1.2011.6.139.11.1.5.1.30
+O	hwAPGroupRadioCalibrateFlexibleRadioDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGroupRadioCalibrateFlexibleRadio
+O	hwAPGroupRadioEntry	1.3.6.1.4.1.2011.6.139.11.1.5.1
+O	hwAPGroupRadioTable	1.3.6.1.4.1.2011.6.139.11.1.5
+O	hwAPGroupTable	1.3.6.1.4.1.2011.6.139.11.1.3
+O	hwAPGroupVapEntry	1.3.6.1.4.1.2011.6.139.11.1.6.1
+O	hwAPGroupVapTable	1.3.6.1.4.1.2011.6.139.11.1.6
+O	hwAPGroupWiredPortEntry	1.3.6.1.4.1.2011.6.139.11.1.4.1
+O	hwAPGroupWiredPortTable	1.3.6.1.4.1.2011.6.139.11.1.4
+O	hwAPGrpAPIPVersion	1.3.6.1.4.1.2011.6.139.11.1.3.1.15
+O	hwAPGrpAPIPVersionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpAPIPVersion
+O	hwAPGrpAPSystemProfile	1.3.6.1.4.1.2011.6.139.11.1.3.1.2
+O	hwAPGrpApNum	1.3.6.1.4.1.2011.6.139.11.1.3.1.13
+O	hwAPGrpAutoBandwidthSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.31
+O	hwAPGrpAutoBandwidthSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpAutoBandwidthSelectSwitch
+O	hwAPGrpAutoChannelSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.25
+O	hwAPGrpAutoChannelSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpAutoChannelSelectSwitch
+O	hwAPGrpAutoTxPowerSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.26
+O	hwAPGrpAutoTxPowerSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpAutoTxPowerSelectSwitch
+O	hwAPGrpBleProfile	1.3.6.1.4.1.2011.6.139.11.1.3.1.7
+O	hwAPGrpCardConnType	1.3.6.1.4.1.2011.6.139.11.1.74.1.8
+O	hwAPGrpCardConnTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpCardConnType
+O	hwAPGrpCardIndex	1.3.6.1.4.1.2011.6.139.11.1.74.1.1
+O	hwAPGrpCardNetExtPort	1.3.6.1.4.1.2011.6.139.11.1.74.1.11
+O	hwAPGrpCardNetPort	1.3.6.1.4.1.2011.6.139.11.1.74.1.10
+O	hwAPGrpCardNetProtocolType	1.3.6.1.4.1.2011.6.139.11.1.74.1.9
+O	hwAPGrpCardNetProtocolTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpCardNetProtocolType
+O	hwAPGrpCardNetTCPPort	1.3.6.1.4.1.2011.6.139.11.1.74.1.6
+O	hwAPGrpCardNetUDPPort	1.3.6.1.4.1.2011.6.139.11.1.74.1.4
+O	hwAPGrpCardProfile	1.3.6.1.4.1.2011.6.139.11.1.74.1.3
+O	hwAPGrpCardSerialProfile	1.3.6.1.4.1.2011.6.139.11.1.74.1.2
+O	hwAPGrpDomainName	1.3.6.1.4.1.2011.6.139.11.1.3.1.11
+O	hwAPGrpDomainProfile	1.3.6.1.4.1.2011.6.139.11.1.3.1.4
+O	hwAPGrpHighwayProfileName	1.3.6.1.4.1.2011.6.139.11.1.3.1.14
+O	hwAPGrpIoTRowStatus	1.3.6.1.4.1.2011.6.139.11.1.74.1.5
+O	hwAPGrpLocation	1.3.6.1.4.1.2011.6.139.11.1.3.1.12
+O	hwAPGrpLocationProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.6
+O	hwAPGrpMeshProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.3
+O	hwAPGrpMeshWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.10
+O	hwAPGrpRadio2gProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.9
+O	hwAPGrpRadio5gProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.2
+O	hwAPGrpRadioAntennaGain	1.3.6.1.4.1.2011.6.139.11.1.5.1.16
+O	hwAPGrpRadioBandwidth	1.3.6.1.4.1.2011.6.139.11.1.5.1.14
+O	hwAPGrpRadioBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpRadioBandwidth
+O	hwAPGrpRadioChannel	1.3.6.1.4.1.2011.6.139.11.1.5.1.13
+O	hwAPGrpRadioCoverageDistance	1.3.6.1.4.1.2011.6.139.11.1.5.1.17
+O	hwAPGrpRadioEirp	1.3.6.1.4.1.2011.6.139.11.1.5.1.15
+O	hwAPGrpRadioFrequency	1.3.6.1.4.1.2011.6.139.11.1.5.1.19
+O	hwAPGrpRadioFrequencyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpRadioFrequency
+O	hwAPGrpRadioId	1.3.6.1.4.1.2011.6.139.11.1.5.1.1
+O	hwAPGrpRadioRowStatus	1.3.6.1.4.1.2011.6.139.11.1.5.1.8
+O	hwAPGrpRadioSecondChannel	1.3.6.1.4.1.2011.6.139.11.1.5.1.24
+O	hwAPGrpRadioSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.12
+O	hwAPGrpRadioSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpRadioSwitch
+O	hwAPGrpRadioWorkMode	1.3.6.1.4.1.2011.6.139.11.1.5.1.18
+O	hwAPGrpRadioWorkModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpRadioWorkMode
+O	hwAPGrpReferenceDataAnalysis	1.3.6.1.4.1.2011.6.139.11.1.5.1.32
+O	hwAPGrpReferenceDataAnalysisDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpReferenceDataAnalysis
+O	hwAPGrpRowStatus	1.3.6.1.4.1.2011.6.139.11.1.3.1.5
+O	hwAPGrpSfnRoamBeaconSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.28
+O	hwAPGrpSfnRoamBeaconSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpSfnRoamBeaconSwitch
+O	hwAPGrpSfnRoamCtsDelay	1.3.6.1.4.1.2011.6.139.11.1.5.1.29
+O	hwAPGrpSfnRoamCtsSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.27
+O	hwAPGrpSfnRoamCtsSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpSfnRoamCtsSwitch
+O	hwAPGrpSiteCode	1.3.6.1.4.1.2011.6.139.11.1.3.1.10
+O	hwAPGrpSpectrumAnalysisSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.20
+O	hwAPGrpSpectrumAnalysisSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpSpectrumAnalysisSwitch
+O	hwAPGrpUUIDHex	1.3.6.1.4.1.2011.6.139.11.1.3.1.9
+O	hwAPGrpUUIDString	1.3.6.1.4.1.2011.6.139.11.1.3.1.8
+O	hwAPGrpVapProfile	1.3.6.1.4.1.2011.6.139.11.1.6.1.2
+O	hwAPGrpVapRowStatus	1.3.6.1.4.1.2011.6.139.11.1.6.1.3
+O	hwAPGrpVapServiceVlan	1.3.6.1.4.1.2011.6.139.11.1.6.1.4
+O	hwAPGrpVapVlanPool	1.3.6.1.4.1.2011.6.139.11.1.6.1.5
+O	hwAPGrpWPInterfaceNum	1.3.6.1.4.1.2011.6.139.11.1.4.1.2
+O	hwAPGrpWPInterfaceType	1.3.6.1.4.1.2011.6.139.11.1.4.1.1
+O	hwAPGrpWPInterfaceTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpWPInterfaceType
+O	hwAPGrpWPProfile	1.3.6.1.4.1.2011.6.139.11.1.4.1.3
+O	hwAPGrpWPRowStatus	1.3.6.1.4.1.2011.6.139.11.1.4.1.4
+O	hwAPGrpWdsProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.4
+O	hwAPGrpWdsWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.5.1.11
+O	hwAPGrpWidsAttackDetectEnBmp	1.3.6.1.4.1.2011.6.139.11.1.5.1.22
+O	hwAPGrpWidsDeviceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.21
+O	hwAPGrpWidsDeviceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpWidsDeviceDetectSwitch
+O	hwAPGrpWidsProfile	1.3.6.1.4.1.2011.6.139.11.1.3.1.6
+O	hwAPGrpWidsRogueContainSwitch	1.3.6.1.4.1.2011.6.139.11.1.5.1.23
+O	hwAPGrpWidsRogueContainSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPGrpWidsRogueContainSwitch
+O	hwAPGrpWlanId	1.3.6.1.4.1.2011.6.139.11.1.6.1.1
+O	hwAPPortLinkProfileAdminStatus	1.3.6.1.4.1.2011.6.139.11.1.15.1.13
+O	hwAPPortLinkProfileAdminStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfileAdminStatus
+O	hwAPPortLinkProfileCrcAlarmEnable	1.3.6.1.4.1.2011.6.139.11.1.15.1.4
+O	hwAPPortLinkProfileCrcAlarmEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfileCrcAlarmEnable
+O	hwAPPortLinkProfileCrcAlarmResumeThreshold	1.3.6.1.4.1.2011.6.139.11.1.15.1.6
+O	hwAPPortLinkProfileCrcAlarmThreshold	1.3.6.1.4.1.2011.6.139.11.1.15.1.5
+O	hwAPPortLinkProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.15.1
+O	hwAPPortLinkProfileLldpEnable	1.3.6.1.4.1.2011.6.139.11.1.15.1.2
+O	hwAPPortLinkProfileLldpEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfileLldpEnable
+O	hwAPPortLinkProfileLldpLegacyPowerCapability	1.3.6.1.4.1.2011.6.139.11.1.15.1.17
+O	hwAPPortLinkProfileLldpLegacyPowerCapabilityDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfileLldpLegacyPowerCapability
+O	hwAPPortLinkProfileLldpLegacyTlvType	1.3.6.1.4.1.2011.6.139.11.1.15.1.16
+O	hwAPPortLinkProfileLldpTlvType	1.3.6.1.4.1.2011.6.139.11.1.15.1.3
+O	hwAPPortLinkProfileLldpdot3PowerFormat	1.3.6.1.4.1.2011.6.139.11.1.15.1.15
+O	hwAPPortLinkProfileLldpdot3PowerFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfileLldpdot3PowerFormat
+O	hwAPPortLinkProfileLldpdot3TlvType	1.3.6.1.4.1.2011.6.139.11.1.15.1.14
+O	hwAPPortLinkProfileName	1.3.6.1.4.1.2011.6.139.11.1.15.1.1
+O	hwAPPortLinkProfilePoeForcePowerSwitch	1.3.6.1.4.1.2011.6.139.11.1.15.1.10
+O	hwAPPortLinkProfilePoeForcePowerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfilePoeForcePowerSwitch
+O	hwAPPortLinkProfilePoeLegacySwitch	1.3.6.1.4.1.2011.6.139.11.1.15.1.11
+O	hwAPPortLinkProfilePoeLegacySwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfilePoeLegacySwitch
+O	hwAPPortLinkProfilePoeOffTimeRange	1.3.6.1.4.1.2011.6.139.11.1.15.1.12
+O	hwAPPortLinkProfilePoePriority	1.3.6.1.4.1.2011.6.139.11.1.15.1.9
+O	hwAPPortLinkProfilePoePriorityDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfilePoePriority
+O	hwAPPortLinkProfilePoeSwitch	1.3.6.1.4.1.2011.6.139.11.1.15.1.8
+O	hwAPPortLinkProfilePoeSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPPortLinkProfilePoeSwitch
+O	hwAPPortLinkProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.15.1.7
+O	hwAPPortLinkProfileSpeed	1.3.6.1.4.1.2011.6.139.11.1.15.1.18
+O	hwAPPortLinkProfileTable	1.3.6.1.4.1.2011.6.139.11.1.15
+O	hwAPProfIGMPSnoopingGroupBandwidth	1.3.6.1.4.1.2011.6.139.11.1.80.1.4
+O	hwAPProfIGMPSnoopingGroupEndGroupAddr	1.3.6.1.4.1.2011.6.139.11.1.80.1.3
+O	hwAPProfIGMPSnoopingGroupIndex	1.3.6.1.4.1.2011.6.139.11.1.80.1.1
+O	hwAPProfIGMPSnoopingGroupRowStatus	1.3.6.1.4.1.2011.6.139.11.1.80.1.5
+O	hwAPProfIGMPSnoopingGroupStartGroupAddr	1.3.6.1.4.1.2011.6.139.11.1.80.1.2
+O	hwAPSp5gRadioProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.2
+O	hwAPSpAPSystemProfile	1.3.6.1.4.1.2011.6.139.11.1.7.1.2
+O	hwAPSpApAddressMode	1.3.6.1.4.1.2011.6.139.11.1.7.1.13
+O	hwAPSpApAddressModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpApAddressMode
+O	hwAPSpApIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.7.1.14
+O	hwAPSpApIPv4Gateway	1.3.6.1.4.1.2011.6.139.11.1.7.1.16
+O	hwAPSpApIPv4Mask	1.3.6.1.4.1.2011.6.139.11.1.7.1.15
+O	hwAPSpApIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.7.1.17
+O	hwAPSpApIPv6Gateway	1.3.6.1.4.1.2011.6.139.11.1.7.1.19
+O	hwAPSpApIPv6PrefixLen	1.3.6.1.4.1.2011.6.139.11.1.7.1.18
+O	hwAPSpApId	1.3.6.1.4.1.2011.6.139.11.1.7.1.7
+O	hwAPSpApMac	1.3.6.1.4.1.2011.6.139.11.1.7.1.6
+O	hwAPSpApName	1.3.6.1.4.1.2011.6.139.11.1.7.1.23
+O	hwAPSpApTypeInfo	1.3.6.1.4.1.2011.6.139.11.1.7.1.8
+O	hwAPSpApZoneName	1.3.6.1.4.1.2011.6.139.11.1.7.1.28
+O	hwAPSpAutoBandwidthSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.32
+O	hwAPSpAutoBandwidthSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpAutoBandwidthSelectSwitch
+O	hwAPSpAutoChannelSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.26
+O	hwAPSpAutoChannelSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpAutoChannelSelectSwitch
+O	hwAPSpAutoTxPowerSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.27
+O	hwAPSpAutoTxPowerSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpAutoTxPowerSelectSwitch
+O	hwAPSpBleProfile	1.3.6.1.4.1.2011.6.139.11.1.7.1.10
+O	hwAPSpBranchGroupName	1.3.6.1.4.1.2011.6.139.11.1.7.1.24
+O	hwAPSpCardConnType	1.3.6.1.4.1.2011.6.139.11.1.75.1.8
+O	hwAPSpCardConnTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpCardConnType
+O	hwAPSpDomainName	1.3.6.1.4.1.2011.6.139.11.1.7.1.27
+O	hwAPSpDomainProfile	1.3.6.1.4.1.2011.6.139.11.1.7.1.4
+O	hwAPSpGroupName	1.3.6.1.4.1.2011.6.139.11.1.7.1.22
+O	hwAPSpIPv4ACList	1.3.6.1.4.1.2011.6.139.11.1.7.1.20
+O	hwAPSpIPv6ACList	1.3.6.1.4.1.2011.6.139.11.1.7.1.21
+O	hwAPSpIoTIndex	1.3.6.1.4.1.2011.6.139.11.1.75.1.1
+O	hwAPSpIoTNetExtPort	1.3.6.1.4.1.2011.6.139.11.1.75.1.11
+O	hwAPSpIoTNetPort	1.3.6.1.4.1.2011.6.139.11.1.75.1.10
+O	hwAPSpIoTNetProtocolType	1.3.6.1.4.1.2011.6.139.11.1.75.1.9
+O	hwAPSpIoTNetProtocolTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpIoTNetProtocolType
+O	hwAPSpIoTNetTCPPort	1.3.6.1.4.1.2011.6.139.11.1.75.1.6
+O	hwAPSpIoTNetUDPPort	1.3.6.1.4.1.2011.6.139.11.1.75.1.4
+O	hwAPSpIoTProfile	1.3.6.1.4.1.2011.6.139.11.1.75.1.3
+O	hwAPSpIoTRowStatus	1.3.6.1.4.1.2011.6.139.11.1.75.1.5
+O	hwAPSpIoTSerialProfile	1.3.6.1.4.1.2011.6.139.11.1.75.1.2
+O	hwAPSpIoTWiredPortProfile	1.3.6.1.4.1.2011.6.139.11.1.75.1.7
+O	hwAPSpLatitude	1.3.6.1.4.1.2011.6.139.11.1.7.1.12
+O	hwAPSpLocation	1.3.6.1.4.1.2011.6.139.11.1.7.1.25
+O	hwAPSpLocationProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.6
+O	hwAPSpLongitude	1.3.6.1.4.1.2011.6.139.11.1.7.1.11
+O	hwAPSpMeshProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.3
+O	hwAPSpMeshWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.10
+O	hwAPSpRadio	1.3.6.1.4.1.2011.6.139.11.1.9.1.1
+O	hwAPSpRadio2gProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.9
+O	hwAPSpRadioAntennaGain	1.3.6.1.4.1.2011.6.139.11.1.9.1.16
+O	hwAPSpRadioApId	1.3.6.1.4.1.2011.6.139.11.1.9.1.24
+O	hwAPSpRadioBandwidth	1.3.6.1.4.1.2011.6.139.11.1.9.1.14
+O	hwAPSpRadioBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpRadioBandwidth
+O	hwAPSpRadioCalibrateFlexibleRadio	1.3.6.1.4.1.2011.6.139.11.1.9.1.31
+O	hwAPSpRadioCalibrateFlexibleRadioDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpRadioCalibrateFlexibleRadio
+O	hwAPSpRadioChannel	1.3.6.1.4.1.2011.6.139.11.1.9.1.13
+O	hwAPSpRadioCoverageDistance	1.3.6.1.4.1.2011.6.139.11.1.9.1.17
+O	hwAPSpRadioEirp	1.3.6.1.4.1.2011.6.139.11.1.9.1.15
+O	hwAPSpRadioFrequency	1.3.6.1.4.1.2011.6.139.11.1.9.1.19
+O	hwAPSpRadioFrequencyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpRadioFrequency
+O	hwAPSpRadioRowStatus	1.3.6.1.4.1.2011.6.139.11.1.9.1.8
+O	hwAPSpRadioSecondChannel	1.3.6.1.4.1.2011.6.139.11.1.9.1.25
+O	hwAPSpRadioSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.12
+O	hwAPSpRadioSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpRadioSwitch
+O	hwAPSpRadioWorkMode	1.3.6.1.4.1.2011.6.139.11.1.9.1.18
+O	hwAPSpRadioWorkModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpRadioWorkMode
+O	hwAPSpReferenceDataAnalysis	1.3.6.1.4.1.2011.6.139.11.1.9.1.33
+O	hwAPSpReferenceDataAnalysisDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpReferenceDataAnalysis
+O	hwAPSpRowStatus	1.3.6.1.4.1.2011.6.139.11.1.7.1.5
+O	hwAPSpSfnRoamBeaconSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.29
+O	hwAPSpSfnRoamBeaconSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpSfnRoamBeaconSwitch
+O	hwAPSpSfnRoamCtsDelay	1.3.6.1.4.1.2011.6.139.11.1.9.1.30
+O	hwAPSpSfnRoamCtsSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.28
+O	hwAPSpSfnRoamCtsSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpSfnRoamCtsSwitch
+O	hwAPSpSiteCode	1.3.6.1.4.1.2011.6.139.11.1.7.1.26
+O	hwAPSpSpectrumAnalysisSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.20
+O	hwAPSpSpectrumAnalysisSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpSpectrumAnalysisSwitch
+O	hwAPSpVapApId	1.3.6.1.4.1.2011.6.139.11.1.10.1.4
+O	hwAPSpVapProfile	1.3.6.1.4.1.2011.6.139.11.1.10.1.2
+O	hwAPSpVapRowStatus	1.3.6.1.4.1.2011.6.139.11.1.10.1.3
+O	hwAPSpVapServiceVlan	1.3.6.1.4.1.2011.6.139.11.1.10.1.5
+O	hwAPSpVapVlanPool	1.3.6.1.4.1.2011.6.139.11.1.10.1.6
+O	hwAPSpWPApId	1.3.6.1.4.1.2011.6.139.11.1.8.1.5
+O	hwAPSpWPInterfaceNum	1.3.6.1.4.1.2011.6.139.11.1.8.1.2
+O	hwAPSpWPInterfaceType	1.3.6.1.4.1.2011.6.139.11.1.8.1.1
+O	hwAPSpWPInterfaceTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpWPInterfaceType
+O	hwAPSpWPProfile	1.3.6.1.4.1.2011.6.139.11.1.8.1.3
+O	hwAPSpWPRowStatus	1.3.6.1.4.1.2011.6.139.11.1.8.1.4
+O	hwAPSpWdsProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.4
+O	hwAPSpWdsWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.9.1.11
+O	hwAPSpWidsAttackDetectEnBmp	1.3.6.1.4.1.2011.6.139.11.1.9.1.22
+O	hwAPSpWidsDeviceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.21
+O	hwAPSpWidsDeviceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpWidsDeviceDetectSwitch
+O	hwAPSpWidsProfile	1.3.6.1.4.1.2011.6.139.11.1.7.1.9
+O	hwAPSpWidsRogueContainSwitch	1.3.6.1.4.1.2011.6.139.11.1.9.1.23
+O	hwAPSpWidsRogueContainSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPSpWidsRogueContainSwitch
+O	hwAPSpWlan	1.3.6.1.4.1.2011.6.139.11.1.10.1.1
+O	hwAPSpecificCardEntry	1.3.6.1.4.1.2011.6.139.11.1.75.1
+O	hwAPSpecificCardTable	1.3.6.1.4.1.2011.6.139.11.1.75
+O	hwAPSpecificEntry	1.3.6.1.4.1.2011.6.139.11.1.7.1
+O	hwAPSpecificRadioEntry	1.3.6.1.4.1.2011.6.139.11.1.9.1
+O	hwAPSpecificRadioTable	1.3.6.1.4.1.2011.6.139.11.1.9
+O	hwAPSpecificTable	1.3.6.1.4.1.2011.6.139.11.1.7
+O	hwAPSpecificVapEntry	1.3.6.1.4.1.2011.6.139.11.1.10.1
+O	hwAPSpecificVapTable	1.3.6.1.4.1.2011.6.139.11.1.10
+O	hwAPSpecificWiredPortEntry	1.3.6.1.4.1.2011.6.139.11.1.8.1
+O	hwAPSpecificWiredPortTable	1.3.6.1.4.1.2011.6.139.11.1.8
+O	hwAPTrafficProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.23.1
+O	hwAPTrafficProfileFilterACLID	1.3.6.1.4.1.2011.6.139.11.1.24.1.3
+O	hwAPTrafficProfileFilterDirection	1.3.6.1.4.1.2011.6.139.11.1.24.1.1
+O	hwAPTrafficProfileFilterDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileFilterDirection
+O	hwAPTrafficProfileFilterEntry	1.3.6.1.4.1.2011.6.139.11.1.24.1
+O	hwAPTrafficProfileFilterRowStatus	1.3.6.1.4.1.2011.6.139.11.1.24.1.4
+O	hwAPTrafficProfileFilterTable	1.3.6.1.4.1.2011.6.139.11.1.24
+O	hwAPTrafficProfileFilterType	1.3.6.1.4.1.2011.6.139.11.1.24.1.2
+O	hwAPTrafficProfileFilterTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileFilterType
+O	hwAPTrafficProfileIGMPSnooping	1.3.6.1.4.1.2011.6.139.11.1.23.1.11
+O	hwAPTrafficProfileIGMPSnoopingDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileIGMPSnooping
+O	hwAPTrafficProfileIGMPSnoopingMaxBandwidth	1.3.6.1.4.1.2011.6.139.11.1.23.1.30
+O	hwAPTrafficProfileIGMPSnoopingMaxUser	1.3.6.1.4.1.2011.6.139.11.1.23.1.31
+O	hwAPTrafficProfileIGMPSnoopingReportSuppress	1.3.6.1.4.1.2011.6.139.11.1.23.1.12
+O	hwAPTrafficProfileIGMPSnoopingReportSuppressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileIGMPSnoopingReportSuppress
+O	hwAPTrafficProfileMcToUc	1.3.6.1.4.1.2011.6.139.11.1.23.1.13
+O	hwAPTrafficProfileMcToUcDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileMcToUc
+O	hwAPTrafficProfileMcToUcDynamicAdatptive	1.3.6.1.4.1.2011.6.139.11.1.23.1.29
+O	hwAPTrafficProfileMcToUcDynamicAdatptiveDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileMcToUcDynamicAdatptive
+O	hwAPTrafficProfileMldSnooping	1.3.6.1.4.1.2011.6.139.11.1.23.1.10
+O	hwAPTrafficProfileMldSnoopingDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileMldSnooping
+O	hwAPTrafficProfileName	1.3.6.1.4.1.2011.6.139.11.1.23.1.1
+O	hwAPTrafficProfileOptimizeBcMcDenyAll	1.3.6.1.4.1.2011.6.139.11.1.23.1.23
+O	hwAPTrafficProfileOptimizeBcMcDenyAllDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeBcMcDenyAll
+O	hwAPTrafficProfileOptimizeBcMcMismatchAct	1.3.6.1.4.1.2011.6.139.11.1.23.1.28
+O	hwAPTrafficProfileOptimizeBcMcMismatchActDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeBcMcMismatchAct
+O	hwAPTrafficProfileOptimizeProxyARP	1.3.6.1.4.1.2011.6.139.11.1.23.1.18
+O	hwAPTrafficProfileOptimizeProxyARPDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeProxyARP
+O	hwAPTrafficProfileOptimizeProxyND	1.3.6.1.4.1.2011.6.139.11.1.23.1.19
+O	hwAPTrafficProfileOptimizeProxyNDDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeProxyND
+O	hwAPTrafficProfileOptimizeStaBridgeForward	1.3.6.1.4.1.2011.6.139.11.1.23.1.24
+O	hwAPTrafficProfileOptimizeStaBridgeForwardDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeStaBridgeForward
+O	hwAPTrafficProfileOptimizeSuppressionBc	1.3.6.1.4.1.2011.6.139.11.1.23.1.14
+O	hwAPTrafficProfileOptimizeSuppressionMc	1.3.6.1.4.1.2011.6.139.11.1.23.1.16
+O	hwAPTrafficProfileOptimizeSuppressionUc	1.3.6.1.4.1.2011.6.139.11.1.23.1.15
+O	hwAPTrafficProfileOptimizeTCPAdjustMSS	1.3.6.1.4.1.2011.6.139.11.1.23.1.17
+O	hwAPTrafficProfileOptimizeUcSendARP	1.3.6.1.4.1.2011.6.139.11.1.23.1.20
+O	hwAPTrafficProfileOptimizeUcSendARPDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeUcSendARP
+O	hwAPTrafficProfileOptimizeUcSendDHCP	1.3.6.1.4.1.2011.6.139.11.1.23.1.22
+O	hwAPTrafficProfileOptimizeUcSendDHCPDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeUcSendDHCP
+O	hwAPTrafficProfileOptimizeUcSendND	1.3.6.1.4.1.2011.6.139.11.1.23.1.21
+O	hwAPTrafficProfileOptimizeUcSendNDDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileOptimizeUcSendND
+O	hwAPTrafficProfilePriority80211eUpMap8021p	1.3.6.1.4.1.2011.6.139.11.1.23.1.33
+O	hwAPTrafficProfilePriority80211eUpMapDscp	1.3.6.1.4.1.2011.6.139.11.1.23.1.4
+O	hwAPTrafficProfilePriority8021pDnMap80211e	1.3.6.1.4.1.2011.6.139.11.1.23.1.34
+O	hwAPTrafficProfilePriorityDscpDnMap80211e	1.3.6.1.4.1.2011.6.139.11.1.23.1.3
+O	hwAPTrafficProfilePriorityDscpUpMap8021p	1.3.6.1.4.1.2011.6.139.11.1.23.1.32
+O	hwAPTrafficProfilePriorityDscpUpMapDscp	1.3.6.1.4.1.2011.6.139.11.1.23.1.27
+O	hwAPTrafficProfilePriorityMapDnTrustMode	1.3.6.1.4.1.2011.6.139.11.1.23.1.2
+O	hwAPTrafficProfilePriorityMapDnTrustModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfilePriorityMapDnTrustMode
+O	hwAPTrafficProfilePriorityMapUpPayloadTrustMode	1.3.6.1.4.1.2011.6.139.11.1.23.1.35
+O	hwAPTrafficProfilePriorityMapUpPayloadTrustModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfilePriorityMapUpPayloadTrustMode
+O	hwAPTrafficProfilePriorityMapUpTrustMode	1.3.6.1.4.1.2011.6.139.11.1.23.1.26
+O	hwAPTrafficProfilePriorityMapUpTrustModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfilePriorityMapUpTrustMode
+O	hwAPTrafficProfileRateLimitClientDn	1.3.6.1.4.1.2011.6.139.11.1.23.1.7
+O	hwAPTrafficProfileRateLimitClientDynamic	1.3.6.1.4.1.2011.6.139.11.1.23.1.37
+O	hwAPTrafficProfileRateLimitClientDynamicDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileRateLimitClientDynamic
+O	hwAPTrafficProfileRateLimitClientDynamicThr	1.3.6.1.4.1.2011.6.139.11.1.23.1.38
+O	hwAPTrafficProfileRateLimitClientUp	1.3.6.1.4.1.2011.6.139.11.1.23.1.6
+O	hwAPTrafficProfileRateLimitVapDn	1.3.6.1.4.1.2011.6.139.11.1.23.1.9
+O	hwAPTrafficProfileRateLimitVapUp	1.3.6.1.4.1.2011.6.139.11.1.23.1.8
+O	hwAPTrafficProfileRemarkACLID	1.3.6.1.4.1.2011.6.139.11.1.82.1.3
+O	hwAPTrafficProfileRemarkDirection	1.3.6.1.4.1.2011.6.139.11.1.82.1.1
+O	hwAPTrafficProfileRemarkDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileRemarkDirection
+O	hwAPTrafficProfileRemarkEntry	1.3.6.1.4.1.2011.6.139.11.1.82.1
+O	hwAPTrafficProfileRemarkIPType	1.3.6.1.4.1.2011.6.139.11.1.82.1.2
+O	hwAPTrafficProfileRemarkIPTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileRemarkIPType
+O	hwAPTrafficProfileRemarkRowStatus	1.3.6.1.4.1.2011.6.139.11.1.82.1.6
+O	hwAPTrafficProfileRemarkTable	1.3.6.1.4.1.2011.6.139.11.1.82
+O	hwAPTrafficProfileRemarkType	1.3.6.1.4.1.2011.6.139.11.1.82.1.4
+O	hwAPTrafficProfileRemarkTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileRemarkType
+O	hwAPTrafficProfileRemarkValue	1.3.6.1.4.1.2011.6.139.11.1.82.1.5
+O	hwAPTrafficProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.23.1.25
+O	hwAPTrafficProfileSvpVoice	1.3.6.1.4.1.2011.6.139.11.1.23.1.36
+O	hwAPTrafficProfileSvpVoiceDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileSvpVoice
+O	hwAPTrafficProfileTable	1.3.6.1.4.1.2011.6.139.11.1.23
+O	hwAPTrafficProfileUserIsolate	1.3.6.1.4.1.2011.6.139.11.1.23.1.5
+O	hwAPTrafficProfileUserIsolateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPTrafficProfileUserIsolate
+O	hwAPWiredPortDot1xClientProfileName	1.3.6.1.4.1.2011.6.139.11.1.13.1.31
+O	hwAPWiredPortPortLinkProfileName	1.3.6.1.4.1.2011.6.139.11.1.13.1.2
+O	hwAPWiredPortProfileArpBindCheck	1.3.6.1.4.1.2011.6.139.11.1.13.1.16
+O	hwAPWiredPortProfileArpBindCheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileArpBindCheck
+O	hwAPWiredPortProfileDhcpTrust	1.3.6.1.4.1.2011.6.139.11.1.13.1.11
+O	hwAPWiredPortProfileDhcpTrustDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileDhcpTrust
+O	hwAPWiredPortProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.13.1
+O	hwAPWiredPortProfileIGMPSnooping	1.3.6.1.4.1.2011.6.139.11.1.13.1.22
+O	hwAPWiredPortProfileIGMPSnoopingDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileIGMPSnooping
+O	hwAPWiredPortProfileIpBindCheck	1.3.6.1.4.1.2011.6.139.11.1.13.1.15
+O	hwAPWiredPortProfileIpBindCheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileIpBindCheck
+O	hwAPWiredPortProfileLearnAddress	1.3.6.1.4.1.2011.6.139.11.1.13.1.14
+O	hwAPWiredPortProfileLearnAddressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileLearnAddress
+O	hwAPWiredPortProfileLearnIpv6Address	1.3.6.1.4.1.2011.6.139.11.1.13.1.23
+O	hwAPWiredPortProfileLearnIpv6AddressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileLearnIpv6Address
+O	hwAPWiredPortProfileMLDSnooping	1.3.6.1.4.1.2011.6.139.11.1.13.1.24
+O	hwAPWiredPortProfileMLDSnoopingDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileMLDSnooping
+O	hwAPWiredPortProfileName	1.3.6.1.4.1.2011.6.139.11.1.13.1.1
+O	hwAPWiredPortProfileNdTrust	1.3.6.1.4.1.2011.6.139.11.1.13.1.12
+O	hwAPWiredPortProfileNdTrustDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileNdTrust
+O	hwAPWiredPortProfilePortDesc	1.3.6.1.4.1.2011.6.139.11.1.13.1.3
+O	hwAPWiredPortProfilePortEthTrunkID	1.3.6.1.4.1.2011.6.139.11.1.13.1.4
+O	hwAPWiredPortProfilePortForwardMode	1.3.6.1.4.1.2011.6.139.11.1.13.1.30
+O	hwAPWiredPortProfilePortForwardModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortForwardMode
+O	hwAPWiredPortProfilePortMode	1.3.6.1.4.1.2011.6.139.11.1.13.1.6
+O	hwAPWiredPortProfilePortModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortMode
+O	hwAPWiredPortProfilePortSTPSwitch	1.3.6.1.4.1.2011.6.139.11.1.13.1.5
+O	hwAPWiredPortProfilePortSTPSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortSTPSwitch
+O	hwAPWiredPortProfilePortSec	1.3.6.1.4.1.2011.6.139.11.1.13.1.26
+O	hwAPWiredPortProfilePortSecDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortSec
+O	hwAPWiredPortProfilePortSecMACMaxNum	1.3.6.1.4.1.2011.6.139.11.1.13.1.27
+O	hwAPWiredPortProfilePortSecProtectAction	1.3.6.1.4.1.2011.6.139.11.1.13.1.29
+O	hwAPWiredPortProfilePortSecProtectActionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortSecProtectAction
+O	hwAPWiredPortProfilePortSecStickyMac	1.3.6.1.4.1.2011.6.139.11.1.13.1.28
+O	hwAPWiredPortProfilePortSecStickyMacDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfilePortSecStickyMac
+O	hwAPWiredPortProfilePortVlanPvid	1.3.6.1.4.1.2011.6.139.11.1.13.1.7
+O	hwAPWiredPortProfilePortVlanTagged	1.3.6.1.4.1.2011.6.139.11.1.13.1.8
+O	hwAPWiredPortProfilePortVlanUntagged	1.3.6.1.4.1.2011.6.139.11.1.13.1.9
+O	hwAPWiredPortProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.13.1.13
+O	hwAPWiredPortProfileSTPAutoShutdown	1.3.6.1.4.1.2011.6.139.11.1.13.1.17
+O	hwAPWiredPortProfileSTPAutoShutdownDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileSTPAutoShutdown
+O	hwAPWiredPortProfileSTPAutoShutdownRecoveryTime	1.3.6.1.4.1.2011.6.139.11.1.13.1.18
+O	hwAPWiredPortProfileTable	1.3.6.1.4.1.2011.6.139.11.1.13
+O	hwAPWiredPortProfileTrafficFilterAclID	1.3.6.1.4.1.2011.6.139.11.1.14.1.3
+O	hwAPWiredPortProfileTrafficFilterDirection	1.3.6.1.4.1.2011.6.139.11.1.14.1.1
+O	hwAPWiredPortProfileTrafficFilterDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileTrafficFilterDirection
+O	hwAPWiredPortProfileTrafficFilterEntry	1.3.6.1.4.1.2011.6.139.11.1.14.1
+O	hwAPWiredPortProfileTrafficFilterRowStatus	1.3.6.1.4.1.2011.6.139.11.1.14.1.4
+O	hwAPWiredPortProfileTrafficFilterTable	1.3.6.1.4.1.2011.6.139.11.1.14
+O	hwAPWiredPortProfileTrafficFilterType	1.3.6.1.4.1.2011.6.139.11.1.14.1.2
+O	hwAPWiredPortProfileTrafficFilterTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileTrafficFilterType
+O	hwAPWiredPortProfileTrafficOptimizeSuppressionBc	1.3.6.1.4.1.2011.6.139.11.1.13.1.19
+O	hwAPWiredPortProfileTrafficOptimizeSuppressionMc	1.3.6.1.4.1.2011.6.139.11.1.13.1.21
+O	hwAPWiredPortProfileTrafficOptimizeSuppressionUc	1.3.6.1.4.1.2011.6.139.11.1.13.1.20
+O	hwAPWiredPortProfileTrafficOptimizeTcpAdjustMss	1.3.6.1.4.1.2011.6.139.11.1.13.1.25
+O	hwAPWiredPortProfileTrafficRemarkACLID	1.3.6.1.4.1.2011.6.139.11.1.81.1.3
+O	hwAPWiredPortProfileTrafficRemarkDirection	1.3.6.1.4.1.2011.6.139.11.1.81.1.1
+O	hwAPWiredPortProfileTrafficRemarkDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileTrafficRemarkDirection
+O	hwAPWiredPortProfileTrafficRemarkEntry	1.3.6.1.4.1.2011.6.139.11.1.81.1
+O	hwAPWiredPortProfileTrafficRemarkIPType	1.3.6.1.4.1.2011.6.139.11.1.81.1.2
+O	hwAPWiredPortProfileTrafficRemarkIPTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileTrafficRemarkIPType
+O	hwAPWiredPortProfileTrafficRemarkRowStatus	1.3.6.1.4.1.2011.6.139.11.1.81.1.6
+O	hwAPWiredPortProfileTrafficRemarkTable	1.3.6.1.4.1.2011.6.139.11.1.81
+O	hwAPWiredPortProfileTrafficRemarkType	1.3.6.1.4.1.2011.6.139.11.1.81.1.4
+O	hwAPWiredPortProfileTrafficRemarkTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileTrafficRemarkType
+O	hwAPWiredPortProfileTrafficRemarkValue	1.3.6.1.4.1.2011.6.139.11.1.81.1.5
+O	hwAPWiredPortProfileUserIsolate	1.3.6.1.4.1.2011.6.139.11.1.13.1.10
+O	hwAPWiredPortProfileUserIsolateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAPWiredPortProfileUserIsolate
+O	hwAirScanChannelSet	1.3.6.1.4.1.2011.6.139.11.1.19.1.4
+O	hwAirScanChannelSetDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAirScanChannelSet
+O	hwAirScanEnhancement	1.3.6.1.4.1.2011.6.139.11.1.19.1.9
+O	hwAirScanEnhancementDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAirScanEnhancement
+O	hwAirScanInterval	1.3.6.1.4.1.2011.6.139.11.1.19.1.3
+O	hwAirScanPeriod	1.3.6.1.4.1.2011.6.139.11.1.19.1.2
+O	hwAirScanProfilRowStatus	1.3.6.1.4.1.2011.6.139.11.1.19.1.5
+O	hwAirScanProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.19.1
+O	hwAirScanProfileName	1.3.6.1.4.1.2011.6.139.11.1.19.1.1
+O	hwAirScanProfileTable	1.3.6.1.4.1.2011.6.139.11.1.19
+O	hwAirScanSwitch	1.3.6.1.4.1.2011.6.139.11.1.19.1.8
+O	hwAirScanSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAirScanSwitch
+O	hwAirScanVideoAware	1.3.6.1.4.1.2011.6.139.11.1.19.1.7
+O	hwAirScanVideoAwareDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAirScanVideoAware
+O	hwAirScanVoiceAware	1.3.6.1.4.1.2011.6.139.11.1.19.1.6
+O	hwAirScanVoiceAwareDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwAirScanVoiceAware
+O	hwApAuthObjects	1.3.6.1.4.1.2011.6.139.11.1.2
+O	hwApProfAlarmRestrictionPeriod	1.3.6.1.4.1.2011.6.139.11.1.12.1.26
+O	hwApProfAlarmRestrictionSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.25
+O	hwApProfAlarmRestrictionSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfAlarmRestrictionSwitch
+O	hwApProfAntennaOutputMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.48
+O	hwApProfAntennaOutputModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfAntennaOutputMode
+O	hwApProfBackupLinkIPv4	1.3.6.1.4.1.2011.6.139.11.1.12.1.63
+O	hwApProfBackupLinkIPv6	1.3.6.1.4.1.2011.6.139.11.1.12.1.64
+O	hwApProfBcSuppresionAutoDetectThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.85
+O	hwApProfBroadcastSuppressionAllEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.75
+O	hwApProfBroadcastSuppressionAllEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfBroadcastSuppressionAllEnable
+O	hwApProfBroadcastSuppressionArpEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.67
+O	hwApProfBroadcastSuppressionArpEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfBroadcastSuppressionArpEnable
+O	hwApProfBroadcastSuppressionArpThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.68
+O	hwApProfBroadcastSuppressionIgmpEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.69
+O	hwApProfBroadcastSuppressionIgmpEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfBroadcastSuppressionIgmpEnable
+O	hwApProfBroadcastSuppressionIgmpThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.70
+O	hwApProfBroadcastSuppressionNdEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.71
+O	hwApProfBroadcastSuppressionNdEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfBroadcastSuppressionNdEnable
+O	hwApProfBroadcastSuppressionNdThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.72
+O	hwApProfBroadcastSuppressionOtherEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.73
+O	hwApProfBroadcastSuppressionOtherEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfBroadcastSuppressionOtherEnable
+O	hwApProfBroadcastSuppressionOtherThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.74
+O	hwApProfCapwapDtlsDataSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.76
+O	hwApProfCapwapDtlsDataSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfCapwapDtlsDataSwitch
+O	hwApProfCardConnectType	1.3.6.1.4.1.2011.6.139.11.1.12.1.82
+O	hwApProfCardConnectTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfCardConnectType
+O	hwApProfChannelLoadMode	1.3.6.1.4.1.2011.6.139.11.1.11.1.8
+O	hwApProfChannelLoadModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfChannelLoadMode
+O	hwApProfConsoleBLEMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.88
+O	hwApProfConsoleBLEModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfConsoleBLEMode
+O	hwApProfConsoleSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.21
+O	hwApProfConsoleSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfConsoleSwitch
+O	hwApProfCpuUsageThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.18
+O	hwApProfDhcpv4Option12	1.3.6.1.4.1.2011.6.139.11.1.12.1.84
+O	hwApProfDhcpv4Option12Definition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfDhcpv4Option12
+O	hwApProfDiskUsageThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.89
+O	hwApProfDynamicBlackListAgingTime	1.3.6.1.4.1.2011.6.139.11.1.12.1.47
+O	hwApProfEapResponseMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.34
+O	hwApProfEapResponseModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfEapResponseMode
+O	hwApProfEapResponseTransform	1.3.6.1.4.1.2011.6.139.11.1.12.1.35
+O	hwApProfEapResponseTransformDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfEapResponseTransform
+O	hwApProfEapResponseUnicastMac	1.3.6.1.4.1.2011.6.139.11.1.12.1.36
+O	hwApProfEapStartMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.31
+O	hwApProfEapStartModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfEapStartMode
+O	hwApProfEapStartTransform	1.3.6.1.4.1.2011.6.139.11.1.12.1.32
+O	hwApProfEapStartTransformDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfEapStartTransform
+O	hwApProfEapStartUnicastMac	1.3.6.1.4.1.2011.6.139.11.1.12.1.33
+O	hwApProfHighTempApEnvironmentThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.97
+O	hwApProfHighTempCpuThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.98
+O	hwApProfHighTempNpThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.99
+O	hwApProfHighTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.11
+O	hwApProfIGMPSnoopingGroupEntry	1.3.6.1.4.1.2011.6.139.11.1.80.1
+O	hwApProfIGMPSnoopingGroupTable	1.3.6.1.4.1.2011.6.139.11.1.80
+O	hwApProfKeepServiceSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.27
+O	hwApProfKeepServiceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfKeepServiceSwitch
+O	hwApProfLedOffTimeRange	1.3.6.1.4.1.2011.6.139.11.1.12.1.65
+O	hwApProfLedSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.5
+O	hwApProfLedSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfLedSwitch
+O	hwApProfLldpAdminStatus	1.3.6.1.4.1.2011.6.139.11.1.12.1.38
+O	hwApProfLldpAdminStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfLldpAdminStatus
+O	hwApProfLldpInterval	1.3.6.1.4.1.2011.6.139.11.1.12.1.41
+O	hwApProfLldpReportEnable	1.3.6.1.4.1.2011.6.139.11.1.12.1.83
+O	hwApProfLldpReportEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfLldpReportEnable
+O	hwApProfLldpReportInterval	1.3.6.1.4.1.2011.6.139.11.1.12.1.42
+O	hwApProfLldpRestartDelay	1.3.6.1.4.1.2011.6.139.11.1.12.1.37
+O	hwApProfLldpRetransDelay	1.3.6.1.4.1.2011.6.139.11.1.12.1.39
+O	hwApProfLldpRetransHoldMultiplier	1.3.6.1.4.1.2011.6.139.11.1.12.1.40
+O	hwApProfLogRecordLevel	1.3.6.1.4.1.2011.6.139.11.1.12.1.22
+O	hwApProfLogRecordLevelDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfLogRecordLevel
+O	hwApProfLogServerIp	1.3.6.1.4.1.2011.6.139.11.1.12.1.23
+O	hwApProfLogServerIpv6	1.3.6.1.4.1.2011.6.139.11.1.12.1.24
+O	hwApProfLogServerPort	1.3.6.1.4.1.2011.6.139.11.1.12.1.90
+O	hwApProfLowTempApEnvironmentThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.100
+O	hwApProfLowTempCpuThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.101
+O	hwApProfLowTempNpThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.102
+O	hwApProfLowTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.12
+O	hwApProfManagementVlan	1.3.6.1.4.1.2011.6.139.11.1.12.1.10
+O	hwApProfMaxStaNum	1.3.6.1.4.1.2011.6.139.11.1.12.1.6
+O	hwApProfMcSuppresionAutoDetectThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.86
+O	hwApProfMemoryUsageThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.17
+O	hwApProfMeshRole	1.3.6.1.4.1.2011.6.139.11.1.12.1.8
+O	hwApProfMeshRoleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfMeshRole
+O	hwApProfMppActiveReselectionSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.49
+O	hwApProfMppActiveReselectionSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfMppActiveReselectionSwitch
+O	hwApProfMtu	1.3.6.1.4.1.2011.6.139.11.1.12.1.7
+O	hwApProfOpHRxPowerThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.13
+O	hwApProfOpHTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.15
+O	hwApProfOpLRxPowerThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.14
+O	hwApProfOpLTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.16
+O	hwApProfPkiCertFileName	1.3.6.1.4.1.2011.6.139.11.1.12.1.95
+O	hwApProfPkiCertFilePassword	1.3.6.1.4.1.2011.6.139.11.1.12.1.96
+O	hwApProfPkiCertFileType	1.3.6.1.4.1.2011.6.139.11.1.12.1.94
+O	hwApProfPkiCertFileTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfPkiCertFileType
+O	hwApProfPoeAfInrushSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.59
+O	hwApProfPoeAfInrushSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfPoeAfInrushSwitch
+O	hwApProfPoeHighInrushSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.60
+O	hwApProfPoeHighInrushSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfPoeHighInrushSwitch
+O	hwApProfPoeMaxPower	1.3.6.1.4.1.2011.6.139.11.1.12.1.56
+O	hwApProfPoePowerReserved	1.3.6.1.4.1.2011.6.139.11.1.12.1.57
+O	hwApProfPoePowerThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.58
+O	hwApProfPrimaryLinkIPv4	1.3.6.1.4.1.2011.6.139.11.1.12.1.61
+O	hwApProfPrimaryLinkIPv6	1.3.6.1.4.1.2011.6.139.11.1.12.1.62
+O	hwApProfProtectACIp	1.3.6.1.4.1.2011.6.139.11.1.12.1.29
+O	hwApProfProtectACIpv6	1.3.6.1.4.1.2011.6.139.11.1.12.1.30
+O	hwApProfProtectLinkSwitchEchoProbeTime	1.3.6.1.4.1.2011.6.139.11.1.12.1.79
+O	hwApProfProtectLinkSwitchGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.81
+O	hwApProfProtectLinkSwitchMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.78
+O	hwApProfProtectLinkSwitchModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfProtectLinkSwitchMode
+O	hwApProfProtectLinkSwitchStartThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.80
+O	hwApProfProtectPriority	1.3.6.1.4.1.2011.6.139.11.1.12.1.28
+O	hwApProfRowStatus	1.3.6.1.4.1.2011.6.139.11.1.12.1.45
+O	hwApProfSFTPSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.46
+O	hwApProfSFTPSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfSFTPSwitch
+O	hwApProfSTelnetSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.20
+O	hwApProfSTelnetSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfSTelnetSwitch
+O	hwApProfSampleTime	1.3.6.1.4.1.2011.6.139.11.1.12.1.4
+O	hwApProfSpectrumNonWifiDeviceAgingTime	1.3.6.1.4.1.2011.6.139.11.1.12.1.55
+O	hwApProfSpectrumServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.12.1.50
+O	hwApProfSpectrumServerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.12.1.51
+O	hwApProfSpectrumServerPort	1.3.6.1.4.1.2011.6.139.11.1.12.1.52
+O	hwApProfSpectrumViaACPort	1.3.6.1.4.1.2011.6.139.11.1.12.1.54
+O	hwApProfSpectrumViaACSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.53
+O	hwApProfSpectrumViaACSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfSpectrumViaACSwitch
+O	hwApProfStaAccessMode	1.3.6.1.4.1.2011.6.139.11.1.12.1.43
+O	hwApProfStaAccessModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfStaAccessMode
+O	hwApProfStaAccessModeProfile	1.3.6.1.4.1.2011.6.139.11.1.12.1.44
+O	hwApProfStaArpNDProxyBeforeAssoc	1.3.6.1.4.1.2011.6.139.11.1.12.1.92
+O	hwApProfStaArpNDProxyBeforeAssocDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfStaArpNDProxyBeforeAssoc
+O	hwApProfStatInterval	1.3.6.1.4.1.2011.6.139.11.1.12.1.3
+O	hwApProfStationConnectivityDetectStaMac	1.3.6.1.4.1.2011.6.139.11.1.97.1.1
+O	hwApProfStationConnectivityDetectStaMacEntry	1.3.6.1.4.1.2011.6.139.11.1.97.1
+O	hwApProfStationConnectivityDetectStaMacRowStatus	1.3.6.1.4.1.2011.6.139.11.1.97.1.2
+O	hwApProfStationConnectivityDetectStaMacTable	1.3.6.1.4.1.2011.6.139.11.1.97
+O	hwApProfStationConnectivityDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.91
+O	hwApProfStationConnectivityDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfStationConnectivityDetectSwitch
+O	hwApProfTelnetSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.19
+O	hwApProfTelnetSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfTelnetSwitch
+O	hwApProfTemporaryManagement	1.3.6.1.4.1.2011.6.139.11.1.12.1.9
+O	hwApProfTemporaryManagementDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfTemporaryManagement
+O	hwApProfTemporaryManagementPsk	1.3.6.1.4.1.2011.6.139.11.1.12.1.77
+O	hwApProfUcSuppresionAutoDetectThreshold	1.3.6.1.4.1.2011.6.139.11.1.12.1.87
+O	hwApProfUcSuppressionAutoDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.93
+O	hwApProfUcSuppressionAutoDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfUcSuppressionAutoDetectSwitch
+O	hwApProfUsbSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.66
+O	hwApProfUsbSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApProfUsbSwitch
+O	hwApPwdIsExpired	1.3.6.1.4.1.2011.6.139.11.1.1.18.7
+O	hwApPwdIsExpiredDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApPwdIsExpired
+O	hwApPwdIsOrginal	1.3.6.1.4.1.2011.6.139.11.1.1.18.8
+O	hwApPwdIsOrginalDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApPwdIsOrginal
+O	hwApPwdPolicyAlertBefore	1.3.6.1.4.1.2011.6.139.11.1.1.18.4
+O	hwApPwdPolicyAlertOriginal	1.3.6.1.4.1.2011.6.139.11.1.1.18.5
+O	hwApPwdPolicyAlertOriginalDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApPwdPolicyAlertOriginal
+O	hwApPwdPolicyEnable	1.3.6.1.4.1.2011.6.139.11.1.1.18.1
+O	hwApPwdPolicyEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApPwdPolicyEnable
+O	hwApPwdPolicyExpire	1.3.6.1.4.1.2011.6.139.11.1.1.18.2
+O	hwApPwdPolicyHistoryRecordNum	1.3.6.1.4.1.2011.6.139.11.1.1.18.3
+O	hwApPwdSetTime	1.3.6.1.4.1.2011.6.139.11.1.1.18.6
+O	hwApSysBCMCSuppressionEntry	1.3.6.1.4.1.2011.6.139.11.1.95.1
+O	hwApSysBCMCSuppressionPktType	1.3.6.1.4.1.2011.6.139.11.1.95.1.1
+O	hwApSysBCMCSuppressionPktTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApSysBCMCSuppressionPktType
+O	hwApSysBCMCSuppressionRowStatus	1.3.6.1.4.1.2011.6.139.11.1.95.1.4
+O	hwApSysBCMCSuppressionSwitch	1.3.6.1.4.1.2011.6.139.11.1.95.1.2
+O	hwApSysBCMCSuppressionSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApSysBCMCSuppressionSwitch
+O	hwApSysBCMCSuppressionTable	1.3.6.1.4.1.2011.6.139.11.1.95
+O	hwApSysBCMCSuppressionThreshold	1.3.6.1.4.1.2011.6.139.11.1.95.1.3
+O	hwApSystemProfName	1.3.6.1.4.1.2011.6.139.11.1.12.1.1
+O	hwApSystemProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.12.1
+O	hwApSystemProfileNPCapwapReassemblySwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.104
+O	hwApSystemProfileNPCapwapReassemblySwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApSystemProfileNPCapwapReassemblySwitch
+O	hwApSystemProfileNPFastForwardingSwitch	1.3.6.1.4.1.2011.6.139.11.1.12.1.103
+O	hwApSystemProfileNPFastForwardingSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwApSystemProfileNPFastForwardingSwitch
+O	hwApSystemProfileTable	1.3.6.1.4.1.2011.6.139.11.1.12
+O	hwApSystemWmiIndex	1.3.6.1.4.1.2011.6.139.11.1.92.1.1
+O	hwApSystemWmiProfile	1.3.6.1.4.1.2011.6.139.11.1.92.1.2
+O	hwApSystemWmiProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.92.1
+O	hwApSystemWmiProfileTable	1.3.6.1.4.1.2011.6.139.11.1.92
+O	hwApSystemWmiRowStatus	1.3.6.1.4.1.2011.6.139.11.1.92.1.3
+O	hwBleProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.73.1
+O	hwBleProfileTable	1.3.6.1.4.1.2011.6.139.11.1.73
+O	hwBranchGroupAPNumber	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.3
+O	hwBranchGroupEntry	1.3.6.1.4.1.2011.6.139.11.1.88.1.1
+O	hwBranchGroupFileLoadFailedAP	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.13
+O	hwBranchGroupFileLoadOper	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.11
+O	hwBranchGroupFileLoadOperDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwBranchGroupFileLoadOper
+O	hwBranchGroupFileLoadPercent	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.12
+O	hwBranchGroupFileStatus	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.4
+O	hwBranchGroupFileStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwBranchGroupFileStatus
+O	hwBranchGroupName	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.1
+O	hwBranchGroupRowStatus	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.14
+O	hwBranchGroupServerCAFileName	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.7
+O	hwBranchGroupServerCertFileName	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.6
+O	hwBranchGroupServerCertFileType	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.5
+O	hwBranchGroupServerCertFileTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwBranchGroupServerCertFileType
+O	hwBranchGroupServerPSKFileName	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.9
+O	hwBranchGroupServerPSKPassword	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.10
+O	hwBranchGroupServerPSKType	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.8
+O	hwBranchGroupServerPSKTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwBranchGroupServerPSKType
+O	hwBranchGroupTable	1.3.6.1.4.1.2011.6.139.11.1.88.1
+O	hwBranchGroupUserAccountNumber	1.3.6.1.4.1.2011.6.139.11.1.88.1.1.2
+O	hwCellularNetworkProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.46.1
+O	hwCellularNetworkProfileName	1.3.6.1.4.1.2011.6.139.11.1.46.1.1
+O	hwCellularNetworkProfilePlmnIDList	1.3.6.1.4.1.2011.6.139.11.1.46.1.2
+O	hwCellularNetworkProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.46.1.3
+O	hwCellularNetworkProfileTable	1.3.6.1.4.1.2011.6.139.11.1.46
+O	hwConnectionCapabilityEsp	1.3.6.1.4.1.2011.6.139.11.1.47.1.2
+O	hwConnectionCapabilityEspDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityEsp
+O	hwConnectionCapabilityIcmp	1.3.6.1.4.1.2011.6.139.11.1.47.1.3
+O	hwConnectionCapabilityIcmpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityIcmp
+O	hwConnectionCapabilityProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.47.1
+O	hwConnectionCapabilityProfileName	1.3.6.1.4.1.2011.6.139.11.1.47.1.1
+O	hwConnectionCapabilityProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.47.1.13
+O	hwConnectionCapabilityProfileTable	1.3.6.1.4.1.2011.6.139.11.1.47
+O	hwConnectionCapabilityTcpFtp	1.3.6.1.4.1.2011.6.139.11.1.47.1.4
+O	hwConnectionCapabilityTcpFtpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpFtp
+O	hwConnectionCapabilityTcpHttp	1.3.6.1.4.1.2011.6.139.11.1.47.1.5
+O	hwConnectionCapabilityTcpHttpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpHttp
+O	hwConnectionCapabilityTcpPptpVpn	1.3.6.1.4.1.2011.6.139.11.1.47.1.6
+O	hwConnectionCapabilityTcpPptpVpnDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpPptpVpn
+O	hwConnectionCapabilityTcpSsh	1.3.6.1.4.1.2011.6.139.11.1.47.1.7
+O	hwConnectionCapabilityTcpSshDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpSsh
+O	hwConnectionCapabilityTcpTlsVpn	1.3.6.1.4.1.2011.6.139.11.1.47.1.8
+O	hwConnectionCapabilityTcpTlsVpnDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpTlsVpn
+O	hwConnectionCapabilityTcpVoip	1.3.6.1.4.1.2011.6.139.11.1.47.1.9
+O	hwConnectionCapabilityTcpVoipDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityTcpVoip
+O	hwConnectionCapabilityUdpIke2Port4500	1.3.6.1.4.1.2011.6.139.11.1.47.1.10
+O	hwConnectionCapabilityUdpIke2Port4500Definition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityUdpIke2Port4500
+O	hwConnectionCapabilityUdpIke2Port500	1.3.6.1.4.1.2011.6.139.11.1.47.1.11
+O	hwConnectionCapabilityUdpIke2Port500Definition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityUdpIke2Port500
+O	hwConnectionCapabilityUdpVoip	1.3.6.1.4.1.2011.6.139.11.1.47.1.12
+O	hwConnectionCapabilityUdpVoipDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwConnectionCapabilityUdpVoip
+O	hwCountryCode	1.3.6.1.4.1.2011.6.139.11.1.11.1.2
+O	hwDcaChannel2GChannelSet	1.3.6.1.4.1.2011.6.139.11.1.11.1.5
+O	hwDcaChannel5GBandwidth	1.3.6.1.4.1.2011.6.139.11.1.11.1.3
+O	hwDcaChannel5GBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwDcaChannel5GBandwidth
+O	hwDcaChannel5GChannelSet	1.3.6.1.4.1.2011.6.139.11.1.11.1.4
+O	hwFatApAntennaOutputMode	1.3.6.1.4.1.2011.6.139.11.1.60.1.11
+O	hwFatApAntennaOutputModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApAntennaOutputMode
+O	hwFatApAutoBandwidthSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.25
+O	hwFatApAutoBandwidthSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApAutoBandwidthSelectSwitch
+O	hwFatApAutoChannelSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.22
+O	hwFatApAutoChannelSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApAutoChannelSelectSwitch
+O	hwFatApAutoTxPowerSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.23
+O	hwFatApAutoTxPowerSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApAutoTxPowerSelectSwitch
+O	hwFatApCalibrateFlexibleRadioSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.24
+O	hwFatApCalibrateFlexibleRadioSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApCalibrateFlexibleRadioSwitch
+O	hwFatApChannelLoadMode	1.3.6.1.4.1.2011.6.139.11.1.60.1.12
+O	hwFatApChannelLoadModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApChannelLoadMode
+O	hwFatApConfigObjects	1.3.6.1.4.1.2011.6.139.11.1.60
+O	hwFatApCountryCode	1.3.6.1.4.1.2011.6.139.11.1.60.1.1
+O	hwFatApDcaChannel2GChannelSet	1.3.6.1.4.1.2011.6.139.11.1.60.1.9
+O	hwFatApDcaChannel5GBandwidth	1.3.6.1.4.1.2011.6.139.11.1.60.1.7
+O	hwFatApDcaChannel5GBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApDcaChannel5GBandwidth
+O	hwFatApDcaChannel5GChannelSet	1.3.6.1.4.1.2011.6.139.11.1.60.1.8
+O	hwFatApDynamicBlackAgingTime	1.3.6.1.4.1.2011.6.139.11.1.60.1.10
+O	hwFatApGlobalConfig	1.3.6.1.4.1.2011.6.139.11.1.60.1
+O	hwFatApHighTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.60.1.5
+O	hwFatApLocationProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.7
+O	hwFatApLowTempThreshold	1.3.6.1.4.1.2011.6.139.11.1.60.1.6
+O	hwFatApMaxStaNum	1.3.6.1.4.1.2011.6.139.11.1.60.1.2
+O	hwFatApMeshWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.9
+O	hwFatApRadio	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.1
+O	hwFatApRadio0Frequency	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.2
+O	hwFatApRadio0FrequencyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApRadio0Frequency
+O	hwFatApRadio2gProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.3
+O	hwFatApRadio5gProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.4
+O	hwFatApRadioAntennaGain	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.15
+O	hwFatApRadioBandwidth	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.13
+O	hwFatApRadioBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApRadioBandwidth
+O	hwFatApRadioChannel	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.12
+O	hwFatApRadioCoverageDistance	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.16
+O	hwFatApRadioEirp	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.14
+O	hwFatApRadioEntry	1.3.6.1.4.1.2011.6.139.11.1.60.2.1
+O	hwFatApRadioId	1.3.6.1.4.1.2011.6.139.11.1.60.3.1.2
+O	hwFatApRadioIdxMeshWlistProfile	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.3
+O	hwFatApRadioIdxSecondChannel	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.6
+O	hwFatApRadioMeshProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.5
+O	hwFatApRadioRowStatus	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.8
+O	hwFatApRadioSecondChannel	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.21
+O	hwFatApRadioServiceIdx	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.1
+O	hwFatApRadioServiceIdxBandwidth	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.5
+O	hwFatApRadioServiceIdxBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApRadioServiceIdxBandwidth
+O	hwFatApRadioServiceIdxChannel	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.4
+O	hwFatApRadioServiceIdxEntry	1.3.6.1.4.1.2011.6.139.11.1.60.4.1
+O	hwFatApRadioServiceIdxMeshProf	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.2
+O	hwFatApRadioServiceIdxRowStatus	1.3.6.1.4.1.2011.6.139.11.1.60.4.1.7
+O	hwFatApRadioServiceIdxTable	1.3.6.1.4.1.2011.6.139.11.1.60.4
+O	hwFatApRadioSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.11
+O	hwFatApRadioSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApRadioSwitch
+O	hwFatApRadioTable	1.3.6.1.4.1.2011.6.139.11.1.60.2
+O	hwFatApRadioWorkMode	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.17
+O	hwFatApRadioWorkModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApRadioWorkMode
+O	hwFatApReferenceDataAnalysis	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.26
+O	hwFatApReferenceDataAnalysisDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApReferenceDataAnalysis
+O	hwFatApStaAccessMode	1.3.6.1.4.1.2011.6.139.11.1.60.1.3
+O	hwFatApStaAccessModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApStaAccessMode
+O	hwFatApStaAccessModePorfile	1.3.6.1.4.1.2011.6.139.11.1.60.1.4
+O	hwFatApStaArpNDProxyBeforeAssoc	1.3.6.1.4.1.2011.6.139.11.1.60.1.13
+O	hwFatApStaArpNDProxyBeforeAssocDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApStaArpNDProxyBeforeAssoc
+O	hwFatApVapEntry	1.3.6.1.4.1.2011.6.139.11.1.60.3.1
+O	hwFatApVapProfile	1.3.6.1.4.1.2011.6.139.11.1.60.3.1.3
+O	hwFatApVapProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.60.3.1.4
+O	hwFatApVapTable	1.3.6.1.4.1.2011.6.139.11.1.60.3
+O	hwFatApWdsWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.10
+O	hwFatApWidsAttackDetectEnBmp	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.19
+O	hwFatApWidsDeviceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.18
+O	hwFatApWidsDeviceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApWidsDeviceDetectSwitch
+O	hwFatApWidsRogueContainSwitch	1.3.6.1.4.1.2011.6.139.11.1.60.2.1.20
+O	hwFatApWidsRogueContainSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwFatApWidsRogueContainSwitch
+O	hwFatApWlanId	1.3.6.1.4.1.2011.6.139.11.1.60.3.1.1
+O	hwHighwayApMemberEntry	1.3.6.1.4.1.2011.6.139.11.1.90.2.1
+O	hwHighwayApMemberTable	1.3.6.1.4.1.2011.6.139.11.1.90.2
+O	hwHighwayDeloyType	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.5
+O	hwHighwayDeloyTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHighwayDeloyType
+O	hwHighwayDirection	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.2
+O	hwHighwayDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHighwayDirection
+O	hwHighwayMaxRoamDistance	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.8
+O	hwHighwayMemberName	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.4
+O	hwHighwayMemberRowStatus	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.15
+O	hwHighwayMemberStatus	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.9
+O	hwHighwayMemberStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHighwayMemberStatus
+O	hwHighwayMemberType	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.3
+O	hwHighwayMemberTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHighwayMemberType
+O	hwHighwayMinRoamDistance	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.7
+O	hwHighwayNextMemberName	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.6
+O	hwHighwayObjects	1.3.6.1.4.1.2011.6.139.11.1.90
+O	hwHighwayProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.90.1.1
+O	hwHighwayProfileName	1.3.6.1.4.1.2011.6.139.11.1.90.1.1.1
+O	hwHighwayProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.90.1.1.10
+O	hwHighwayProfileTable	1.3.6.1.4.1.2011.6.139.11.1.90.1
+O	hwHighwayRadioType	1.3.6.1.4.1.2011.6.139.11.1.90.2.1.1
+O	hwHighwayRadioTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHighwayRadioType
+O	hwHighwayStationMinSpeed	1.3.6.1.4.1.2011.6.139.11.1.90.1.1.2
+O	hwHotspot2CarryP2PCrossConnectInfo	1.3.6.1.4.1.2011.6.139.11.1.45.1.11
+O	hwHotspot2CarryP2PCrossConnectInfoDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHotspot2CarryP2PCrossConnectInfo
+O	hwHotspot2CellularNetworkProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.12
+O	hwHotspot2ConnectionCapabilityProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.13
+O	hwHotspot2Hessid	1.3.6.1.4.1.2011.6.139.11.1.45.1.6
+O	hwHotspot2IPv4AddressAvail	1.3.6.1.4.1.2011.6.139.11.1.45.1.7
+O	hwHotspot2IPv6AddressAvail	1.3.6.1.4.1.2011.6.139.11.1.45.1.8
+O	hwHotspot2InternetAccess	1.3.6.1.4.1.2011.6.139.11.1.45.1.3
+O	hwHotspot2InternetAccessDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwHotspot2InternetAccess
+O	hwHotspot2NaiRealmProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.17
+O	hwHotspot2NetworkAuthenType	1.3.6.1.4.1.2011.6.139.11.1.45.1.9
+O	hwHotspot2NetworkType	1.3.6.1.4.1.2011.6.139.11.1.45.1.2
+O	hwHotspot2OperatingClassProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.15
+O	hwHotspot2OperatorDomainProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.16
+O	hwHotspot2OperatorNameProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.14
+O	hwHotspot2ProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.45.1
+O	hwHotspot2ProfileName	1.3.6.1.4.1.2011.6.139.11.1.45.1.1
+O	hwHotspot2ProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.45.1.20
+O	hwHotspot2ProfileTable	1.3.6.1.4.1.2011.6.139.11.1.45
+O	hwHotspot2RedirectUrl	1.3.6.1.4.1.2011.6.139.11.1.45.1.10
+O	hwHotspot2RoamingConsortiumProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.19
+O	hwHotspot2VenueGroupCode	1.3.6.1.4.1.2011.6.139.11.1.45.1.4
+O	hwHotspot2VenueNameProfile	1.3.6.1.4.1.2011.6.139.11.1.45.1.18
+O	hwHotspot2VenueTypeCode	1.3.6.1.4.1.2011.6.139.11.1.45.1.5
+O	hwIDIndexedAPSp5gRadioProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.2
+O	hwIDIndexedAPSpAutoBandwidthSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.29
+O	hwIDIndexedAPSpAutoBandwidthSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpAutoBandwidthSelectSwitch
+O	hwIDIndexedAPSpAutoChannelSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.23
+O	hwIDIndexedAPSpAutoChannelSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpAutoChannelSelectSwitch
+O	hwIDIndexedAPSpAutoTxPowerSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.24
+O	hwIDIndexedAPSpAutoTxPowerSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpAutoTxPowerSelectSwitch
+O	hwIDIndexedAPSpLocationProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.5
+O	hwIDIndexedAPSpMeshProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.3
+O	hwIDIndexedAPSpMeshWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.7
+O	hwIDIndexedAPSpRadio	1.3.6.1.4.1.2011.6.139.11.1.71.1.1
+O	hwIDIndexedAPSpRadio2gProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.6
+O	hwIDIndexedAPSpRadioAntennaGain	1.3.6.1.4.1.2011.6.139.11.1.71.1.13
+O	hwIDIndexedAPSpRadioBandwidth	1.3.6.1.4.1.2011.6.139.11.1.71.1.11
+O	hwIDIndexedAPSpRadioBandwidthDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpRadioBandwidth
+O	hwIDIndexedAPSpRadioCalibrateFlexibleRadio	1.3.6.1.4.1.2011.6.139.11.1.71.1.28
+O	hwIDIndexedAPSpRadioCalibrateFlexibleRadioDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpRadioCalibrateFlexibleRadio
+O	hwIDIndexedAPSpRadioChannel	1.3.6.1.4.1.2011.6.139.11.1.71.1.10
+O	hwIDIndexedAPSpRadioCoverageDistance	1.3.6.1.4.1.2011.6.139.11.1.71.1.14
+O	hwIDIndexedAPSpRadioEirp	1.3.6.1.4.1.2011.6.139.11.1.71.1.12
+O	hwIDIndexedAPSpRadioFrequency	1.3.6.1.4.1.2011.6.139.11.1.71.1.16
+O	hwIDIndexedAPSpRadioFrequencyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpRadioFrequency
+O	hwIDIndexedAPSpRadioRowStatus	1.3.6.1.4.1.2011.6.139.11.1.71.1.21
+O	hwIDIndexedAPSpRadioSecondChannel	1.3.6.1.4.1.2011.6.139.11.1.71.1.22
+O	hwIDIndexedAPSpRadioSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.9
+O	hwIDIndexedAPSpRadioSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpRadioSwitch
+O	hwIDIndexedAPSpRadioWorkMode	1.3.6.1.4.1.2011.6.139.11.1.71.1.15
+O	hwIDIndexedAPSpRadioWorkModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpRadioWorkMode
+O	hwIDIndexedAPSpReferenceDataAnalysis	1.3.6.1.4.1.2011.6.139.11.1.71.1.30
+O	hwIDIndexedAPSpReferenceDataAnalysisDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpReferenceDataAnalysis
+O	hwIDIndexedAPSpSfnRoamBeaconSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.26
+O	hwIDIndexedAPSpSfnRoamBeaconSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpSfnRoamBeaconSwitch
+O	hwIDIndexedAPSpSfnRoamCtsDelay	1.3.6.1.4.1.2011.6.139.11.1.71.1.27
+O	hwIDIndexedAPSpSfnRoamCtsSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.25
+O	hwIDIndexedAPSpSfnRoamCtsSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpSfnRoamCtsSwitch
+O	hwIDIndexedAPSpSpectrumAnalysisSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.17
+O	hwIDIndexedAPSpSpectrumAnalysisSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpSpectrumAnalysisSwitch
+O	hwIDIndexedAPSpVapProfile	1.3.6.1.4.1.2011.6.139.11.1.72.1.2
+O	hwIDIndexedAPSpVapRowStatus	1.3.6.1.4.1.2011.6.139.11.1.72.1.3
+O	hwIDIndexedAPSpVapServiceVlan	1.3.6.1.4.1.2011.6.139.11.1.72.1.4
+O	hwIDIndexedAPSpVapVlanPool	1.3.6.1.4.1.2011.6.139.11.1.72.1.5
+O	hwIDIndexedAPSpWPInterfaceNum	1.3.6.1.4.1.2011.6.139.11.1.70.1.2
+O	hwIDIndexedAPSpWPInterfaceType	1.3.6.1.4.1.2011.6.139.11.1.70.1.1
+O	hwIDIndexedAPSpWPInterfaceTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpWPInterfaceType
+O	hwIDIndexedAPSpWPProfile	1.3.6.1.4.1.2011.6.139.11.1.70.1.3
+O	hwIDIndexedAPSpWPRowStatus	1.3.6.1.4.1.2011.6.139.11.1.70.1.4
+O	hwIDIndexedAPSpWdsProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.4
+O	hwIDIndexedAPSpWdsWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.71.1.8
+O	hwIDIndexedAPSpWidsAttackDetectEnBmp	1.3.6.1.4.1.2011.6.139.11.1.71.1.19
+O	hwIDIndexedAPSpWidsDeviceDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.18
+O	hwIDIndexedAPSpWidsDeviceDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpWidsDeviceDetectSwitch
+O	hwIDIndexedAPSpWidsRogueContainSwitch	1.3.6.1.4.1.2011.6.139.11.1.71.1.20
+O	hwIDIndexedAPSpWidsRogueContainSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIDIndexedAPSpWidsRogueContainSwitch
+O	hwIDIndexedAPSpWlan	1.3.6.1.4.1.2011.6.139.11.1.72.1.1
+O	hwIDIndexedAPSpecificRadioEntry	1.3.6.1.4.1.2011.6.139.11.1.71.1
+O	hwIDIndexedAPSpecificRadioTable	1.3.6.1.4.1.2011.6.139.11.1.71
+O	hwIDIndexedAPSpecificVapEntry	1.3.6.1.4.1.2011.6.139.11.1.72.1
+O	hwIDIndexedAPSpecificVapTable	1.3.6.1.4.1.2011.6.139.11.1.72
+O	hwIDIndexedAPSpecificWiredPortEntry	1.3.6.1.4.1.2011.6.139.11.1.70.1
+O	hwIDIndexedAPSpecificWiredPortTable	1.3.6.1.4.1.2011.6.139.11.1.70
+O	hwIoTProfileAntennaStatus	1.3.6.1.4.1.2011.6.139.11.1.77.1.7
+O	hwIoTProfileAntennaStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIoTProfileAntennaStatus
+O	hwIoTProfileConfigAgentPermitIp	1.3.6.1.4.1.2011.6.139.11.1.77.1.2
+O	hwIoTProfileConfigAgentPermitMaskLen	1.3.6.1.4.1.2011.6.139.11.1.77.1.3
+O	hwIoTProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.77.1
+O	hwIoTProfileManagementServerDomain	1.3.6.1.4.1.2011.6.139.11.1.78.1.5
+O	hwIoTProfileManagementServerEntry	1.3.6.1.4.1.2011.6.139.11.1.78.1
+O	hwIoTProfileManagementServerIndex	1.3.6.1.4.1.2011.6.139.11.1.78.1.1
+O	hwIoTProfileManagementServerIp	1.3.6.1.4.1.2011.6.139.11.1.78.1.2
+O	hwIoTProfileManagementServerPort	1.3.6.1.4.1.2011.6.139.11.1.78.1.3
+O	hwIoTProfileManagementServerRowStatus	1.3.6.1.4.1.2011.6.139.11.1.78.1.4
+O	hwIoTProfileManagementServerTable	1.3.6.1.4.1.2011.6.139.11.1.78
+O	hwIoTProfileName	1.3.6.1.4.1.2011.6.139.11.1.77.1.1
+O	hwIoTProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.77.1.5
+O	hwIoTProfileShareKey	1.3.6.1.4.1.2011.6.139.11.1.77.1.4
+O	hwIoTProfileTable	1.3.6.1.4.1.2011.6.139.11.1.77
+O	hwIoTProfileType	1.3.6.1.4.1.2011.6.139.11.1.77.1.6
+O	hwIoTProfileTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIoTProfileType
+O	hwIoTSerialFrameFormat	1.3.6.1.4.1.2011.6.139.11.1.76.1.5
+O	hwIoTSerialFrameFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIoTSerialFrameFormat
+O	hwIoTSerialFrameLength	1.3.6.1.4.1.2011.6.139.11.1.76.1.6
+O	hwIoTSerialFrameStart	1.3.6.1.4.1.2011.6.139.11.1.76.1.7
+O	hwIoTSerialFrameStop	1.3.6.1.4.1.2011.6.139.11.1.76.1.8
+O	hwIoTSerialParity	1.3.6.1.4.1.2011.6.139.11.1.76.1.3
+O	hwIoTSerialParityDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIoTSerialParity
+O	hwIoTSerialProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.76.1
+O	hwIoTSerialProfileName	1.3.6.1.4.1.2011.6.139.11.1.76.1.1
+O	hwIoTSerialProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.76.1.9
+O	hwIoTSerialProfileTable	1.3.6.1.4.1.2011.6.139.11.1.76
+O	hwIoTSerialSpeed	1.3.6.1.4.1.2011.6.139.11.1.76.1.2
+O	hwIoTSerialStopbits	1.3.6.1.4.1.2011.6.139.11.1.76.1.4
+O	hwIoTSerialStopbitsDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwIoTSerialStopbits
+O	hwLocationAeroscoutCompoundTime	1.3.6.1.4.1.2011.6.139.11.1.43.1.7
+O	hwLocationAeroscoutMuSwitch	1.3.6.1.4.1.2011.6.139.11.1.43.1.3
+O	hwLocationAeroscoutMuSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationAeroscoutMuSwitch
+O	hwLocationAeroscoutServerPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.4
+O	hwLocationAeroscoutTagSwitch	1.3.6.1.4.1.2011.6.139.11.1.43.1.2
+O	hwLocationAeroscoutTagSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationAeroscoutTagSwitch
+O	hwLocationAeroscoutViaACPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.6
+O	hwLocationAeroscoutViaACSwitch	1.3.6.1.4.1.2011.6.139.11.1.43.1.5
+O	hwLocationAeroscoutViaACSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationAeroscoutViaACSwitch
+O	hwLocationCollectLocationDataRSSIThreshold	1.3.6.1.4.1.2011.6.139.11.1.43.1.48
+O	hwLocationCollectLocationDataSwitch	1.3.6.1.4.1.2011.6.139.11.1.43.1.47
+O	hwLocationCollectLocationDataSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationCollectLocationDataSwitch
+O	hwLocationEkahauServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.43.1.9
+O	hwLocationEkahauServerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.43.1.10
+O	hwLocationEkahauServerPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.11
+O	hwLocationEkahauTagEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.8
+O	hwLocationEkahauTagEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationEkahauTagEnable
+O	hwLocationEkahauViaACEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.12
+O	hwLocationEkahauViaACEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationEkahauViaACEnable
+O	hwLocationEkahauViaACPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.13
+O	hwLocationPaiboIV	1.3.6.1.4.1.2011.6.139.11.1.43.1.32
+O	hwLocationPaiboMuEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.25
+O	hwLocationPaiboMuEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationPaiboMuEnable
+O	hwLocationPaiboPSK	1.3.6.1.4.1.2011.6.139.11.1.43.1.31
+O	hwLocationPaiboReportFrequency	1.3.6.1.4.1.2011.6.139.11.1.43.1.26
+O	hwLocationPaiboServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.43.1.27
+O	hwLocationPaiboServerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.43.1.28
+O	hwLocationPaiboServerPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.29
+O	hwLocationPaiboViaACPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.30
+O	hwLocationPrivateMUVersion	1.3.6.1.4.1.2011.6.139.11.1.43.1.33
+O	hwLocationPrivateMuEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.16
+O	hwLocationPrivateMuEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationPrivateMuEnable
+O	hwLocationPrivateProtocol	1.3.6.1.4.1.2011.6.139.11.1.43.1.35
+O	hwLocationPrivateProtocolDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationPrivateProtocol
+O	hwLocationPrivateReportFrequency	1.3.6.1.4.1.2011.6.139.11.1.43.1.22
+O	hwLocationPrivateSSLPolicyName	1.3.6.1.4.1.2011.6.139.11.1.43.1.36
+O	hwLocationPrivateServerAddressDomain	1.3.6.1.4.1.2011.6.139.11.1.43.1.34
+O	hwLocationPrivateServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.43.1.17
+O	hwLocationPrivateServerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.43.1.18
+O	hwLocationPrivateServerPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.19
+O	hwLocationPrivateViaACEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.20
+O	hwLocationPrivateViaACEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationPrivateViaACEnable
+O	hwLocationPrivateViaACPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.21
+O	hwLocationProfileAeroscoutShareKey	1.3.6.1.4.1.2011.6.139.11.1.43.1.24
+O	hwLocationProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.43.1
+O	hwLocationProfileName	1.3.6.1.4.1.2011.6.139.11.1.43.1.1
+O	hwLocationProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.43.1.23
+O	hwLocationProfileTable	1.3.6.1.4.1.2011.6.139.11.1.43
+O	hwLocationSourceIPAddress	1.3.6.1.4.1.2011.6.139.11.1.43.1.14
+O	hwLocationSourceIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.43.1.15
+O	hwLocationSurFilterCompress	1.3.6.1.4.1.2011.6.139.11.1.43.1.46
+O	hwLocationSurFilterCompressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationSurFilterCompress
+O	hwLocationSurFilterDataSourceID	1.3.6.1.4.1.2011.6.139.11.1.43.1.45
+O	hwLocationSurFilterMuEnable	1.3.6.1.4.1.2011.6.139.11.1.43.1.37
+O	hwLocationSurFilterMuEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationSurFilterMuEnable
+O	hwLocationSurFilterPassword	1.3.6.1.4.1.2011.6.139.11.1.43.1.44
+O	hwLocationSurFilterReportFrequency	1.3.6.1.4.1.2011.6.139.11.1.43.1.38
+O	hwLocationSurFilterReportProtocol	1.3.6.1.4.1.2011.6.139.11.1.43.1.39
+O	hwLocationSurFilterReportProtocolDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwLocationSurFilterReportProtocol
+O	hwLocationSurFilterServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.43.1.40
+O	hwLocationSurFilterServerPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.41
+O	hwLocationSurFilterUserName	1.3.6.1.4.1.2011.6.139.11.1.43.1.43
+O	hwLocationSurFilterViaACPort	1.3.6.1.4.1.2011.6.139.11.1.43.1.42
+O	hwNAIRealmEapAuthenID	1.3.6.1.4.1.2011.6.139.11.1.51.1.4
+O	hwNAIRealmEapAuthenPara	1.3.6.1.4.1.2011.6.139.11.1.51.1.5
+O	hwNAIRealmEapMethodType	1.3.6.1.4.1.2011.6.139.11.1.51.1.3
+O	hwNAIRealmName	1.3.6.1.4.1.2011.6.139.11.1.51.1.2
+O	hwNAIRealmProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.51.1
+O	hwNAIRealmProfileListEntry	1.3.6.1.4.1.2011.6.139.11.1.61.1
+O	hwNAIRealmProfileListProfileName	1.3.6.1.4.1.2011.6.139.11.1.61.1.1
+O	hwNAIRealmProfileListRowStatus	1.3.6.1.4.1.2011.6.139.11.1.61.1.2
+O	hwNAIRealmProfileListTable	1.3.6.1.4.1.2011.6.139.11.1.61
+O	hwNAIRealmProfileName	1.3.6.1.4.1.2011.6.139.11.1.51.1.1
+O	hwNAIRealmProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.51.1.6
+O	hwNAIRealmProfileTable	1.3.6.1.4.1.2011.6.139.11.1.51
+O	hwOperatorClassIndicationList	1.3.6.1.4.1.2011.6.139.11.1.49.1.2
+O	hwOperatorClassProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.49.1
+O	hwOperatorClassProfileName	1.3.6.1.4.1.2011.6.139.11.1.49.1.1
+O	hwOperatorClassProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.49.1.3
+O	hwOperatorClassProfileTable	1.3.6.1.4.1.2011.6.139.11.1.49
+O	hwOperatorDomainNameList	1.3.6.1.4.1.2011.6.139.11.1.50.1.2
+O	hwOperatorDomainNameProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.50.1
+O	hwOperatorDomainNameProfileName	1.3.6.1.4.1.2011.6.139.11.1.50.1.1
+O	hwOperatorDomainNameProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.50.1.3
+O	hwOperatorDomainNameProfileTable	1.3.6.1.4.1.2011.6.139.11.1.50
+O	hwOperatorFriendlyNameList	1.3.6.1.4.1.2011.6.139.11.1.48.1.3
+O	hwOperatorNameLanguageCodeList	1.3.6.1.4.1.2011.6.139.11.1.48.1.2
+O	hwOperatorNameProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.48.1
+O	hwOperatorNameProfileName	1.3.6.1.4.1.2011.6.139.11.1.48.1.1
+O	hwOperatorNameProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.48.1.4
+O	hwOperatorNameProfileTable	1.3.6.1.4.1.2011.6.139.11.1.48
+O	hwRadio2GProfileAmsduSwitch	1.3.6.1.4.1.2011.6.139.11.1.16.1.74
+O	hwRadio2GProfileAmsduSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRadio2GProfileAmsduSwitch
+O	hwRegulatoryDomainProfilRowStatus	1.3.6.1.4.1.2011.6.139.11.1.11.1.6
+O	hwRegulatoryDomainProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.11.1
+O	hwRegulatoryDomainProfileName	1.3.6.1.4.1.2011.6.139.11.1.11.1.1
+O	hwRegulatoryDomainProfileTable	1.3.6.1.4.1.2011.6.139.11.1.11
+O	hwRoamingConsortiumOIInBeaconList	1.3.6.1.4.1.2011.6.139.11.1.53.1.3
+O	hwRoamingConsortiumOIList	1.3.6.1.4.1.2011.6.139.11.1.53.1.2
+O	hwRoamingConsortiumProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.53.1
+O	hwRoamingConsortiumProfileName	1.3.6.1.4.1.2011.6.139.11.1.53.1.1
+O	hwRoamingConsortiumProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.53.1.4
+O	hwRoamingConsortiumProfileTable	1.3.6.1.4.1.2011.6.139.11.1.53
+O	hwRrmAirtimeFairSchduleSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.5
+O	hwRrmAirtimeFairSchduleSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmAirtimeFairSchduleSwitch
+O	hwRrmAutoChannelSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.2
+O	hwRrmAutoChannelSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmAutoChannelSelectSwitch
+O	hwRrmAutoTxPowerSelectSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.3
+O	hwRrmAutoTxPowerSelectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmAutoTxPowerSelectSwitch
+O	hwRrmBandSteerClientBandsExpire	1.3.6.1.4.1.2011.6.139.11.1.18.1.17
+O	hwRrmBandSteerDenyThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.14
+O	hwRrmBandSteerLbClientThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.15
+O	hwRrmBandSteerLbGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.16
+O	hwRrmBandSteerSNRThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.35
+O	hwRrmBssColorSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.81
+O	hwRrmBssColorSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmBssColorSwitch
+O	hwRrmCalibrate5gMaxTxPwr	1.3.6.1.4.1.2011.6.139.11.1.18.1.76
+O	hwRrmCalibrate5gMinTxPwr	1.3.6.1.4.1.2011.6.139.11.1.18.1.77
+O	hwRrmCalibrateCoverageThr	1.3.6.1.4.1.2011.6.139.11.1.18.1.39
+O	hwRrmCalibrateMaxTxPwr	1.3.6.1.4.1.2011.6.139.11.1.18.1.40
+O	hwRrmCalibrateMinTxPwr	1.3.6.1.4.1.2011.6.139.11.1.18.1.41
+O	hwRrmCalibrateNoiseFloorThr	1.3.6.1.4.1.2011.6.139.11.1.18.1.42
+O	hwRrmDFSRecoverDelayTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.44
+O	hwRrmDFSSmartSelectionSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.43
+O	hwRrmDFSSmartSelectionSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmDFSSmartSelectionSwitch
+O	hwRrmDynamicEdcaSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.6
+O	hwRrmDynamicEdcaSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmDynamicEdcaSwitch
+O	hwRrmDynamicEdcaThresholdBE	1.3.6.1.4.1.2011.6.139.11.1.18.1.75
+O	hwRrmErrRateCheckInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.48
+O	hwRrmErrRateCheckTrafficThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.49
+O	hwRrmErrRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.4
+O	hwRrmHighDensityAmcOptimizeSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.60
+O	hwRrmHighDensityAmcOptimizeSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmHighDensityAmcOptimizeSwitch
+O	hwRrmInterferenceImmuneSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.80
+O	hwRrmInterferenceImmuneSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmInterferenceImmuneSwitch
+O	hwRrmLbBtmFailTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.68
+O	hwRrmLbDeauthFailTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.67
+O	hwRrmLbProbeReportInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.66
+O	hwRrmLbRssiDiffGap	1.3.6.1.4.1.2011.6.139.11.1.18.1.72
+O	hwRrmLbSteerAuthRestrictThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.71
+O	hwRrmLbSteerProbeRestrictThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.70
+O	hwRrmLbSteerRestrictTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.69
+O	hwRrmLinkMeasurementSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.79
+O	hwRrmLinkMeasurementSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmLinkMeasurementSwitch
+O	hwRrmLoadBalanceChUtilGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.37
+O	hwRrmLoadBalanceChUtilStartThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.38
+O	hwRrmLoadBalanceClientThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.19
+O	hwRrmLoadBalanceDenyThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.21
+O	hwRrmLoadBalanceGapStaNumThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.65
+O	hwRrmLoadBalanceGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.20
+O	hwRrmLoadBalanceMode	1.3.6.1.4.1.2011.6.139.11.1.18.1.36
+O	hwRrmLoadBalanceModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmLoadBalanceMode
+O	hwRrmLoadBalanceRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.50
+O	hwRrmLoadBalanceSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.18
+O	hwRrmLoadBalanceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmLoadBalanceSwitch
+O	hwRrmMultimediaAirOptimize	1.3.6.1.4.1.2011.6.139.11.1.18.1.59
+O	hwRrmMultimediaAirOptimizeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmMultimediaAirOptimize
+O	hwRrmMultimediaOptimizedThresholdVideo	1.3.6.1.4.1.2011.6.139.11.1.18.1.62
+O	hwRrmMultimediaOptimizedThresholdVoice	1.3.6.1.4.1.2011.6.139.11.1.18.1.61
+O	hwRrmProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.18.1
+O	hwRrmProfileName	1.3.6.1.4.1.2011.6.139.11.1.18.1.1
+O	hwRrmProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.18.1.30
+O	hwRrmProfileTable	1.3.6.1.4.1.2011.6.139.11.1.18
+O	hwRrmSmartRoamAdvancedScan	1.3.6.1.4.1.2011.6.139.11.1.18.1.73
+O	hwRrmSmartRoamAdvancedScanDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSmartRoamAdvancedScan
+O	hwRrmSmartRoamCheckType	1.3.6.1.4.1.2011.6.139.11.1.18.1.22
+O	hwRrmSmartRoamCheckTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSmartRoamCheckType
+O	hwRrmSmartRoamQuickKickoffBackOffTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.74
+O	hwRrmSmartRoamQuickKickoffCheckType	1.3.6.1.4.1.2011.6.139.11.1.18.1.64
+O	hwRrmSmartRoamQuickKickoffCheckTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSmartRoamQuickKickoffCheckType
+O	hwRrmSmartRoamQuickKickoffRateThr	1.3.6.1.4.1.2011.6.139.11.1.18.1.33
+O	hwRrmSmartRoamQuickKickoffSNRCheckInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.45
+O	hwRrmSmartRoamQuickKickoffSNRPNObserveTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.46
+O	hwRrmSmartRoamQuickKickoffSNRPNQualifyTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.47
+O	hwRrmSmartRoamQuickKickoffSnrThr	1.3.6.1.4.1.2011.6.139.11.1.18.1.34
+O	hwRrmSmartRoamQuickKickoffSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.63
+O	hwRrmSmartRoamQuickKickoffSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSmartRoamQuickKickoffSwitch
+O	hwRrmSmartRoamRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.25
+O	hwRrmSmartRoamSnrCheckInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.28
+O	hwRrmSmartRoamSnrHighLevelMargin	1.3.6.1.4.1.2011.6.139.11.1.18.1.26
+O	hwRrmSmartRoamSnrLowLevelMargin	1.3.6.1.4.1.2011.6.139.11.1.18.1.27
+O	hwRrmSmartRoamSnrThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.24
+O	hwRrmSmartRoamSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.23
+O	hwRrmSmartRoamSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSmartRoamSwitch
+O	hwRrmSmartRoamUnableRoamExpireTime	1.3.6.1.4.1.2011.6.139.11.1.18.1.29
+O	hwRrmSpatialReuseSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.82
+O	hwRrmSpatialReuseSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmSpatialReuseSwitch
+O	hwRrmTpcRequestSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.78
+O	hwRrmTpcRequestSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmTpcRequestSwitch
+O	hwRrmUacChannelUtiAccessThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.31
+O	hwRrmUacChannelUtiRoamThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.32
+O	hwRrmUacClientNumAccessThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.11
+O	hwRrmUacClientNumRoamThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.12
+O	hwRrmUacClientSnrThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.8
+O	hwRrmUacLimitClientSnrSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.7
+O	hwRrmUacLimitClientSnrSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmUacLimitClientSnrSwitch
+O	hwRrmUacPolicySwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.9
+O	hwRrmUacPolicySwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmUacPolicySwitch
+O	hwRrmUacPolicyType	1.3.6.1.4.1.2011.6.139.11.1.18.1.10
+O	hwRrmUacPolicyTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmUacPolicyType
+O	hwRrmUacReachThresholdHideSsidSwitch	1.3.6.1.4.1.2011.6.139.11.1.18.1.13
+O	hwRrmUacReachThresholdHideSsidSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwRrmUacReachThresholdHideSsidSwitch
+O	hwSACProfRowStatus	1.3.6.1.4.1.2011.6.139.11.1.54.1.4
+O	hwSACProfUserStat	1.3.6.1.4.1.2011.6.139.11.1.54.1.2
+O	hwSACProfUserStatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSACProfUserStat
+O	hwSACProfVapStat	1.3.6.1.4.1.2011.6.139.11.1.54.1.3
+O	hwSACProfVapStatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSACProfVapStat
+O	hwSACProfileActCarCir	1.3.6.1.4.1.2011.6.139.11.1.55.1.6
+O	hwSACProfileActProtocolGrpName	1.3.6.1.4.1.2011.6.139.11.1.55.1.4
+O	hwSACProfileActProtocolName	1.3.6.1.4.1.2011.6.139.11.1.55.1.3
+O	hwSACProfileActProtocolType	1.3.6.1.4.1.2011.6.139.11.1.55.1.2
+O	hwSACProfileActProtocolTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSACProfileActProtocolType
+O	hwSACProfileActRemark8021pValue	1.3.6.1.4.1.2011.6.139.11.1.55.1.8
+O	hwSACProfileActRemarkDscpValue	1.3.6.1.4.1.2011.6.139.11.1.55.1.7
+O	hwSACProfileActionEntry	1.3.6.1.4.1.2011.6.139.11.1.55.1
+O	hwSACProfileActionIndex	1.3.6.1.4.1.2011.6.139.11.1.55.1.1
+O	hwSACProfileActionRowstatus	1.3.6.1.4.1.2011.6.139.11.1.55.1.9
+O	hwSACProfileActionTable	1.3.6.1.4.1.2011.6.139.11.1.55
+O	hwSACProfileActionType	1.3.6.1.4.1.2011.6.139.11.1.55.1.5
+O	hwSACProfileActionTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSACProfileActionType
+O	hwSACProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.54.1
+O	hwSACProfileName	1.3.6.1.4.1.2011.6.139.11.1.54.1.1
+O	hwSACProfileTable	1.3.6.1.4.1.2011.6.139.11.1.54
+O	hwSecurityPMF	1.3.6.1.4.1.2011.6.139.11.1.22.1.38
+O	hwSecurityPolicy	1.3.6.1.4.1.2011.6.139.11.1.22.1.2
+O	hwSecurityPolicyDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityPolicy
+O	hwSecurityProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.22.1
+O	hwSecurityProfileName	1.3.6.1.4.1.2011.6.139.11.1.22.1.1
+O	hwSecurityProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.22.1.39
+O	hwSecurityProfileTable	1.3.6.1.4.1.2011.6.139.11.1.22
+O	hwSecurityWapiAcCertFileName	1.3.6.1.4.1.2011.6.139.11.1.22.1.20
+O	hwSecurityWapiAcPfxPassword	1.3.6.1.4.1.2011.6.139.11.1.22.1.24
+O	hwSecurityWapiAcPrvKeyFileName	1.3.6.1.4.1.2011.6.139.11.1.22.1.21
+O	hwSecurityWapiAcPrvKeyPassword	1.3.6.1.4.1.2011.6.139.11.1.22.1.25
+O	hwSecurityWapiAsuCertFileName	1.3.6.1.4.1.2011.6.139.11.1.22.1.19
+O	hwSecurityWapiAsuIpAddress	1.3.6.1.4.1.2011.6.139.11.1.22.1.17
+O	hwSecurityWapiAsuPfxPassword	1.3.6.1.4.1.2011.6.139.11.1.22.1.23
+O	hwSecurityWapiBkLifetime	1.3.6.1.4.1.2011.6.139.11.1.22.1.28
+O	hwSecurityWapiBkThreshold	1.3.6.1.4.1.2011.6.139.11.1.22.1.27
+O	hwSecurityWapiCertRetransCount	1.3.6.1.4.1.2011.6.139.11.1.22.1.26
+O	hwSecurityWapiIssuerCertFileName	1.3.6.1.4.1.2011.6.139.11.1.22.1.18
+O	hwSecurityWapiIssuerPfxPassword	1.3.6.1.4.1.2011.6.139.11.1.22.1.22
+O	hwSecurityWapiMskRetansCount	1.3.6.1.4.1.2011.6.139.11.1.22.1.36
+O	hwSecurityWapiMskUpdateInterval	1.3.6.1.4.1.2011.6.139.11.1.22.1.34
+O	hwSecurityWapiMskUpdateMethod	1.3.6.1.4.1.2011.6.139.11.1.22.1.30
+O	hwSecurityWapiMskUpdateMethodDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWapiMskUpdateMethod
+O	hwSecurityWapiMskUpdatePackets	1.3.6.1.4.1.2011.6.139.11.1.22.1.35
+O	hwSecurityWapiPsk	1.3.6.1.4.1.2011.6.139.11.1.22.1.16
+O	hwSecurityWapiPskMode	1.3.6.1.4.1.2011.6.139.11.1.22.1.15
+O	hwSecurityWapiPskModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWapiPskMode
+O	hwSecurityWapiSATimeout	1.3.6.1.4.1.2011.6.139.11.1.22.1.37
+O	hwSecurityWapiUskRetansCount	1.3.6.1.4.1.2011.6.139.11.1.22.1.33
+O	hwSecurityWapiUskUpdateInterval	1.3.6.1.4.1.2011.6.139.11.1.22.1.31
+O	hwSecurityWapiUskUpdateMethod	1.3.6.1.4.1.2011.6.139.11.1.22.1.29
+O	hwSecurityWapiUskUpdateMethodDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWapiUskUpdateMethod
+O	hwSecurityWapiUskUpdatePackets	1.3.6.1.4.1.2011.6.139.11.1.22.1.32
+O	hwSecurityWepDefaultKeyId	1.3.6.1.4.1.2011.6.139.11.1.22.1.9
+O	hwSecurityWepDot1xMode	1.3.6.1.4.1.2011.6.139.11.1.22.1.40
+O	hwSecurityWepEncrypt	1.3.6.1.4.1.2011.6.139.11.1.22.1.3
+O	hwSecurityWepPsk1	1.3.6.1.4.1.2011.6.139.11.1.22.1.5
+O	hwSecurityWepPsk2	1.3.6.1.4.1.2011.6.139.11.1.22.1.6
+O	hwSecurityWepPsk3	1.3.6.1.4.1.2011.6.139.11.1.22.1.7
+O	hwSecurityWepPsk4	1.3.6.1.4.1.2011.6.139.11.1.22.1.8
+O	hwSecurityWepPskMode	1.3.6.1.4.1.2011.6.139.11.1.22.1.4
+O	hwSecurityWpaEncrypt	1.3.6.1.4.1.2011.6.139.11.1.22.1.10
+O	hwSecurityWpaEncryptDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWpaEncrypt
+O	hwSecurityWpaPsk	1.3.6.1.4.1.2011.6.139.11.1.22.1.12
+O	hwSecurityWpaPskMode	1.3.6.1.4.1.2011.6.139.11.1.22.1.11
+O	hwSecurityWpaPskModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWpaPskMode
+O	hwSecurityWpaPtkUpdateInterval	1.3.6.1.4.1.2011.6.139.11.1.22.1.14
+O	hwSecurityWpaPtkUpdateSwitch	1.3.6.1.4.1.2011.6.139.11.1.22.1.13
+O	hwSecurityWpaPtkUpdateSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSecurityWpaPtkUpdateSwitch
+O	hwSfnRoamCheckBetterSnrTimes	1.3.6.1.4.1.2011.6.139.11.1.18.1.56
+O	hwSfnRoamCheckGapRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.55
+O	hwSfnRoamCheckHighThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.51
+O	hwSfnRoamCheckInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.57
+O	hwSfnRoamCheckLowThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.52
+O	hwSfnRoamCheckRssiAccumulateThreshold	1.3.6.1.4.1.2011.6.139.11.1.18.1.53
+O	hwSfnRoamCheckStaHoldingTimes	1.3.6.1.4.1.2011.6.139.11.1.18.1.54
+O	hwSfnRoamReportInterval	1.3.6.1.4.1.2011.6.139.11.1.18.1.58
+O	hwSoftgreDestinationIPAddress	1.3.6.1.4.1.2011.6.139.11.1.68.1.2
+O	hwSoftgreDestinationIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.68.1.3
+O	hwSoftgreKeepaliveFlag	1.3.6.1.4.1.2011.6.139.11.1.68.1.4
+O	hwSoftgreKeepaliveFlagDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSoftgreKeepaliveFlag
+O	hwSoftgreKeepalivePeriod	1.3.6.1.4.1.2011.6.139.11.1.68.1.5
+O	hwSoftgreKeepaliveRetryTimes	1.3.6.1.4.1.2011.6.139.11.1.68.1.6
+O	hwSoftgreProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.34
+O	hwSoftgreProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.68.1
+O	hwSoftgreProfileName	1.3.6.1.4.1.2011.6.139.11.1.68.1.1
+O	hwSoftgreProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.68.1.7
+O	hwSoftgreProfileTable	1.3.6.1.4.1.2011.6.139.11.1.68
+O	hwSoftgreUntaggedVlanId	1.3.6.1.4.1.2011.6.139.11.1.68.1.8
+O	hwSsidActiveDullClient	1.3.6.1.4.1.2011.6.139.11.1.21.1.39
+O	hwSsidActiveDullClientDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidActiveDullClient
+O	hwSsidAdvertiseApNameSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.47
+O	hwSsidAdvertiseApNameSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidAdvertiseApNameSwitch
+O	hwSsidAssocTimeout	1.3.6.1.4.1.2011.6.139.11.1.21.1.4
+O	hwSsidBeacon2gRate	1.3.6.1.4.1.2011.6.139.11.1.21.1.34
+O	hwSsidBeacon2gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidBeacon2gRate
+O	hwSsidBeacon5gRate	1.3.6.1.4.1.2011.6.139.11.1.21.1.35
+O	hwSsidBeacon5gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidBeacon5gRate
+O	hwSsidBeamformingSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.58
+O	hwSsidBeamformingSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidBeamformingSwitch
+O	hwSsidClientEdcaBeAIFSN	1.3.6.1.4.1.2011.6.139.11.1.21.1.18
+O	hwSsidClientEdcaBeECWmax	1.3.6.1.4.1.2011.6.139.11.1.21.1.16
+O	hwSsidClientEdcaBeECWmin	1.3.6.1.4.1.2011.6.139.11.1.21.1.17
+O	hwSsidClientEdcaBeTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.21.1.19
+O	hwSsidClientEdcaBkAIFSN	1.3.6.1.4.1.2011.6.139.11.1.21.1.22
+O	hwSsidClientEdcaBkECWmax	1.3.6.1.4.1.2011.6.139.11.1.21.1.20
+O	hwSsidClientEdcaBkECWmin	1.3.6.1.4.1.2011.6.139.11.1.21.1.21
+O	hwSsidClientEdcaBkTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.21.1.23
+O	hwSsidClientEdcaVideoAIFSN	1.3.6.1.4.1.2011.6.139.11.1.21.1.14
+O	hwSsidClientEdcaVideoECWmax	1.3.6.1.4.1.2011.6.139.11.1.21.1.12
+O	hwSsidClientEdcaVideoECWmin	1.3.6.1.4.1.2011.6.139.11.1.21.1.13
+O	hwSsidClientEdcaVideoTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.21.1.15
+O	hwSsidClientEdcaVoiceAIFSN	1.3.6.1.4.1.2011.6.139.11.1.21.1.10
+O	hwSsidClientEdcaVoiceECWmax	1.3.6.1.4.1.2011.6.139.11.1.21.1.8
+O	hwSsidClientEdcaVoiceECWmin	1.3.6.1.4.1.2011.6.139.11.1.21.1.9
+O	hwSsidClientEdcaVoiceTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.21.1.11
+O	hwSsidDenyBroadcastProbe	1.3.6.1.4.1.2011.6.139.11.1.21.1.36
+O	hwSsidDenyBroadcastProbeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidDenyBroadcastProbe
+O	hwSsidDtimInterval	1.3.6.1.4.1.2011.6.139.11.1.21.1.7
+O	hwSsidHERxMcsMap	1.3.6.1.4.1.2011.6.139.11.1.21.1.57
+O	hwSsidHERxNssCount	1.3.6.1.4.1.2011.6.139.11.1.21.1.55
+O	hwSsidHETxMcsMap	1.3.6.1.4.1.2011.6.139.11.1.21.1.56
+O	hwSsidHETxNssCount	1.3.6.1.4.1.2011.6.139.11.1.21.1.54
+O	hwSsidHide	1.3.6.1.4.1.2011.6.139.11.1.21.1.3
+O	hwSsidHideDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidHide
+O	hwSsidHideWhileReachMaxSta	1.3.6.1.4.1.2011.6.139.11.1.21.1.33
+O	hwSsidHideWhileReachMaxStaDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidHideWhileReachMaxSta
+O	hwSsidInboundCarCbs	1.3.6.1.4.1.2011.6.139.11.1.21.1.26
+O	hwSsidInboundCarCir	1.3.6.1.4.1.2011.6.139.11.1.21.1.24
+O	hwSsidInboundCarPbs	1.3.6.1.4.1.2011.6.139.11.1.21.1.27
+O	hwSsidInboundCarPir	1.3.6.1.4.1.2011.6.139.11.1.21.1.25
+O	hwSsidInterAcRoamSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.49
+O	hwSsidInterAcRoamSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidInterAcRoamSwitch
+O	hwSsidLegacyStaSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.6
+O	hwSsidLegacyStaSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidLegacyStaSwitch
+O	hwSsidMaxStaNum	1.3.6.1.4.1.2011.6.139.11.1.21.1.5
+O	hwSsidMuMIMOOptimizeSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.46
+O	hwSsidMuMIMOOptimizeSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidMuMIMOOptimizeSwitch
+O	hwSsidMuMIMOSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.40
+O	hwSsidMuMIMOSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidMuMIMOSwitch
+O	hwSsidOutboundCarCbs	1.3.6.1.4.1.2011.6.139.11.1.21.1.30
+O	hwSsidOutboundCarCir	1.3.6.1.4.1.2011.6.139.11.1.21.1.28
+O	hwSsidOutboundCarPbs	1.3.6.1.4.1.2011.6.139.11.1.21.1.31
+O	hwSsidOutboundCarPir	1.3.6.1.4.1.2011.6.139.11.1.21.1.29
+O	hwSsidProbeResponseRetry	1.3.6.1.4.1.2011.6.139.11.1.21.1.37
+O	hwSsidProfile80211rEnable	1.3.6.1.4.1.2011.6.139.11.1.21.1.41
+O	hwSsidProfile80211rEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfile80211rEnable
+O	hwSsidProfile80211rMode	1.3.6.1.4.1.2011.6.139.11.1.21.1.42
+O	hwSsidProfile80211rModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfile80211rMode
+O	hwSsidProfile80211rPrivateSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.63
+O	hwSsidProfile80211rPrivateSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfile80211rPrivateSwitch
+O	hwSsidProfile80211rReassociateTimeout	1.3.6.1.4.1.2011.6.139.11.1.21.1.43
+O	hwSsidProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.21.1
+O	hwSsidProfileName	1.3.6.1.4.1.2011.6.139.11.1.21.1.1
+O	hwSsidProfileOfdmaDownlinkSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.60
+O	hwSsidProfileOfdmaDownlinkSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfileOfdmaDownlinkSwitch
+O	hwSsidProfileOfdmaUplinkSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.61
+O	hwSsidProfileOfdmaUplinkSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfileOfdmaUplinkSwitch
+O	hwSsidProfilePartialMumimoDownlinkSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.59
+O	hwSsidProfilePartialMumimoDownlinkSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidProfilePartialMumimoDownlinkSwitch
+O	hwSsidProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.21.1.32
+O	hwSsidProfileTable	1.3.6.1.4.1.2011.6.139.11.1.21
+O	hwSsidQbssLoadSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.44
+O	hwSsidQbssLoadSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidQbssLoadSwitch
+O	hwSsidServiceGuarantee	1.3.6.1.4.1.2011.6.139.11.1.21.1.48
+O	hwSsidServiceGuaranteeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidServiceGuarantee
+O	hwSsidSingleTxchainSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.45
+O	hwSsidSingleTxchainSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidSingleTxchainSwitch
+O	hwSsidText	1.3.6.1.4.1.2011.6.139.11.1.21.1.2
+O	hwSsidTwtSwitch	1.3.6.1.4.1.2011.6.139.11.1.21.1.62
+O	hwSsidTwtSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidTwtSwitch
+O	hwSsidUapsd	1.3.6.1.4.1.2011.6.139.11.1.21.1.38
+O	hwSsidUapsdDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwSsidUapsd
+O	hwSsidVhtRxMcsMap	1.3.6.1.4.1.2011.6.139.11.1.21.1.53
+O	hwSsidVhtRxNssCount	1.3.6.1.4.1.2011.6.139.11.1.21.1.51
+O	hwSsidVhtTxMcsMap	1.3.6.1.4.1.2011.6.139.11.1.21.1.52
+O	hwSsidVhtTxNssCount	1.3.6.1.4.1.2011.6.139.11.1.21.1.50
+O	hwSysWmiApplicationStatisticsDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.18
+O	hwSysWmiConfigEntry	1.3.6.1.4.1.2011.6.139.11.1.93.1
+O	hwSysWmiConfigTable	1.3.6.1.4.1.2011.6.139.11.1.93
+O	hwSysWmiCpcarDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.20
+O	hwSysWmiDeviceDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.9
+O	hwSysWmiEmdiDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.19
+O	hwSysWmiIndex	1.3.6.1.4.1.2011.6.139.11.1.93.1.1
+O	hwSysWmiInterfaceDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.12
+O	hwSysWmiKeepAliveInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.5
+O	hwSysWmiLocationDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.15
+O	hwSysWmiLogDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.14
+O	hwSysWmiLogMIDList	1.3.6.1.4.1.2011.6.139.11.1.93.1.22
+O	hwSysWmiMaxPacketSize	1.3.6.1.4.1.2011.6.139.11.1.93.1.8
+O	hwSysWmiMeshDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.26
+O	hwSysWmiNeighborDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.21
+O	hwSysWmiRadioDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.11
+O	hwSysWmiReportInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.4
+O	hwSysWmiRetryConnectionCnt	1.3.6.1.4.1.2011.6.139.11.1.93.1.7
+O	hwSysWmiRetryConnectionInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.6
+O	hwSysWmiRoamDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.17
+O	hwSysWmiSecurityDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.16
+O	hwSysWmiServerIPv4	1.3.6.1.4.1.2011.6.139.11.1.93.1.2
+O	hwSysWmiServerPort	1.3.6.1.4.1.2011.6.139.11.1.93.1.3
+O	hwSysWmiSsidDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.10
+O	hwSysWmiTerminalDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.13
+O	hwSysWmiTerminalDhcpOptionDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.23
+O	hwSysWmiTerminalHttpUaDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.24
+O	hwSysWmiTerminalMdnsDataInterval	1.3.6.1.4.1.2011.6.139.11.1.93.1.25
+O	hwTestApNormalCollectCycle	1.3.6.1.4.1.2011.6.139.11.1.1.9
+O	hwTestApRtCollectCycle	1.3.6.1.4.1.2011.6.139.11.1.1.10
+O	hwTestRtCollectOnoff	1.3.6.1.4.1.2011.6.139.11.1.1.8
+O	hwTrafficProfileTrafficFilterACLNum1	1.3.6.1.4.1.2011.6.139.11.1.86.1.4
+O	hwTrafficProfileTrafficFilterACLNum2	1.3.6.1.4.1.2011.6.139.11.1.86.1.5
+O	hwTrafficProfileTrafficFilterDirection	1.3.6.1.4.1.2011.6.139.11.1.86.1.1
+O	hwTrafficProfileTrafficFilterDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwTrafficProfileTrafficFilterDirection
+O	hwTrafficProfileTrafficFilterEntry	1.3.6.1.4.1.2011.6.139.11.1.86.1
+O	hwTrafficProfileTrafficFilterID	1.3.6.1.4.1.2011.6.139.11.1.86.1.2
+O	hwTrafficProfileTrafficFilterRowStatus	1.3.6.1.4.1.2011.6.139.11.1.86.1.6
+O	hwTrafficProfileTrafficFilterTable	1.3.6.1.4.1.2011.6.139.11.1.86
+O	hwTrafficProfileTrafficFilterTpye	1.3.6.1.4.1.2011.6.139.11.1.86.1.3
+O	hwTrafficProfileTrafficFilterTpyeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwTrafficProfileTrafficFilterTpye
+O	hwTrafficProfileTrafficRemarkACLNum1	1.3.6.1.4.1.2011.6.139.11.1.87.1.4
+O	hwTrafficProfileTrafficRemarkACLNum2	1.3.6.1.4.1.2011.6.139.11.1.87.1.5
+O	hwTrafficProfileTrafficRemarkDirection	1.3.6.1.4.1.2011.6.139.11.1.87.1.1
+O	hwTrafficProfileTrafficRemarkDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwTrafficProfileTrafficRemarkDirection
+O	hwTrafficProfileTrafficRemarkEntry	1.3.6.1.4.1.2011.6.139.11.1.87.1
+O	hwTrafficProfileTrafficRemarkID	1.3.6.1.4.1.2011.6.139.11.1.87.1.2
+O	hwTrafficProfileTrafficRemarkIPType	1.3.6.1.4.1.2011.6.139.11.1.87.1.3
+O	hwTrafficProfileTrafficRemarkIPTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwTrafficProfileTrafficRemarkIPType
+O	hwTrafficProfileTrafficRemarkRowStatus	1.3.6.1.4.1.2011.6.139.11.1.87.1.8
+O	hwTrafficProfileTrafficRemarkTable	1.3.6.1.4.1.2011.6.139.11.1.87
+O	hwTrafficProfileTrafficRemarkType	1.3.6.1.4.1.2011.6.139.11.1.87.1.6
+O	hwTrafficProfileTrafficRemarkTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwTrafficProfileTrafficRemarkType
+O	hwTrafficProfileTrafficRemarkValue	1.3.6.1.4.1.2011.6.139.11.1.87.1.7
+O	hwUCCProfLyncFileTransfer8021p	1.3.6.1.4.1.2011.6.139.11.1.67.1.14
+O	hwUCCProfLyncFileTransfer8021pDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncFileTransfer8021p
+O	hwUCCProfLyncFileTransfer8021pValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.15
+O	hwUCCProfLyncFileTransferDscp	1.3.6.1.4.1.2011.6.139.11.1.67.1.16
+O	hwUCCProfLyncFileTransferDscpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncFileTransferDscp
+O	hwUCCProfLyncFileTransferDscpValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.17
+O	hwUCCProfLyncShare8021p	1.3.6.1.4.1.2011.6.139.11.1.67.1.10
+O	hwUCCProfLyncShare8021pDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncShare8021p
+O	hwUCCProfLyncShare8021pValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.11
+O	hwUCCProfLyncShareDscp	1.3.6.1.4.1.2011.6.139.11.1.67.1.12
+O	hwUCCProfLyncShareDscpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncShareDscp
+O	hwUCCProfLyncShareDscpValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.13
+O	hwUCCProfLyncVideo8021p	1.3.6.1.4.1.2011.6.139.11.1.67.1.6
+O	hwUCCProfLyncVideo8021pDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncVideo8021p
+O	hwUCCProfLyncVideo8021pValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.7
+O	hwUCCProfLyncVideoDscp	1.3.6.1.4.1.2011.6.139.11.1.67.1.8
+O	hwUCCProfLyncVideoDscpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncVideoDscp
+O	hwUCCProfLyncVideoDscpValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.9
+O	hwUCCProfLyncVoice8021p	1.3.6.1.4.1.2011.6.139.11.1.67.1.2
+O	hwUCCProfLyncVoice8021pDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncVoice8021p
+O	hwUCCProfLyncVoice8021pValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.3
+O	hwUCCProfLyncVoiceDscp	1.3.6.1.4.1.2011.6.139.11.1.67.1.4
+O	hwUCCProfLyncVoiceDscpDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwUCCProfLyncVoiceDscp
+O	hwUCCProfLyncVoiceDscpValue	1.3.6.1.4.1.2011.6.139.11.1.67.1.5
+O	hwUCCProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.67.1
+O	hwUCCProfileName	1.3.6.1.4.1.2011.6.139.11.1.67.1.1
+O	hwUCCProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.67.1.18
+O	hwUCCProfileTable	1.3.6.1.4.1.2011.6.139.11.1.67
+O	hwUndoWlanProtectIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.1.12.8
+O	hwUndoWlanProtectIpAddress	1.3.6.1.4.1.2011.6.139.11.1.1.12.6
+O	hwUndoWlanProtectPriority	1.3.6.1.4.1.2011.6.139.11.1.1.12.7
+O	hwVAPProfileAntiAttackBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.96.1.4
+O	hwVAPProfileAntiAttackBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVAPProfileAntiAttackBlacklistSwitch
+O	hwVAPProfileAntiAttackEntry	1.3.6.1.4.1.2011.6.139.11.1.96.1
+O	hwVAPProfileAntiAttackPacketType	1.3.6.1.4.1.2011.6.139.11.1.96.1.1
+O	hwVAPProfileAntiAttackPacketTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVAPProfileAntiAttackPacketType
+O	hwVAPProfileAntiAttackRowStatus	1.3.6.1.4.1.2011.6.139.11.1.96.1.5
+O	hwVAPProfileAntiAttackStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.96.1.3
+O	hwVAPProfileAntiAttackSwitch	1.3.6.1.4.1.2011.6.139.11.1.96.1.2
+O	hwVAPProfileAntiAttackSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVAPProfileAntiAttackSwitch
+O	hwVAPProfileAntiAttackTable	1.3.6.1.4.1.2011.6.139.11.1.96
+O	hwVapAntiAttackARPFloodBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.47
+O	hwVapAntiAttackARPFloodBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackARPFloodBlacklistSwitch
+O	hwVapAntiAttackARPFloodStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.20.1.46
+O	hwVapAntiAttackARPFloodSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.45
+O	hwVapAntiAttackARPFloodSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackARPFloodSwitch
+O	hwVapAntiAttackBroadcastFloodBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.43
+O	hwVapAntiAttackBroadcastFloodBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackBroadcastFloodBlacklistSwitch
+O	hwVapAntiAttackBroadcastFloodStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.20.1.42
+O	hwVapAntiAttackBroadcastFloodSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.41
+O	hwVapAntiAttackBroadcastFloodSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackBroadcastFloodSwitch
+O	hwVapAntiAttackDefFloodBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.79.1.5
+O	hwVapAntiAttackDefFloodBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackDefFloodBlacklistSwitch
+O	hwVapAntiAttackDefFloodIndex	1.3.6.1.4.1.2011.6.139.11.1.79.1.1
+O	hwVapAntiAttackDefFloodProtocolType	1.3.6.1.4.1.2011.6.139.11.1.79.1.2
+O	hwVapAntiAttackDefFloodProtocolTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackDefFloodProtocolType
+O	hwVapAntiAttackDefFloodProtocolValue	1.3.6.1.4.1.2011.6.139.11.1.79.1.3
+O	hwVapAntiAttackDefFloodRowStatus	1.3.6.1.4.1.2011.6.139.11.1.79.1.6
+O	hwVapAntiAttackDefFloodStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.79.1.4
+O	hwVapAntiAttackIGMPFloodBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.53
+O	hwVapAntiAttackIGMPFloodBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackIGMPFloodBlacklistSwitch
+O	hwVapAntiAttackIGMPFloodStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.20.1.52
+O	hwVapAntiAttackIGMPFloodSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.51
+O	hwVapAntiAttackIGMPFloodSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackIGMPFloodSwitch
+O	hwVapAntiAttackNDFloodBlacklistSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.50
+O	hwVapAntiAttackNDFloodBlacklistSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackNDFloodBlacklistSwitch
+O	hwVapAntiAttackNDFloodStaRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.20.1.49
+O	hwVapAntiAttackNDFloodSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.48
+O	hwVapAntiAttackNDFloodSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAntiAttackNDFloodSwitch
+O	hwVapAntiAttackUserDefFloodEntry	1.3.6.1.4.1.2011.6.139.11.1.79.1
+O	hwVapAntiAttackUserDefFloodTable	1.3.6.1.4.1.2011.6.139.11.1.79
+O	hwVapApZoneName	1.3.6.1.4.1.2011.6.139.11.1.20.1.76
+O	hwVapArpBindCheck	1.3.6.1.4.1.2011.6.139.11.1.20.1.21
+O	hwVapArpBindCheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapArpBindCheck
+O	hwVapAuthenticationProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.29
+O	hwVapAutoOffEndTime	1.3.6.1.4.1.2011.6.139.11.1.20.1.6
+O	hwVapAutoOffStartTime	1.3.6.1.4.1.2011.6.139.11.1.20.1.5
+O	hwVapAutonavigationRoamOptimizeSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.71
+O	hwVapAutonavigationRoamOptimizeSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapAutonavigationRoamOptimizeSwitch
+O	hwVapBackUpMode	1.3.6.1.4.1.2011.6.139.11.1.20.1.63
+O	hwVapBackUpModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapBackUpMode
+O	hwVapBackUpState	1.3.6.1.4.1.2011.6.139.11.1.20.1.62
+O	hwVapBackUpStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapBackUpState
+O	hwVapBandSteerSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.16
+O	hwVapBandSteerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapBandSteerSwitch
+O	hwVapDefenceProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.54
+O	hwVapDhcpTrustPort	1.3.6.1.4.1.2011.6.139.11.1.20.1.24
+O	hwVapDhcpTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapDhcpTrustPort
+O	hwVapForwardMode	1.3.6.1.4.1.2011.6.139.11.1.20.1.2
+O	hwVapForwardModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapForwardMode
+O	hwVapHighwayEnable	1.3.6.1.4.1.2011.6.139.11.1.20.1.68
+O	hwVapHighwayEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapHighwayEnable
+O	hwVapHotspot2Profile	1.3.6.1.4.1.2011.6.139.11.1.20.1.33
+O	hwVapIpBindCheck	1.3.6.1.4.1.2011.6.139.11.1.20.1.20
+O	hwVapIpBindCheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapIpBindCheck
+O	hwVapKeepServiceSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.65
+O	hwVapKeepServiceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapKeepServiceSwitch
+O	hwVapLearnIpv4Address	1.3.6.1.4.1.2011.6.139.11.1.20.1.17
+O	hwVapLearnIpv4AddressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv4Address
+O	hwVapLearnIpv4AddressIpconflictuncheck	1.3.6.1.4.1.2011.6.139.11.1.20.1.59
+O	hwVapLearnIpv4AddressIpconflictuncheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv4AddressIpconflictuncheck
+O	hwVapLearnIpv4AddressStrict	1.3.6.1.4.1.2011.6.139.11.1.20.1.19
+O	hwVapLearnIpv4AddressStrictDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv4AddressStrict
+O	hwVapLearnIpv6Address	1.3.6.1.4.1.2011.6.139.11.1.20.1.18
+O	hwVapLearnIpv6AddressDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv6Address
+O	hwVapLearnIpv6AddressIpconflictuncheck	1.3.6.1.4.1.2011.6.139.11.1.20.1.60
+O	hwVapLearnIpv6AddressIpconflictuncheckDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv6AddressIpconflictuncheck
+O	hwVapLearnIpv6AddressStrict	1.3.6.1.4.1.2011.6.139.11.1.20.1.44
+O	hwVapLearnIpv6AddressStrictDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapLearnIpv6AddressStrict
+O	hwVapMdnsPolicyLocalACSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.72
+O	hwVapMdnsPolicyLocalACSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapMdnsPolicyLocalACSwitch
+O	hwVapNaviACID	1.3.6.1.4.1.2011.6.139.11.1.20.1.66
+O	hwVapNaviACWlanId	1.3.6.1.4.1.2011.6.139.11.1.20.1.67
+O	hwVapNdTrustPort	1.3.6.1.4.1.2011.6.139.11.1.20.1.25
+O	hwVapNdTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapNdTrustPort
+O	hwVapOptinon82CidMacFormat	1.3.6.1.4.1.2011.6.139.11.1.20.1.39
+O	hwVapOptinon82CidMacFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapOptinon82CidMacFormat
+O	hwVapOptinon82CidUserDefined	1.3.6.1.4.1.2011.6.139.11.1.20.1.38
+O	hwVapOptinon82InsertCidFormat	1.3.6.1.4.1.2011.6.139.11.1.20.1.37
+O	hwVapOptinon82InsertCidFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapOptinon82InsertCidFormat
+O	hwVapOptinon82InsertRidFormat	1.3.6.1.4.1.2011.6.139.11.1.20.1.23
+O	hwVapOptinon82InsertRidFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapOptinon82InsertRidFormat
+O	hwVapOptinon82InsertSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.22
+O	hwVapOptinon82InsertSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapOptinon82InsertSwitch
+O	hwVapOptinon82RidMacFormat	1.3.6.1.4.1.2011.6.139.11.1.20.1.36
+O	hwVapOptinon82RidMacFormatDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapOptinon82RidMacFormat
+O	hwVapOptinon82RidUserDefined	1.3.6.1.4.1.2011.6.139.11.1.20.1.35
+O	hwVapPermitVlanList	1.3.6.1.4.1.2011.6.139.11.1.20.1.56
+O	hwVapProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.20.1
+O	hwVapProfileMdnsSnooping	1.3.6.1.4.1.2011.6.139.11.1.20.1.73
+O	hwVapProfileMdnsSnoopingDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapProfileMdnsSnooping
+O	hwVapProfileMuBaTriggerMode	1.3.6.1.4.1.2011.6.139.11.1.20.1.78
+O	hwVapProfileMuBaTriggerModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapProfileMuBaTriggerMode
+O	hwVapProfileName	1.3.6.1.4.1.2011.6.139.11.1.20.1.1
+O	hwVapProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.20.1.31
+O	hwVapProfileTable	1.3.6.1.4.1.2011.6.139.11.1.20
+O	hwVapRadio	1.3.6.1.4.1.2011.6.139.11.1.20.1.77
+O	hwVapRadiusState	1.3.6.1.4.1.2011.6.139.11.1.20.1.64
+O	hwVapRadiusStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapRadiusState
+O	hwVapRadiusTemplate	1.3.6.1.4.1.2011.6.139.11.1.20.1.61
+O	hwVapRoamHomeAgent	1.3.6.1.4.1.2011.6.139.11.1.20.1.13
+O	hwVapRoamHomeAgentDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapRoamHomeAgent
+O	hwVapRoamLayer3Switch	1.3.6.1.4.1.2011.6.139.11.1.20.1.15
+O	hwVapRoamLayer3SwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapRoamLayer3Switch
+O	hwVapRoamVlanMobilityGroup	1.3.6.1.4.1.2011.6.139.11.1.20.1.14
+O	hwVapSacProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.30
+O	hwVapSecurityProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.26
+O	hwVapServiceExpAnalysisSnoopingPort	1.3.6.1.4.1.2011.6.139.11.1.20.1.70
+O	hwVapServiceExpAnalysisSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.69
+O	hwVapServiceExpAnalysisSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapServiceExpAnalysisSwitch
+O	hwVapServiceSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.4
+O	hwVapServiceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapServiceSwitch
+O	hwVapServiceVlan	1.3.6.1.4.1.2011.6.139.11.1.20.1.8
+O	hwVapSfnRoamSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.57
+O	hwVapSfnRoamSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapSfnRoamSwitch
+O	hwVapSplitTunnelAcl	1.3.6.1.4.1.2011.6.139.11.1.20.1.74
+O	hwVapSplitTunnelAclIPv6	1.3.6.1.4.1.2011.6.139.11.1.20.1.75
+O	hwVapSsidProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.28
+O	hwVapStaAccessMode	1.3.6.1.4.1.2011.6.139.11.1.20.1.11
+O	hwVapStaAccessModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapStaAccessMode
+O	hwVapStaAccessModePorfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.12
+O	hwVapStaNetworkDetectSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.58
+O	hwVapStaNetworkDetectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapStaNetworkDetectSwitch
+O	hwVapTemporaryManagementSwitch	1.3.6.1.4.1.2011.6.139.11.1.20.1.7
+O	hwVapTemporaryManagementSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapTemporaryManagementSwitch
+O	hwVapTimeRange	1.3.6.1.4.1.2011.6.139.11.1.20.1.55
+O	hwVapTrafficProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.27
+O	hwVapTunnelForwardProtocol	1.3.6.1.4.1.2011.6.139.11.1.20.1.3
+O	hwVapType	1.3.6.1.4.1.2011.6.139.11.1.20.1.10
+O	hwVapTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVapType
+O	hwVapUccProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.40
+O	hwVapUserProfile	1.3.6.1.4.1.2011.6.139.11.1.20.1.32
+O	hwVapVlanPool	1.3.6.1.4.1.2011.6.139.11.1.20.1.9
+O	hwVenueNameLanguageCodeList	1.3.6.1.4.1.2011.6.139.11.1.52.1.2
+O	hwVenueNameList	1.3.6.1.4.1.2011.6.139.11.1.52.1.3
+O	hwVenueNameProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.52.1
+O	hwVenueNameProfileName	1.3.6.1.4.1.2011.6.139.11.1.52.1.1
+O	hwVenueNameProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.52.1.4
+O	hwVenueNameProfileTable	1.3.6.1.4.1.2011.6.139.11.1.52
+O	hwVlanPoolAssignMethod	1.3.6.1.4.1.2011.6.139.11.1.25.1.3
+O	hwVlanPoolAssignMethodDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwVlanPoolAssignMethod
+O	hwVlanPoolName	1.3.6.1.4.1.2011.6.139.11.1.25.1.1
+O	hwVlanPoolRowStatus	1.3.6.1.4.1.2011.6.139.11.1.25.1.4
+O	hwVlanPoolVlanlist	1.3.6.1.4.1.2011.6.139.11.1.25.1.2
+O	hwWdsDhcpTrustPort	1.3.6.1.4.1.2011.6.139.11.1.40.1.4
+O	hwWdsDhcpTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsDhcpTrustPort
+O	hwWdsMode	1.3.6.1.4.1.2011.6.139.11.1.40.1.3
+O	hwWdsModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsMode
+O	hwWdsMuMIMOSwitch	1.3.6.1.4.1.2011.6.139.11.1.40.1.12
+O	hwWdsMuMIMOSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsMuMIMOSwitch
+O	hwWdsName	1.3.6.1.4.1.2011.6.139.11.1.40.1.2
+O	hwWdsNdTrustPort	1.3.6.1.4.1.2011.6.139.11.1.40.1.9
+O	hwWdsNdTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsNdTrustPort
+O	hwWdsProfileBeacon2gRate	1.3.6.1.4.1.2011.6.139.11.1.40.1.13
+O	hwWdsProfileBeacon2gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsProfileBeacon2gRate
+O	hwWdsProfileBeacon5gRate	1.3.6.1.4.1.2011.6.139.11.1.40.1.14
+O	hwWdsProfileBeacon5gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsProfileBeacon5gRate
+O	hwWdsProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.40.1
+O	hwWdsProfileName	1.3.6.1.4.1.2011.6.139.11.1.40.1.1
+O	hwWdsProfilePriorityDscpMap80211e	1.3.6.1.4.1.2011.6.139.11.1.40.1.11
+O	hwWdsProfilePriorityMapTrustMode	1.3.6.1.4.1.2011.6.139.11.1.40.1.10
+O	hwWdsProfilePriorityMapTrustModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWdsProfilePriorityMapTrustMode
+O	hwWdsProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.40.1.8
+O	hwWdsProfileTable	1.3.6.1.4.1.2011.6.139.11.1.40
+O	hwWdsSecurityProfileName	1.3.6.1.4.1.2011.6.139.11.1.40.1.6
+O	hwWdsVlanTagged	1.3.6.1.4.1.2011.6.139.11.1.40.1.5
+O	hwWdsWhitelistEntry	1.3.6.1.4.1.2011.6.139.11.1.42.1
+O	hwWdsWhitelistPeerApMac	1.3.6.1.4.1.2011.6.139.11.1.42.1.1
+O	hwWdsWhitelistProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.41.1
+O	hwWdsWhitelistProfileName	1.3.6.1.4.1.2011.6.139.11.1.41.1.1
+O	hwWdsWhitelistProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.41.1.2
+O	hwWdsWhitelistProfileTable	1.3.6.1.4.1.2011.6.139.11.1.41
+O	hwWdsWhitelistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.42.1.2
+O	hwWdsWhitelistTable	1.3.6.1.4.1.2011.6.139.11.1.42
+O	hwWidsBruteForceDetectInterval	1.3.6.1.4.1.2011.6.139.11.1.28.1.10
+O	hwWidsBruteForceDetectThreshold	1.3.6.1.4.1.2011.6.139.11.1.28.1.11
+O	hwWidsBruteForceQuietTime	1.3.6.1.4.1.2011.6.139.11.1.28.1.12
+O	hwWidsContainMinRssi	1.3.6.1.4.1.2011.6.139.11.1.28.1.21
+O	hwWidsContainMinStaNum	1.3.6.1.4.1.2011.6.139.11.1.28.1.22
+O	hwWidsDeviceReportInterval	1.3.6.1.4.1.2011.6.139.11.1.28.1.6
+O	hwWidsDeviceSyncInterval	1.3.6.1.4.1.2011.6.139.11.1.28.1.7
+O	hwWidsDynamicBlackListSwitch	1.3.6.1.4.1.2011.6.139.11.1.28.1.18
+O	hwWidsDynamicBlackListSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWidsDynamicBlackListSwitch
+O	hwWidsFloodDetectInterval	1.3.6.1.4.1.2011.6.139.11.1.28.1.13
+O	hwWidsFloodDetectThreshold	1.3.6.1.4.1.2011.6.139.11.1.28.1.14
+O	hwWidsFloodQuietTime	1.3.6.1.4.1.2011.6.139.11.1.28.1.15
+O	hwWidsProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.28.1
+O	hwWidsProfileName	1.3.6.1.4.1.2011.6.139.11.1.28.1.1
+O	hwWidsProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.28.1.5
+O	hwWidsProfileTable	1.3.6.1.4.1.2011.6.139.11.1.28
+O	hwWidsRogueContainModeBmp	1.3.6.1.4.1.2011.6.139.11.1.28.1.19
+O	hwWidsSpoofProfile	1.3.6.1.4.1.2011.6.139.11.1.28.1.8
+O	hwWidsSpoofProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.32.1
+O	hwWidsSpoofProfileListEntry	1.3.6.1.4.1.2011.6.139.11.1.62.1
+O	hwWidsSpoofProfileListProfileName	1.3.6.1.4.1.2011.6.139.11.1.62.1.1
+O	hwWidsSpoofProfileListRowStatus	1.3.6.1.4.1.2011.6.139.11.1.62.1.2
+O	hwWidsSpoofProfileListTable	1.3.6.1.4.1.2011.6.139.11.1.62
+O	hwWidsSpoofProfileName	1.3.6.1.4.1.2011.6.139.11.1.32.1.1
+O	hwWidsSpoofProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.32.1.3
+O	hwWidsSpoofProfileTable	1.3.6.1.4.1.2011.6.139.11.1.32
+O	hwWidsSpoofQuietTime	1.3.6.1.4.1.2011.6.139.11.1.28.1.17
+O	hwWidsSpoofSsidRegex	1.3.6.1.4.1.2011.6.139.11.1.32.1.2
+O	hwWidsStaWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.28.1.20
+O	hwWidsWeakIvQuietTime	1.3.6.1.4.1.2011.6.139.11.1.28.1.16
+O	hwWidsWhitelistProfile	1.3.6.1.4.1.2011.6.139.11.1.28.1.9
+O	hwWidsWhitelistProfileListEntry	1.3.6.1.4.1.2011.6.139.11.1.63.1
+O	hwWidsWhitelistProfileListProfileName	1.3.6.1.4.1.2011.6.139.11.1.63.1.1
+O	hwWidsWhitelistProfileListRowStatus	1.3.6.1.4.1.2011.6.139.11.1.63.1.2
+O	hwWidsWhitelistProfileListTable	1.3.6.1.4.1.2011.6.139.11.1.63
+O	hwWidsWhitelistProfileMac	1.3.6.1.4.1.2011.6.139.11.1.33.1.2
+O	hwWidsWhitelistProfileMacEntry	1.3.6.1.4.1.2011.6.139.11.1.33.1
+O	hwWidsWhitelistProfileMacRowStatus	1.3.6.1.4.1.2011.6.139.11.1.33.1.3
+O	hwWidsWhitelistProfileMacTable	1.3.6.1.4.1.2011.6.139.11.1.33
+O	hwWidsWhitelistProfileName	1.3.6.1.4.1.2011.6.139.11.1.33.1.1
+O	hwWidsWhitelistProfileOui	1.3.6.1.4.1.2011.6.139.11.1.34.1.1
+O	hwWidsWhitelistProfileOuiEntry	1.3.6.1.4.1.2011.6.139.11.1.34.1
+O	hwWidsWhitelistProfileOuiRowStatus	1.3.6.1.4.1.2011.6.139.11.1.34.1.2
+O	hwWidsWhitelistProfileOuiTable	1.3.6.1.4.1.2011.6.139.11.1.34
+O	hwWidsWhitelistProfileSsid	1.3.6.1.4.1.2011.6.139.11.1.35.1.1
+O	hwWidsWhitelistProfileSsidEntry	1.3.6.1.4.1.2011.6.139.11.1.35.1
+O	hwWidsWhitelistProfileSsidRowStatus	1.3.6.1.4.1.2011.6.139.11.1.35.1.2
+O	hwWidsWhitelistProfileSsidTable	1.3.6.1.4.1.2011.6.139.11.1.35
+O	hwWiredPortProfileTrafficFilterACLNum1	1.3.6.1.4.1.2011.6.139.11.1.84.1.4
+O	hwWiredPortProfileTrafficFilterACLNum2	1.3.6.1.4.1.2011.6.139.11.1.84.1.5
+O	hwWiredPortProfileTrafficFilterDirection	1.3.6.1.4.1.2011.6.139.11.1.84.1.1
+O	hwWiredPortProfileTrafficFilterDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWiredPortProfileTrafficFilterDirection
+O	hwWiredPortProfileTrafficFilterEntry	1.3.6.1.4.1.2011.6.139.11.1.84.1
+O	hwWiredPortProfileTrafficFilterID	1.3.6.1.4.1.2011.6.139.11.1.84.1.2
+O	hwWiredPortProfileTrafficFilterRowStatus	1.3.6.1.4.1.2011.6.139.11.1.84.1.6
+O	hwWiredPortProfileTrafficFilterTable	1.3.6.1.4.1.2011.6.139.11.1.84
+O	hwWiredPortProfileTrafficFilterType	1.3.6.1.4.1.2011.6.139.11.1.84.1.3
+O	hwWiredPortProfileTrafficFilterTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWiredPortProfileTrafficFilterType
+O	hwWiredPortProfileTrafficRemarkACLNum1	1.3.6.1.4.1.2011.6.139.11.1.85.1.4
+O	hwWiredPortProfileTrafficRemarkACLNum2	1.3.6.1.4.1.2011.6.139.11.1.85.1.5
+O	hwWiredPortProfileTrafficRemarkDirection	1.3.6.1.4.1.2011.6.139.11.1.85.1.1
+O	hwWiredPortProfileTrafficRemarkDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWiredPortProfileTrafficRemarkDirection
+O	hwWiredPortProfileTrafficRemarkEntry	1.3.6.1.4.1.2011.6.139.11.1.85.1
+O	hwWiredPortProfileTrafficRemarkID	1.3.6.1.4.1.2011.6.139.11.1.85.1.2
+O	hwWiredPortProfileTrafficRemarkIPType	1.3.6.1.4.1.2011.6.139.11.1.85.1.3
+O	hwWiredPortProfileTrafficRemarkIPTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWiredPortProfileTrafficRemarkIPType
+O	hwWiredPortProfileTrafficRemarkRowStatus	1.3.6.1.4.1.2011.6.139.11.1.85.1.8
+O	hwWiredPortProfileTrafficRemarkTable	1.3.6.1.4.1.2011.6.139.11.1.85
+O	hwWiredPortProfileTrafficRemarkType	1.3.6.1.4.1.2011.6.139.11.1.85.1.6
+O	hwWiredPortProfileTrafficRemarkTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWiredPortProfileTrafficRemarkType
+O	hwWiredPortProfileTrafficRemarkValue	1.3.6.1.4.1.2011.6.139.11.1.85.1.7
+O	hwWlanAPProvision	1.3.6.1.4.1.2011.6.139.11.1.56
+O	hwWlanAPProvisionAPMode	1.3.6.1.4.1.2011.6.139.11.1.56.15
+O	hwWlanAPProvisionAPModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanAPProvisionAPMode
+O	hwWlanAPProvisionAddressMode	1.3.6.1.4.1.2011.6.139.11.1.56.1
+O	hwWlanAPProvisionAddressModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanAPProvisionAddressMode
+O	hwWlanAPProvisionCommitAPGroup	1.3.6.1.4.1.2011.6.139.11.1.56.14
+O	hwWlanAPProvisionCommitAPId	1.3.6.1.4.1.2011.6.139.11.1.56.16
+O	hwWlanAPProvisionCommitAPMac	1.3.6.1.4.1.2011.6.139.11.1.56.13
+O	hwWlanAPProvisionCommitAPName	1.3.6.1.4.1.2011.6.139.11.1.56.12
+O	hwWlanAPProvisionCommitAll	1.3.6.1.4.1.2011.6.139.11.1.56.17
+O	hwWlanAPProvisionGroupName	1.3.6.1.4.1.2011.6.139.11.1.56.8
+O	hwWlanAPProvisionIPv4ACList	1.3.6.1.4.1.2011.6.139.11.1.56.10
+O	hwWlanAPProvisionIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.56.2
+O	hwWlanAPProvisionIPv4Gateway	1.3.6.1.4.1.2011.6.139.11.1.56.4
+O	hwWlanAPProvisionIPv4Mask	1.3.6.1.4.1.2011.6.139.11.1.56.3
+O	hwWlanAPProvisionIPv6ACList	1.3.6.1.4.1.2011.6.139.11.1.56.11
+O	hwWlanAPProvisionIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.56.5
+O	hwWlanAPProvisionIPv6Gateway	1.3.6.1.4.1.2011.6.139.11.1.56.7
+O	hwWlanAPProvisionIPv6PrefixLen	1.3.6.1.4.1.2011.6.139.11.1.56.6
+O	hwWlanAPProvisionManagementVlan	1.3.6.1.4.1.2011.6.139.11.1.56.18
+O	hwWlanAPProvisionName	1.3.6.1.4.1.2011.6.139.11.1.56.9
+O	hwWlanAcIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.58.2.1.2
+O	hwWlanAcIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.58.2.1.3
+O	hwWlanAcRowStatus	1.3.6.1.4.1.2011.6.139.11.1.58.2.1.5
+O	hwWlanAcState	1.3.6.1.4.1.2011.6.139.11.1.58.2.1.4
+O	hwWlanAcStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanAcState
+O	hwWlanApAuthMode	1.3.6.1.4.1.2011.6.139.11.1.2.1
+O	hwWlanApAuthModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanApAuthMode
+O	hwWlanApDataCollectionInterval	1.3.6.1.4.1.2011.6.139.11.1.1.7
+O	hwWlanApMacBlacklistEntry	1.3.6.1.4.1.2011.6.139.11.1.2.4.1
+O	hwWlanApMacBlacklistMacAddr	1.3.6.1.4.1.2011.6.139.11.1.2.4.1.1
+O	hwWlanApMacBlacklistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.2.4.1.2
+O	hwWlanApMacBlacklistTable	1.3.6.1.4.1.2011.6.139.11.1.2.4
+O	hwWlanApMacWhitelistEntry	1.3.6.1.4.1.2011.6.139.11.1.2.2.1
+O	hwWlanApMacWhitelistMacAddr	1.3.6.1.4.1.2011.6.139.11.1.2.2.1.1
+O	hwWlanApMacWhitelistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.2.2.1.2
+O	hwWlanApMacWhitelistTable	1.3.6.1.4.1.2011.6.139.11.1.2.2
+O	hwWlanApPwdPolicyConfig	1.3.6.1.4.1.2011.6.139.11.1.1.18
+O	hwWlanApSnWhitelistEntry	1.3.6.1.4.1.2011.6.139.11.1.2.3.1
+O	hwWlanApSnWhitelistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.2.3.1.2
+O	hwWlanApSnWhitelistSn	1.3.6.1.4.1.2011.6.139.11.1.2.3.1.1
+O	hwWlanApSnWhitelistTable	1.3.6.1.4.1.2011.6.139.11.1.2.3
+O	hwWlanBLEBroadcasterEnable	1.3.6.1.4.1.2011.6.139.11.1.73.1.2
+O	hwWlanBLEBroadcasterEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLEBroadcasterEnable
+O	hwWlanBLEBroadcastingInterval	1.3.6.1.4.1.2011.6.139.11.1.73.1.8
+O	hwWlanBLEBroadcastingMajor	1.3.6.1.4.1.2011.6.139.11.1.73.1.5
+O	hwWlanBLEBroadcastingMajorDecimal	1.3.6.1.4.1.2011.6.139.11.1.73.1.13
+O	hwWlanBLEBroadcastingMajorHex	1.3.6.1.4.1.2011.6.139.11.1.73.1.12
+O	hwWlanBLEBroadcastingMinor	1.3.6.1.4.1.2011.6.139.11.1.73.1.6
+O	hwWlanBLEBroadcastingMinorDecimal	1.3.6.1.4.1.2011.6.139.11.1.73.1.15
+O	hwWlanBLEBroadcastingMinorHex	1.3.6.1.4.1.2011.6.139.11.1.73.1.14
+O	hwWlanBLEBroadcastingReferenceRSSI	1.3.6.1.4.1.2011.6.139.11.1.73.1.7
+O	hwWlanBLEBroadcastingUUID	1.3.6.1.4.1.2011.6.139.11.1.73.1.4
+O	hwWlanBLEBroadcastingUUIDHex	1.3.6.1.4.1.2011.6.139.11.1.73.1.11
+O	hwWlanBLEEquipReportInterval	1.3.6.1.4.1.2011.6.139.11.1.1.22
+O	hwWlanBLELowPowerWarningThreshold	1.3.6.1.4.1.2011.6.139.11.1.1.16
+O	hwWlanBLEMonitorListEntry	1.3.6.1.4.1.2011.6.139.11.1.1.17.1
+O	hwWlanBLEMonitorListTable	1.3.6.1.4.1.2011.6.139.11.1.1.17
+O	hwWlanBLEMonitoringListMac	1.3.6.1.4.1.2011.6.139.11.1.1.17.1.1
+O	hwWlanBLEMonitoringListRowStatue	1.3.6.1.4.1.2011.6.139.11.1.1.17.1.2
+O	hwWlanBLEProfileName	1.3.6.1.4.1.2011.6.139.11.1.73.1.1
+O	hwWlanBLEProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.73.1.10
+O	hwWlanBLEReportEnable	1.3.6.1.4.1.2011.6.139.11.1.73.1.17
+O	hwWlanBLEReportEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLEReportEnable
+O	hwWlanBLEReportInterval	1.3.6.1.4.1.2011.6.139.11.1.73.1.19
+O	hwWlanBLEReportMode	1.3.6.1.4.1.2011.6.139.11.1.73.1.18
+O	hwWlanBLEReportModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLEReportMode
+O	hwWlanBLEReportServerIPAddress	1.3.6.1.4.1.2011.6.139.11.1.73.1.20
+O	hwWlanBLEReportServerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.73.1.21
+O	hwWlanBLEReportServerPort	1.3.6.1.4.1.2011.6.139.11.1.73.1.22
+O	hwWlanBLEReportServerViaACEnable	1.3.6.1.4.1.2011.6.139.11.1.73.1.23
+O	hwWlanBLEReportServerViaACEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLEReportServerViaACEnable
+O	hwWlanBLEReportServerViaACPort	1.3.6.1.4.1.2011.6.139.11.1.73.1.24
+O	hwWlanBLEServerAddressDomain	1.3.6.1.4.1.2011.6.139.11.1.73.1.27
+O	hwWlanBLESnifferEnable	1.3.6.1.4.1.2011.6.139.11.1.73.1.9
+O	hwWlanBLESnifferEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLESnifferEnable
+O	hwWlanBLESnifferMode	1.3.6.1.4.1.2011.6.139.11.1.73.1.16
+O	hwWlanBLESnifferModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanBLESnifferMode
+O	hwWlanBLESourceIPAddress	1.3.6.1.4.1.2011.6.139.11.1.73.1.25
+O	hwWlanBLESourceIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.73.1.26
+O	hwWlanBLETxPower	1.3.6.1.4.1.2011.6.139.11.1.73.1.3
+O	hwWlanBackupHsbConfig	1.3.6.1.4.1.2011.6.139.11.1.1.13
+O	hwWlanBranchGroupConfig	1.3.6.1.4.1.2011.6.139.11.1.88
+O	hwWlanCfgHsbGroupId	1.3.6.1.4.1.2011.6.139.11.1.1.13.2
+O	hwWlanCfgHsbServiceType	1.3.6.1.4.1.2011.6.139.11.1.1.13.1
+O	hwWlanCfgHsbServiceTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanCfgHsbServiceType
+O	hwWlanCfgHsbTunnelId	1.3.6.1.4.1.2011.6.139.11.1.1.13.3
+O	hwWlanClusterACIPv4	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.2
+O	hwWlanClusterACIPv6	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.3
+O	hwWlanClusterACIndex	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.1
+O	hwWlanClusterACLastSynTime	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.8
+O	hwWlanClusterACListInfoEntry	1.3.6.1.4.1.2011.6.139.11.1.83.6.1
+O	hwWlanClusterACListInfoTable	1.3.6.1.4.1.2011.6.139.11.1.83.6
+O	hwWlanClusterACRole	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.4
+O	hwWlanClusterACRoleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanClusterACRole
+O	hwWlanClusterACStatus	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.7
+O	hwWlanClusterACStatusDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanClusterACStatus
+O	hwWlanClusterACType	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.5
+O	hwWlanClusterACVersion	1.3.6.1.4.1.2011.6.139.11.1.83.6.1.6
+O	hwWlanClusterConfig	1.3.6.1.4.1.2011.6.139.11.1.83
+O	hwWlanClusterLocalIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.83.3.1.1
+O	hwWlanClusterLocalIPv4Entry	1.3.6.1.4.1.2011.6.139.11.1.83.3.1
+O	hwWlanClusterLocalIPv4Psk	1.3.6.1.4.1.2011.6.139.11.1.83.3.1.2
+O	hwWlanClusterLocalIPv4RowStatus	1.3.6.1.4.1.2011.6.139.11.1.83.3.1.3
+O	hwWlanClusterLocalIPv4Table	1.3.6.1.4.1.2011.6.139.11.1.83.3
+O	hwWlanClusterLocalIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.83.4.1.1
+O	hwWlanClusterLocalIPv6Entry	1.3.6.1.4.1.2011.6.139.11.1.83.4.1
+O	hwWlanClusterLocalIPv6Psk	1.3.6.1.4.1.2011.6.139.11.1.83.4.1.2
+O	hwWlanClusterLocalIPv6RowStatus	1.3.6.1.4.1.2011.6.139.11.1.83.4.1.3
+O	hwWlanClusterLocalIPv6Table	1.3.6.1.4.1.2011.6.139.11.1.83.4
+O	hwWlanClusterMasterConfig	1.3.6.1.4.1.2011.6.139.11.1.83.1
+O	hwWlanClusterMasterIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.83.1.1
+O	hwWlanClusterMasterIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.83.1.2
+O	hwWlanClusterPsk	1.3.6.1.4.1.2011.6.139.11.1.83.1.3
+O	hwWlanClusterRedundancyConfig	1.3.6.1.4.1.2011.6.139.11.1.83.2
+O	hwWlanClusterRedundancyLocalIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.83.2.1
+O	hwWlanClusterRedundancyLocalIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.83.2.2
+O	hwWlanClusterRedundancyPeerIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.83.2.3
+O	hwWlanClusterRedundancyPeerIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.83.2.4
+O	hwWlanClusterRedundancyPsk	1.3.6.1.4.1.2011.6.139.11.1.83.2.7
+O	hwWlanClusterRedundancyTrackInterface	1.3.6.1.4.1.2011.6.139.11.1.83.2.6
+O	hwWlanClusterRedundancyTrackVRRPID	1.3.6.1.4.1.2011.6.139.11.1.83.2.5
+O	hwWlanClusterRedundancyTrackVRRPType	1.3.6.1.4.1.2011.6.139.11.1.83.2.8
+O	hwWlanClusterRedundancyTrackVRRPTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanClusterRedundancyTrackVRRPType
+O	hwWlanClusterSynConfig	1.3.6.1.4.1.2011.6.139.11.1.83.5
+O	hwWlanClusterSynConfigScheduleEnable	1.3.6.1.4.1.2011.6.139.11.1.83.5.4
+O	hwWlanClusterSynConfigScheduleEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanClusterSynConfigScheduleEnable
+O	hwWlanClusterSynConfigScheduleInterval	1.3.6.1.4.1.2011.6.139.11.1.83.5.6
+O	hwWlanClusterSynConfigScheduleTime	1.3.6.1.4.1.2011.6.139.11.1.83.5.5
+O	hwWlanClusterSynConfigurationOper	1.3.6.1.4.1.2011.6.139.11.1.83.5.3
+O	hwWlanClusterSynConfigurationOperDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanClusterSynConfigurationOper
+O	hwWlanClusterSynIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.83.5.1
+O	hwWlanClusterSynIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.83.5.2
+O	hwWlanCommitApMac	1.3.6.1.4.1.2011.6.139.11.1.1.14.1.1
+O	hwWlanCommitEntry	1.3.6.1.4.1.2011.6.139.11.1.1.14.1
+O	hwWlanCommitTable	1.3.6.1.4.1.2011.6.139.11.1.1.14
+O	hwWlanConfig	1.3.6.1.4.1.2011.6.139.11
+O	hwWlanConfigCommit	1.3.6.1.4.1.2011.6.139.11.1.1.14.1.2
+O	hwWlanConfigCommitAll	1.3.6.1.4.1.2011.6.139.11.1.1.11
+O	hwWlanConfigCompliances	1.3.6.1.4.1.2011.6.139.11.2.1
+O	hwWlanConfigConformance	1.3.6.1.4.1.2011.6.139.11.2
+O	hwWlanConfigObjectGroups	1.3.6.1.4.1.2011.6.139.11.2.2
+O	hwWlanConfigObjects	1.3.6.1.4.1.2011.6.139.11.1
+O	hwWlanConnectMasterControllerIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.58.1.3
+O	hwWlanConnectMasterControllerIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.58.1.4
+O	hwWlanConnectMasterControllerSwitch	1.3.6.1.4.1.2011.6.139.11.1.58.1.2
+O	hwWlanConnectMasterControllerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanConnectMasterControllerSwitch
+O	hwWlanCountryCode	1.3.6.1.4.1.2011.6.139.11.1.66.1.1
+O	hwWlanCountryCodeAvailableChannelSet2gBW20	1.3.6.1.4.1.2011.6.139.11.1.66.1.3
+O	hwWlanCountryCodeAvailableChannelSet2gBW40Minus	1.3.6.1.4.1.2011.6.139.11.1.66.1.5
+O	hwWlanCountryCodeAvailableChannelSet2gBW40Plus	1.3.6.1.4.1.2011.6.139.11.1.66.1.4
+O	hwWlanCountryCodeAvailableChannelSet5gBW160	1.3.6.1.4.1.2011.6.139.11.1.66.1.10
+O	hwWlanCountryCodeAvailableChannelSet5gBW20	1.3.6.1.4.1.2011.6.139.11.1.66.1.6
+O	hwWlanCountryCodeAvailableChannelSet5gBW40Minus	1.3.6.1.4.1.2011.6.139.11.1.66.1.8
+O	hwWlanCountryCodeAvailableChannelSet5gBW40Plus	1.3.6.1.4.1.2011.6.139.11.1.66.1.7
+O	hwWlanCountryCodeAvailableChannelSet5gBW80	1.3.6.1.4.1.2011.6.139.11.1.66.1.9
+O	hwWlanCountryCodeEngDescription	1.3.6.1.4.1.2011.6.139.11.1.66.1.2
+O	hwWlanCountryCodeEntry	1.3.6.1.4.1.2011.6.139.11.1.66.1
+O	hwWlanCountryCodeTable	1.3.6.1.4.1.2011.6.139.11.1.66
+O	hwWlanGlobalAeroscoutLocalIPv4	1.3.6.1.4.1.2011.6.139.11.1.1.35
+O	hwWlanGlobalAeroscoutLocalIPv6	1.3.6.1.4.1.2011.6.139.11.1.1.36
+O	hwWlanGlobalAntiInterferencePerPacketTpcSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.34
+O	hwWlanGlobalAntiInterferencePerPacketTpcSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanGlobalAntiInterferencePerPacketTpcSwitch
+O	hwWlanGlobalAntiInterferenceSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.33
+O	hwWlanGlobalAntiInterferenceSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanGlobalAntiInterferenceSwitch
+O	hwWlanGlobalApLldpSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.4
+O	hwWlanGlobalApLldpSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanGlobalApLldpSwitch
+O	hwWlanGlobalApPassword	1.3.6.1.4.1.2011.6.139.11.1.1.2
+O	hwWlanGlobalApUsername	1.3.6.1.4.1.2011.6.139.11.1.1.1
+O	hwWlanGlobalBleSourceIPAddress	1.3.6.1.4.1.2011.6.139.11.1.1.26
+O	hwWlanGlobalBleSourceIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.1.27
+O	hwWlanGlobalConfig	1.3.6.1.4.1.2011.6.139.11.1.1
+O	hwWlanGlobalIpv6Enable	1.3.6.1.4.1.2011.6.139.11.1.1.5
+O	hwWlanGlobalIpv6EnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanGlobalIpv6Enable
+O	hwWlanGlobalLocationSourceIPAddress	1.3.6.1.4.1.2011.6.139.11.1.1.20
+O	hwWlanGlobalLocationSourceIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.1.21
+O	hwWlanGlobalRogueDeviceLogSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.30
+O	hwWlanGlobalRogueDeviceLogSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanGlobalRogueDeviceLogSwitch
+O	hwWlanGlobalSpectrumAnalysisSourceIPAddress	1.3.6.1.4.1.2011.6.139.11.1.1.24
+O	hwWlanGlobalSpectrumAnalysisSourceIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.1.25
+O	hwWlanIDIndexedAPSpAPSystemProfile	1.3.6.1.4.1.2011.6.139.11.1.69.1.2
+O	hwWlanIDIndexedAPSpApId	1.3.6.1.4.1.2011.6.139.11.1.69.1.1
+O	hwWlanIDIndexedAPSpApMac	1.3.6.1.4.1.2011.6.139.11.1.69.1.4
+O	hwWlanIDIndexedAPSpApTypeInfo	1.3.6.1.4.1.2011.6.139.11.1.69.1.5
+O	hwWlanIDIndexedAPSpBleProfile	1.3.6.1.4.1.2011.6.139.11.1.69.1.8
+O	hwWlanIDIndexedAPSpDomainName	1.3.6.1.4.1.2011.6.139.11.1.69.1.24
+O	hwWlanIDIndexedAPSpDomainProfile	1.3.6.1.4.1.2011.6.139.11.1.69.1.3
+O	hwWlanIDIndexedAPSpLatitude	1.3.6.1.4.1.2011.6.139.11.1.69.1.10
+O	hwWlanIDIndexedAPSpLocation	1.3.6.1.4.1.2011.6.139.11.1.69.1.22
+O	hwWlanIDIndexedAPSpLongitude	1.3.6.1.4.1.2011.6.139.11.1.69.1.9
+O	hwWlanIDIndexedAPSpRowStatus	1.3.6.1.4.1.2011.6.139.11.1.69.1.7
+O	hwWlanIDIndexedAPSpSiteCode	1.3.6.1.4.1.2011.6.139.11.1.69.1.23
+O	hwWlanIDIndexedAPSpWidsProfile	1.3.6.1.4.1.2011.6.139.11.1.69.1.6
+O	hwWlanIDIndexedAPSpecificEntry	1.3.6.1.4.1.2011.6.139.11.1.69.1
+O	hwWlanIDIndexedAPSpecificTable	1.3.6.1.4.1.2011.6.139.11.1.69
+O	hwWlanIDIndexedSpApAddressMode	1.3.6.1.4.1.2011.6.139.11.1.69.1.11
+O	hwWlanIDIndexedSpApAddressModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanIDIndexedSpApAddressMode
+O	hwWlanIDIndexedSpApIPv4Address	1.3.6.1.4.1.2011.6.139.11.1.69.1.12
+O	hwWlanIDIndexedSpApIPv4Gateway	1.3.6.1.4.1.2011.6.139.11.1.69.1.14
+O	hwWlanIDIndexedSpApIPv4Mask	1.3.6.1.4.1.2011.6.139.11.1.69.1.13
+O	hwWlanIDIndexedSpApIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.69.1.15
+O	hwWlanIDIndexedSpApIPv6Gateway	1.3.6.1.4.1.2011.6.139.11.1.69.1.17
+O	hwWlanIDIndexedSpApIPv6PrefixLen	1.3.6.1.4.1.2011.6.139.11.1.69.1.16
+O	hwWlanIDIndexedSpApName	1.3.6.1.4.1.2011.6.139.11.1.69.1.21
+O	hwWlanIDIndexedSpBranchGroupName	1.3.6.1.4.1.2011.6.139.11.1.69.1.25
+O	hwWlanIDIndexedSpGroupName	1.3.6.1.4.1.2011.6.139.11.1.69.1.20
+O	hwWlanIDIndexedSpIPv4ACList	1.3.6.1.4.1.2011.6.139.11.1.69.1.18
+O	hwWlanIDIndexedSpIPv6ACList	1.3.6.1.4.1.2011.6.139.11.1.69.1.19
+O	hwWlanIDIndexedSpManagementVlan	1.3.6.1.4.1.2011.6.139.11.1.69.1.26
+O	hwWlanIotOperateCardId	1.3.6.1.4.1.2011.6.139.11.1.1.32.1.1
+O	hwWlanIotOperateEntry	1.3.6.1.4.1.2011.6.139.11.1.1.32.1
+O	hwWlanIotOperateTable	1.3.6.1.4.1.2011.6.139.11.1.1.32
+O	hwWlanIotOperateType	1.3.6.1.4.1.2011.6.139.11.1.1.32.1.2
+O	hwWlanIotOperateTypeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanIotOperateType
+O	hwWlanLBBtmFailTime	1.3.6.1.4.1.2011.6.139.11.1.64.1.12
+O	hwWlanLBChUtilGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.8
+O	hwWlanLBChUtilStartThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.9
+O	hwWlanLBDeauthFailTime	1.3.6.1.4.1.2011.6.139.11.1.64.1.11
+O	hwWlanLBDenyThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.3
+O	hwWlanLBGapStaNumThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.10
+O	hwWlanLBGapThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.2
+O	hwWlanLBGroupName	1.3.6.1.4.1.2011.6.139.11.1.64.1.1
+O	hwWlanLBGroupRowStatus	1.3.6.1.4.1.2011.6.139.11.1.64.1.6
+O	hwWlanLBGroupStatus	1.3.6.1.4.1.2011.6.139.11.1.64.1.5
+O	hwWlanLBMemberRowStatus	1.3.6.1.4.1.2011.6.139.11.1.65.1.1
+O	hwWlanLBMode	1.3.6.1.4.1.2011.6.139.11.1.64.1.7
+O	hwWlanLBModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanLBMode
+O	hwWlanLBRssiDiffGap	1.3.6.1.4.1.2011.6.139.11.1.64.1.17
+O	hwWlanLBRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.16
+O	hwWlanLBStartThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.4
+O	hwWlanLBSteerAuthRestrictThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.15
+O	hwWlanLBSteerProbeRestrictThreshold	1.3.6.1.4.1.2011.6.139.11.1.64.1.14
+O	hwWlanLBSteerRestrictTime	1.3.6.1.4.1.2011.6.139.11.1.64.1.13
+O	hwWlanLanguageCode	1.3.6.1.4.1.2011.6.139.11.1.59.1.1
+O	hwWlanLanguageCodeDescription	1.3.6.1.4.1.2011.6.139.11.1.59.1.2
+O	hwWlanLanguageCodeEntry	1.3.6.1.4.1.2011.6.139.11.1.59.1
+O	hwWlanLanguageCodeTable	1.3.6.1.4.1.2011.6.139.11.1.59
+O	hwWlanLicenseCentralizedClientIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.4
+O	hwWlanLicenseCentralizedClientIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.5
+O	hwWlanLicenseCentralizedEntry	1.3.6.1.4.1.2011.6.139.11.1.94.1
+O	hwWlanLicenseCentralizedGlobal	1.3.6.1.4.1.2011.6.139.11.1.1.29.1
+O	hwWlanLicenseCentralizedManagement	1.3.6.1.4.1.2011.6.139.11.1.1.29
+O	hwWlanLicenseCentralizedRole	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.6
+O	hwWlanLicenseCentralizedRoleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanLicenseCentralizedRole
+O	hwWlanLicenseCentralizedServerIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.2
+O	hwWlanLicenseCentralizedServerIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.3
+O	hwWlanLicenseCentralizedSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.1
+O	hwWlanLicenseCentralizedSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanLicenseCentralizedSwitch
+O	hwWlanLicenseCentralizedTable	1.3.6.1.4.1.2011.6.139.11.1.94
+O	hwWlanLicenseClientAllocedLicense	1.3.6.1.4.1.2011.6.139.11.1.94.1.8
+O	hwWlanLicenseClientIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.94.1.2
+O	hwWlanLicenseClientIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.94.1.3
+O	hwWlanLicenseClientLicenseRemain	1.3.6.1.4.1.2011.6.139.11.1.94.1.7
+O	hwWlanLicenseClientLocalLicense	1.3.6.1.4.1.2011.6.139.11.1.94.1.6
+O	hwWlanLicenseClientMac	1.3.6.1.4.1.2011.6.139.11.1.94.1.1
+O	hwWlanLicenseClientRole	1.3.6.1.4.1.2011.6.139.11.1.94.1.4
+O	hwWlanLicenseClientRoleDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanLicenseClientRole
+O	hwWlanLicenseClientState	1.3.6.1.4.1.2011.6.139.11.1.94.1.5
+O	hwWlanLicenseClientStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanLicenseClientState
+O	hwWlanLicensePoolTotal	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.8
+O	hwWlanLicensePoolUsed	1.3.6.1.4.1.2011.6.139.11.1.1.29.1.7
+O	hwWlanLoadBalanceStaticGroupEntry	1.3.6.1.4.1.2011.6.139.11.1.64.1
+O	hwWlanLoadBalanceStaticGroupMemberEntry	1.3.6.1.4.1.2011.6.139.11.1.65.1
+O	hwWlanLoadBalanceStaticGroupMemberTable	1.3.6.1.4.1.2011.6.139.11.1.65
+O	hwWlanLoadBalanceStaticGroupTable	1.3.6.1.4.1.2011.6.139.11.1.64
+O	hwWlanManualContainListEntry	1.3.6.1.4.1.2011.6.139.11.1.1.28.1
+O	hwWlanManualContainListMac	1.3.6.1.4.1.2011.6.139.11.1.1.28.1.1
+O	hwWlanManualContainListRowStatus	1.3.6.1.4.1.2011.6.139.11.1.1.28.1.2
+O	hwWlanManualContainListTable	1.3.6.1.4.1.2011.6.139.11.1.1.28
+O	hwWlanMasterControllerSwitch	1.3.6.1.4.1.2011.6.139.11.1.58.1.1
+O	hwWlanMasterControllerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMasterControllerSwitch
+O	hwWlanMemAcIndex	1.3.6.1.4.1.2011.6.139.11.1.58.2.1.1
+O	hwWlanMeshClientEdcaBeAIFSN	1.3.6.1.4.1.2011.6.139.11.1.36.1.23
+O	hwWlanMeshClientEdcaBeECWmax	1.3.6.1.4.1.2011.6.139.11.1.36.1.21
+O	hwWlanMeshClientEdcaBeECWmin	1.3.6.1.4.1.2011.6.139.11.1.36.1.22
+O	hwWlanMeshClientEdcaBeTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.36.1.24
+O	hwWlanMeshClientEdcaBkAIFSN	1.3.6.1.4.1.2011.6.139.11.1.36.1.27
+O	hwWlanMeshClientEdcaBkECWmax	1.3.6.1.4.1.2011.6.139.11.1.36.1.25
+O	hwWlanMeshClientEdcaBkECWmin	1.3.6.1.4.1.2011.6.139.11.1.36.1.26
+O	hwWlanMeshClientEdcaBkTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.36.1.28
+O	hwWlanMeshClientEdcaVideoAIFSN	1.3.6.1.4.1.2011.6.139.11.1.36.1.19
+O	hwWlanMeshClientEdcaVideoECWmax	1.3.6.1.4.1.2011.6.139.11.1.36.1.17
+O	hwWlanMeshClientEdcaVideoECWmin	1.3.6.1.4.1.2011.6.139.11.1.36.1.18
+O	hwWlanMeshClientEdcaVideoTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.36.1.20
+O	hwWlanMeshClientEdcaVoiceAIFSN	1.3.6.1.4.1.2011.6.139.11.1.36.1.15
+O	hwWlanMeshClientEdcaVoiceECWmax	1.3.6.1.4.1.2011.6.139.11.1.36.1.13
+O	hwWlanMeshClientEdcaVoiceECWmin	1.3.6.1.4.1.2011.6.139.11.1.36.1.14
+O	hwWlanMeshClientEdcaVoiceTXOPLimit	1.3.6.1.4.1.2011.6.139.11.1.36.1.16
+O	hwWlanMeshDhcpTrustPort	1.3.6.1.4.1.2011.6.139.11.1.36.1.3
+O	hwWlanMeshDhcpTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshDhcpTrustPort
+O	hwWlanMeshFwaEdcaMode	1.3.6.1.4.1.2011.6.139.11.1.36.1.11
+O	hwWlanMeshFwaEdcaModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshFwaEdcaMode
+O	hwWlanMeshFwaSwitch	1.3.6.1.4.1.2011.6.139.11.1.36.1.10
+O	hwWlanMeshFwaSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshFwaSwitch
+O	hwWlanMeshHOLinkHoldPeriod	1.3.6.1.4.1.2011.6.139.11.1.39.1.5
+O	hwWlanMeshHOLinkProbeInterval	1.3.6.1.4.1.2011.6.139.11.1.39.1.2
+O	hwWlanMeshHOLocationBasedAlgorithmEnable	1.3.6.1.4.1.2011.6.139.11.1.39.1.7
+O	hwWlanMeshHOLocationBasedAlgorithmEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshHOLocationBasedAlgorithmEnable
+O	hwWlanMeshHOMaxRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.39.1.4
+O	hwWlanMeshHOMinRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.39.1.3
+O	hwWlanMeshHOMovingDirection	1.3.6.1.4.1.2011.6.139.11.1.39.1.8
+O	hwWlanMeshHOMovingDirectionDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshHOMovingDirection
+O	hwWlanMeshHOPNCriteriaObserveTime	1.3.6.1.4.1.2011.6.139.11.1.39.1.9
+O	hwWlanMeshHOPNCriteriaQualifyTime	1.3.6.1.4.1.2011.6.139.11.1.39.1.10
+O	hwWlanMeshHORssiMargin	1.3.6.1.4.1.2011.6.139.11.1.39.1.6
+O	hwWlanMeshHandoverProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.39.1
+O	hwWlanMeshHandoverProfileName	1.3.6.1.4.1.2011.6.139.11.1.39.1.1
+O	hwWlanMeshHandoverProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.39.1.15
+O	hwWlanMeshHandoverProfileTable	1.3.6.1.4.1.2011.6.139.11.1.39
+O	hwWlanMeshID	1.3.6.1.4.1.2011.6.139.11.1.36.1.2
+O	hwWlanMeshLinkAgingTime	1.3.6.1.4.1.2011.6.139.11.1.36.1.30
+O	hwWlanMeshLinkReportInterval	1.3.6.1.4.1.2011.6.139.11.1.36.1.4
+O	hwWlanMeshMaxLinkNum	1.3.6.1.4.1.2011.6.139.11.1.36.1.5
+O	hwWlanMeshNdTrustPort	1.3.6.1.4.1.2011.6.139.11.1.36.1.29
+O	hwWlanMeshNdTrustPortDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshNdTrustPort
+O	hwWlanMeshProfileBeacon2gRate	1.3.6.1.4.1.2011.6.139.11.1.36.1.34
+O	hwWlanMeshProfileBeacon2gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshProfileBeacon2gRate
+O	hwWlanMeshProfileBeacon5gRate	1.3.6.1.4.1.2011.6.139.11.1.36.1.35
+O	hwWlanMeshProfileBeacon5gRateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshProfileBeacon5gRate
+O	hwWlanMeshProfileClientModeSwitch	1.3.6.1.4.1.2011.6.139.11.1.36.1.33
+O	hwWlanMeshProfileClientModeSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshProfileClientModeSwitch
+O	hwWlanMeshProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.36.1
+O	hwWlanMeshProfileHandoverProfileName	1.3.6.1.4.1.2011.6.139.11.1.36.1.9
+O	hwWlanMeshProfileName	1.3.6.1.4.1.2011.6.139.11.1.36.1.1
+O	hwWlanMeshProfilePriorityDscpMap80211e	1.3.6.1.4.1.2011.6.139.11.1.36.1.32
+O	hwWlanMeshProfilePriorityMapTrustMode	1.3.6.1.4.1.2011.6.139.11.1.36.1.31
+O	hwWlanMeshProfilePriorityMapTrustModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMeshProfilePriorityMapTrustMode
+O	hwWlanMeshProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.36.1.12
+O	hwWlanMeshProfileSwitchProbeInterval	1.3.6.1.4.1.2011.6.139.11.1.36.1.36
+O	hwWlanMeshProfileTable	1.3.6.1.4.1.2011.6.139.11.1.36
+O	hwWlanMeshRssiThreshold	1.3.6.1.4.1.2011.6.139.11.1.36.1.6
+O	hwWlanMeshSecurityProfileName	1.3.6.1.4.1.2011.6.139.11.1.36.1.8
+O	hwWlanMeshUrgentHandoverLowRatePeriod	1.3.6.1.4.1.2011.6.139.11.1.39.1.12
+O	hwWlanMeshUrgentHandoverLowRateThreshold	1.3.6.1.4.1.2011.6.139.11.1.39.1.11
+O	hwWlanMeshUrgentHandoverPunishmentPeriod	1.3.6.1.4.1.2011.6.139.11.1.39.1.13
+O	hwWlanMeshUrgentHandoverPunishmentRssi	1.3.6.1.4.1.2011.6.139.11.1.39.1.14
+O	hwWlanMeshWhitelistPeerApMac	1.3.6.1.4.1.2011.6.139.11.1.38.1.1
+O	hwWlanMeshWhitelistProfileConfigEntry	1.3.6.1.4.1.2011.6.139.11.1.38.1
+O	hwWlanMeshWhitelistProfileConfigTable	1.3.6.1.4.1.2011.6.139.11.1.38
+O	hwWlanMeshWhitelistProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.37.1
+O	hwWlanMeshWhitelistProfileName	1.3.6.1.4.1.2011.6.139.11.1.37.1.1
+O	hwWlanMeshWhitelistProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.37.1.2
+O	hwWlanMeshWhitelistProfileTable	1.3.6.1.4.1.2011.6.139.11.1.37
+O	hwWlanMeshWhitelistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.38.1.2
+O	hwWlanMobilityAcEntry	1.3.6.1.4.1.2011.6.139.11.1.58.2.1
+O	hwWlanMobilityAcTable	1.3.6.1.4.1.2011.6.139.11.1.58.2
+O	hwWlanMobilityClientIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.58.7.1.1
+O	hwWlanMobilityClientIPv4Entry	1.3.6.1.4.1.2011.6.139.11.1.58.7.1
+O	hwWlanMobilityClientIPv4State	1.3.6.1.4.1.2011.6.139.11.1.58.7.1.2
+O	hwWlanMobilityClientIPv4StateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityClientIPv4State
+O	hwWlanMobilityClientIPv4Table	1.3.6.1.4.1.2011.6.139.11.1.58.7
+O	hwWlanMobilityClientIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.58.8.1.1
+O	hwWlanMobilityClientIPv6Entry	1.3.6.1.4.1.2011.6.139.11.1.58.8.1
+O	hwWlanMobilityClientIPv6State	1.3.6.1.4.1.2011.6.139.11.1.58.8.1.2
+O	hwWlanMobilityClientIPv6StateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityClientIPv6State
+O	hwWlanMobilityClientIPv6Table	1.3.6.1.4.1.2011.6.139.11.1.58.8
+O	hwWlanMobilityGroupEntry	1.3.6.1.4.1.2011.6.139.11.1.58.3.1
+O	hwWlanMobilityGroupMemberACIndex	1.3.6.1.4.1.2011.6.139.11.1.58.4.1.1
+O	hwWlanMobilityGroupMemberEntry	1.3.6.1.4.1.2011.6.139.11.1.58.4.1
+O	hwWlanMobilityGroupMemberRowStatus	1.3.6.1.4.1.2011.6.139.11.1.58.4.1.2
+O	hwWlanMobilityGroupMemberTable	1.3.6.1.4.1.2011.6.139.11.1.58.4
+O	hwWlanMobilityGroupName	1.3.6.1.4.1.2011.6.139.11.1.58.3.1.1
+O	hwWlanMobilityGroupRowStatus	1.3.6.1.4.1.2011.6.139.11.1.58.3.1.2
+O	hwWlanMobilityGroupTable	1.3.6.1.4.1.2011.6.139.11.1.58.3
+O	hwWlanMobilityManagement	1.3.6.1.4.1.2011.6.139.11.1.58.1
+O	hwWlanMobilityMemberIPv4Addr	1.3.6.1.4.1.2011.6.139.11.1.58.5.1.1
+O	hwWlanMobilityMemberIPv4Description	1.3.6.1.4.1.2011.6.139.11.1.58.5.1.2
+O	hwWlanMobilityMemberIPv4Entry	1.3.6.1.4.1.2011.6.139.11.1.58.5.1
+O	hwWlanMobilityMemberIPv4RowStatus	1.3.6.1.4.1.2011.6.139.11.1.58.5.1.4
+O	hwWlanMobilityMemberIPv4State	1.3.6.1.4.1.2011.6.139.11.1.58.5.1.3
+O	hwWlanMobilityMemberIPv4StateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityMemberIPv4State
+O	hwWlanMobilityMemberIPv4Table	1.3.6.1.4.1.2011.6.139.11.1.58.5
+O	hwWlanMobilityMemberIPv6Addr	1.3.6.1.4.1.2011.6.139.11.1.58.6.1.1
+O	hwWlanMobilityMemberIPv6Description	1.3.6.1.4.1.2011.6.139.11.1.58.6.1.2
+O	hwWlanMobilityMemberIPv6Entry	1.3.6.1.4.1.2011.6.139.11.1.58.6.1
+O	hwWlanMobilityMemberIPv6RowStatus	1.3.6.1.4.1.2011.6.139.11.1.58.6.1.4
+O	hwWlanMobilityMemberIPv6State	1.3.6.1.4.1.2011.6.139.11.1.58.6.1.3
+O	hwWlanMobilityMemberIPv6StateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityMemberIPv6State
+O	hwWlanMobilityMemberIPv6Table	1.3.6.1.4.1.2011.6.139.11.1.58.6
+O	hwWlanMobilityObjects	1.3.6.1.4.1.2011.6.139.11.1.58
+O	hwWlanMobilityServerIPv4	1.3.6.1.4.1.2011.6.139.11.1.58.1.5
+O	hwWlanMobilityServerIPv6	1.3.6.1.4.1.2011.6.139.11.1.58.1.6
+O	hwWlanMobilityServerLocalIPv4	1.3.6.1.4.1.2011.6.139.11.1.58.1.9
+O	hwWlanMobilityServerState	1.3.6.1.4.1.2011.6.139.11.1.58.1.7
+O	hwWlanMobilityServerStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityServerState
+O	hwWlanMobilityServerSwitch	1.3.6.1.4.1.2011.6.139.11.1.58.1.8
+O	hwWlanMobilityServerSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanMobilityServerSwitch
+O	hwWlanNaviACLocalEntry	1.3.6.1.4.1.2011.6.139.11.1.89.1.1
+O	hwWlanNaviACLocalTable	1.3.6.1.4.1.2011.6.139.11.1.89.1
+O	hwWlanNaviACManagement	1.3.6.1.4.1.2011.6.139.11.1.89
+O	hwWlanNaviACRemoteEnable	1.3.6.1.4.1.2011.6.139.11.1.89.2.1
+O	hwWlanNaviACRemoteEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanNaviACRemoteEnable
+O	hwWlanNaviACRemoteEntry	1.3.6.1.4.1.2011.6.139.11.1.89.3.1
+O	hwWlanNaviACRemoteManagement	1.3.6.1.4.1.2011.6.139.11.1.89.2
+O	hwWlanNaviACRemoteTable	1.3.6.1.4.1.2011.6.139.11.1.89.3
+O	hwWlanNaviACVapEntry	1.3.6.1.4.1.2011.6.139.11.1.89.4.1
+O	hwWlanNaviACVapTable	1.3.6.1.4.1.2011.6.139.11.1.89.4
+O	hwWlanNaviLocalACDescription	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.4
+O	hwWlanNaviLocalACID	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.1
+O	hwWlanNaviLocalACIPv4	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.2
+O	hwWlanNaviLocalACIPv6	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.3
+O	hwWlanNaviLocalACMac	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.6
+O	hwWlanNaviLocalACRowStatus	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.8
+O	hwWlanNaviLocalACStaNumber	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.7
+O	hwWlanNaviLocalACState	1.3.6.1.4.1.2011.6.139.11.1.89.3.1.5
+O	hwWlanNaviLocalACStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanNaviLocalACState
+O	hwWlanNaviRemoteACDescription	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.4
+O	hwWlanNaviRemoteACID	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.1
+O	hwWlanNaviRemoteACIPv4	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.2
+O	hwWlanNaviRemoteACIPv6	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.3
+O	hwWlanNaviRemoteACMac	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.6
+O	hwWlanNaviRemoteACRowStatus	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.8
+O	hwWlanNaviRemoteACStaNumber	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.7
+O	hwWlanNaviRemoteACState	1.3.6.1.4.1.2011.6.139.11.1.89.1.1.5
+O	hwWlanNaviRemoteACStateDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanNaviRemoteACState
+O	hwWlanNaviVapACWlanId	1.3.6.1.4.1.2011.6.139.11.1.89.4.1.1
+O	hwWlanNaviVapProfileName	1.3.6.1.4.1.2011.6.139.11.1.89.4.1.2
+O	hwWlanNaviVapRowStatus	1.3.6.1.4.1.2011.6.139.11.1.89.4.1.3
+O	hwWlanNeighborRelation	1.3.6.1.4.1.2011.6.139.11.1.1.31
+O	hwWlanNeighborRelationApName	1.3.6.1.4.1.2011.6.139.11.1.1.31.1.1.1
+O	hwWlanNeighborRelationEntry	1.3.6.1.4.1.2011.6.139.11.1.1.31.1.1
+O	hwWlanNeighborRelationNeighborApName	1.3.6.1.4.1.2011.6.139.11.1.1.31.1.1.2
+O	hwWlanNeighborRelationNeighborRowStatus	1.3.6.1.4.1.2011.6.139.11.1.1.31.1.1.3
+O	hwWlanNeighborRelationTable	1.3.6.1.4.1.2011.6.139.11.1.1.31.1
+O	hwWlanPPSKBranchGroup	1.3.6.1.4.1.2011.6.139.11.1.29.1.9
+O	hwWlanPPSKEntry	1.3.6.1.4.1.2011.6.139.11.1.29.1
+O	hwWlanPPSKExpireDate	1.3.6.1.4.1.2011.6.139.11.1.29.1.5
+O	hwWlanPPSKExpireHour	1.3.6.1.4.1.2011.6.139.11.1.29.1.6
+O	hwWlanPPSKMaxDevice	1.3.6.1.4.1.2011.6.139.11.1.29.1.8
+O	hwWlanPPSKPskMode	1.3.6.1.4.1.2011.6.139.11.1.29.1.2
+O	hwWlanPPSKPskModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanPPSKPskMode
+O	hwWlanPPSKPskUserGroup	1.3.6.1.4.1.2011.6.139.11.1.29.1.4
+O	hwWlanPPSKPskValue	1.3.6.1.4.1.2011.6.139.11.1.29.1.3
+O	hwWlanPPSKRowStatus	1.3.6.1.4.1.2011.6.139.11.1.29.1.12
+O	hwWlanPPSKSsid	1.3.6.1.4.1.2011.6.139.11.1.29.1.7
+O	hwWlanPPSKStaMac	1.3.6.1.4.1.2011.6.139.11.1.29.1.10
+O	hwWlanPPSKTable	1.3.6.1.4.1.2011.6.139.11.1.29
+O	hwWlanPPSKUserName	1.3.6.1.4.1.2011.6.139.11.1.29.1.1
+O	hwWlanPPSKVlan	1.3.6.1.4.1.2011.6.139.11.1.29.1.11
+O	hwWlanProtect	1.3.6.1.4.1.2011.6.139.11.1.1.12
+O	hwWlanProtectIPv6Address	1.3.6.1.4.1.2011.6.139.11.1.1.12.2
+O	hwWlanProtectIpAddress	1.3.6.1.4.1.2011.6.139.11.1.1.12.1
+O	hwWlanProtectPriority	1.3.6.1.4.1.2011.6.139.11.1.1.12.3
+O	hwWlanProtectRestoreSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.12.5
+O	hwWlanProtectRestoreSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanProtectRestoreSwitch
+O	hwWlanProtectSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.12.4
+O	hwWlanProtectSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanProtectSwitch
+O	hwWlanRadioCalibrateAutoInterval	1.3.6.1.4.1.2011.6.139.11.1.57.4
+O	hwWlanRadioCalibrateAutoStartTime	1.3.6.1.4.1.2011.6.139.11.1.57.7
+O	hwWlanRadioCalibrateEnvironmentDeteriorateValue	1.3.6.1.4.1.2011.6.139.11.1.57.18
+O	hwWlanRadioCalibrateFlexRadioManualRecognize	1.3.6.1.4.1.2011.6.139.11.1.57.12
+O	hwWlanRadioCalibrateFlexRadioManualRecognizeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateFlexRadioManualRecognize
+O	hwWlanRadioCalibrateFlexibleRadio	1.3.6.1.4.1.2011.6.139.11.1.57.11
+O	hwWlanRadioCalibrateFlexibleRadioDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateFlexibleRadio
+O	hwWlanRadioCalibrateFlexibleRadioProcess	1.3.6.1.4.1.2011.6.139.11.1.57.13
+O	hwWlanRadioCalibrateFlexibleRadioProcessDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateFlexibleRadioProcess
+O	hwWlanRadioCalibrateFlexibleRadioRecognizeTime	1.3.6.1.4.1.2011.6.139.11.1.57.14
+O	hwWlanRadioCalibrateManagement	1.3.6.1.4.1.2011.6.139.11.1.57
+O	hwWlanRadioCalibrateManualApGroup	1.3.6.1.4.1.2011.6.139.11.1.57.8
+O	hwWlanRadioCalibrateManualApList	1.3.6.1.4.1.2011.6.139.11.1.57.9
+O	hwWlanRadioCalibrateManualProcess	1.3.6.1.4.1.2011.6.139.11.1.57.10
+O	hwWlanRadioCalibrateManualStartup	1.3.6.1.4.1.2011.6.139.11.1.57.3
+O	hwWlanRadioCalibrateMode	1.3.6.1.4.1.2011.6.139.11.1.57.1
+O	hwWlanRadioCalibrateModeDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateMode
+O	hwWlanRadioCalibratePolicy	1.3.6.1.4.1.2011.6.139.11.1.57.5
+O	hwWlanRadioCalibrateReferenceDataAnalysis	1.3.6.1.4.1.2011.6.139.11.1.57.17
+O	hwWlanRadioCalibrateReferenceDataAnalysisDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateReferenceDataAnalysis
+O	hwWlanRadioCalibrateScheduleTime	1.3.6.1.4.1.2011.6.139.11.1.57.2
+O	hwWlanRadioCalibrateScheduleTimeRange	1.3.6.1.4.1.2011.6.139.11.1.57.16
+O	hwWlanRadioCalibrateSensitivity	1.3.6.1.4.1.2011.6.139.11.1.57.6
+O	hwWlanRadioCalibrateSensitivityCustomValue	1.3.6.1.4.1.2011.6.139.11.1.57.15
+O	hwWlanRadioCalibrateSensitivityDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanRadioCalibrateSensitivity
+O	hwWlanReportStaAssocInfo	1.3.6.1.4.1.2011.6.139.11.1.1.19
+O	hwWlanReportStaAssocInfoDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanReportStaAssocInfo
+O	hwWlanReportStaInfo	1.3.6.1.4.1.2011.6.139.11.1.1.15
+O	hwWlanReportStaInfoDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanReportStaInfo
+O	hwWlanStaBlacklistConfig	1.3.6.1.4.1.2011.6.139.11.1.27
+O	hwWlanStaBlacklistProfileConfigEntry	1.3.6.1.4.1.2011.6.139.11.1.27.2.1
+O	hwWlanStaBlacklistProfileConfigTable	1.3.6.1.4.1.2011.6.139.11.1.27.2
+O	hwWlanStaBlacklistProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.27.1.1
+O	hwWlanStaBlacklistProfileName	1.3.6.1.4.1.2011.6.139.11.1.27.1.1.1
+O	hwWlanStaBlacklistProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.27.1.1.2
+O	hwWlanStaBlacklistProfileTable	1.3.6.1.4.1.2011.6.139.11.1.27.1
+O	hwWlanStaBlacklistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.27.2.1.2
+O	hwWlanStaBlacklistStaMac	1.3.6.1.4.1.2011.6.139.11.1.27.2.1.1
+O	hwWlanStaBlacklistStaMacDescription	1.3.6.1.4.1.2011.6.139.11.1.27.2.1.3
+O	hwWlanStaDelayOffLineAgingTime	1.3.6.1.4.1.2011.6.139.11.1.1.23.2
+O	hwWlanStaDelayOffLineMaxNum	1.3.6.1.4.1.2011.6.139.11.1.1.23.4
+O	hwWlanStaDelayOffLineNewStaOnlineSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.23.3
+O	hwWlanStaDelayOffLineNewStaOnlineSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanStaDelayOffLineNewStaOnlineSwitch
+O	hwWlanStaDelayOffLineSwitch	1.3.6.1.4.1.2011.6.139.11.1.1.23.1
+O	hwWlanStaDelayOffLineSwitchDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanStaDelayOffLineSwitch
+O	hwWlanStaDelayOffline	1.3.6.1.4.1.2011.6.139.11.1.1.23
+O	hwWlanStaWhitelistConfig	1.3.6.1.4.1.2011.6.139.11.1.26
+O	hwWlanStaWhitelistOui	1.3.6.1.4.1.2011.6.139.11.1.26.3.1.1
+O	hwWlanStaWhitelistOuiDescription	1.3.6.1.4.1.2011.6.139.11.1.26.3.1.3
+O	hwWlanStaWhitelistOuiRowStatus	1.3.6.1.4.1.2011.6.139.11.1.26.3.1.2
+O	hwWlanStaWhitelistProfileConfigEntry	1.3.6.1.4.1.2011.6.139.11.1.26.2.1
+O	hwWlanStaWhitelistProfileConfigTable	1.3.6.1.4.1.2011.6.139.11.1.26.2
+O	hwWlanStaWhitelistProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.26.1.1
+O	hwWlanStaWhitelistProfileName	1.3.6.1.4.1.2011.6.139.11.1.26.1.1.1
+O	hwWlanStaWhitelistProfileOuiEntry	1.3.6.1.4.1.2011.6.139.11.1.26.3.1
+O	hwWlanStaWhitelistProfileOuiTable	1.3.6.1.4.1.2011.6.139.11.1.26.3
+O	hwWlanStaWhitelistProfileRowStatus	1.3.6.1.4.1.2011.6.139.11.1.26.1.1.2
+O	hwWlanStaWhitelistProfileTable	1.3.6.1.4.1.2011.6.139.11.1.26.1
+O	hwWlanStaWhitelistRowStatus	1.3.6.1.4.1.2011.6.139.11.1.26.2.1.2
+O	hwWlanStaWhitelistStaMac	1.3.6.1.4.1.2011.6.139.11.1.26.2.1.1
+O	hwWlanStaWhitelistStaMacDescription	1.3.6.1.4.1.2011.6.139.11.1.26.2.1.3
+O	hwWlanStationIpv6Enable	1.3.6.1.4.1.2011.6.139.11.1.1.6
+O	hwWlanStationIpv6EnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanStationIpv6Enable
+O	hwWlanUsernamePasswordApMac	1.3.6.1.4.1.2011.6.139.11.1.1.3
+O	hwWlanVlanPoolEntry	1.3.6.1.4.1.2011.6.139.11.1.25.1
+O	hwWlanVlanPoolTable	1.3.6.1.4.1.2011.6.139.11.1.25
+O	hwWlanWideBandEnable	1.3.6.1.4.1.2011.6.139.11.1.11.1.7
+O	hwWlanWideBandEnableDefinition	HUAWEI-WLAN-CONFIGURATION-MIB::hwWlanWideBandEnable
+O	hwWmiApplicationStatisticsDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.21
+O	hwWmiCpcarDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.19
+O	hwWmiDeviceDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.9
+O	hwWmiEmdiDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.20
+O	hwWmiInterfaceDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.12
+O	hwWmiKeepAliveInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.5
+O	hwWmiLocationDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.15
+O	hwWmiLogDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.14
+O	hwWmiLogModuleist	1.3.6.1.4.1.2011.6.139.11.1.91.1.22
+O	hwWmiMaxPacketSize	1.3.6.1.4.1.2011.6.139.11.1.91.1.8
+O	hwWmiNeighborDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.18
+O	hwWmiProfileEntry	1.3.6.1.4.1.2011.6.139.11.1.91.1
+O	hwWmiProfileTable	1.3.6.1.4.1.2011.6.139.11.1.91
+O	hwWmiRadioDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.11
+O	hwWmiReportInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.4
+O	hwWmiRetryConnectionCnt	1.3.6.1.4.1.2011.6.139.11.1.91.1.7
+O	hwWmiRetryConnectionInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.6
+O	hwWmiRowStatus	1.3.6.1.4.1.2011.6.139.11.1.91.1.17
+O	hwWmiSecurityDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.16
+O	hwWmiServerIPv4	1.3.6.1.4.1.2011.6.139.11.1.91.1.2
+O	hwWmiServerPort	1.3.6.1.4.1.2011.6.139.11.1.91.1.3
+O	hwWmiServerProfileName	1.3.6.1.4.1.2011.6.139.11.1.91.1.1
+O	hwWmiSsidDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.10
+O	hwWmiTerminalDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.13
+O	hwWmiTerminalDhcpOptionDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.23
+O	hwWmiTerminalHttpUaDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.24
+O	hwWmiTerminalMdnsDataInterval	1.3.6.1.4.1.2011.6.139.11.1.91.1.25
+X
+D	hw2GRadioRu26ToleranceSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioAgileAntennaPolarSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioApEDCABEAckPolicy
+d	1	normal
+d	2	noAck
+D	hw2gRadioApEDCABKAckPolicy
+d	1	normal
+d	2	noAck
+D	hw2gRadioApEDCAVideoAckPolicy
+d	1	normal
+d	2	noAck
+D	hw2gRadioApEDCAVoiceAckPolicy
+d	1	normal
+d	2	noAck
+D	hw2gRadioAutoOffServiceSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioBeamformingSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioChannelSwitchAnnouncementSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioChannelSwitchMode
+d	1	continueTransmitting
+d	2	stopTransmitting
+D	hw2gRadioDot11axGuardIntervalMode
+d	1	gi0dot8
+d	2	gi1dot6
+d	3	gi3dot2
+D	hw2gRadioGuardIntervalMode
+d	1	short
+d	2	normal
+D	hw2gRadioHtAmpduSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioInterferenceDetectSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioPowerAutoAdjustSwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioProfileRadioType
+d	1	dot11b
+d	17	dot11ax
+d	5	dot11g
+d	9	dot11n
+D	hw2gRadioProfileSmartAntennaEnable
+d	1	default
+d	2	enable
+d	3	disable
+D	hw2gRadioProfileUtmostPowerSwitch
+d	1	disable
+d	2	auto
+d	3	enable
+D	hw2gRadioRtsCtsMode
+d	1	disable
+d	2	ctsToSelf
+d	3	rtsCts
+D	hw2gRadioShortPreamble
+d	1	disable
+d	2	enable
+D	hw2gRadioWifiLight
+d	1	signalStrength
+d	2	traffic
+D	hw2gRadioWmmMandatorySwitch
+d	1	disable
+d	2	enable
+D	hw2gRadioWmmSwitch
+d	1	disable
+d	2	enable
+D	hw5GRadioRu26ToleranceSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioAgileAntennaPolarSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioApEDCABEAckPolicy
+d	1	normal
+d	2	noAck
+D	hw5gRadioApEDCABKAckPolicy
+d	1	normal
+d	2	noAck
+D	hw5gRadioApEDCAVideoAckPolicy
+d	1	normal
+d	2	noAck
+D	hw5gRadioApEDCAVoiceAckPolicy
+d	1	normal
+d	2	noAck
+D	hw5gRadioAutoOffServiceSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioBeamformingSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioChannelSwitchAnnouncementSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioChannelSwitchMode
+d	1	continueTransmitting
+d	2	stopTransmitting
+D	hw5gRadioDot11axGuardIntervalMode
+d	1	gi0dot8
+d	2	gi1dot6
+d	3	gi3dot2
+D	hw5gRadioGuardIntervalMode
+d	1	short
+d	2	normal
+D	hw5gRadioHtAmpduSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioInterferenceDetectSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioPowerAutoAdjustSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioProfileMuMIMOEnable
+d	1	disable
+d	2	enable
+D	hw5gRadioProfileRadioType
+d	14	dot11ac
+d	16	dot11ax
+d	2	dot11a
+d	6	dot11n
+D	hw5gRadioProfileSmartAntennaEnable
+d	1	default
+d	2	enable
+d	3	disable
+D	hw5gRadioProfileUtmostPowerSwitch
+d	1	disable
+d	2	auto
+d	3	enable
+D	hw5gRadioRtsCtsMode
+d	1	disable
+d	2	ctsToSelf
+d	3	rtsCts
+D	hw5gRadioShortPreamble
+d	1	disable
+d	2	enable
+D	hw5gRadioVhtAmsduSwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioWifiLight
+d	1	signalStrength
+d	2	traffic
+D	hw5gRadioWmmMandatorySwitch
+d	1	disable
+d	2	enable
+D	hw5gRadioWmmSwitch
+d	1	disable
+d	2	enable
+D	hwAPBranchGroupFileStatus
+d	1	normal
+d	10	na
+d	2	unload
+d	3	loading
+d	4	loadfailcancel
+d	5	loadfailwriteflashfail
+d	6	loadfailfilenotexist
+d	7	loadfailtimeout
+d	8	loadfailexception
+d	9	loadfileabnormalfile
+D	hwAPGroupRadioCalibrateFlexibleRadio
+d	1	disable
+d	2	enable
+D	hwAPGrpAPIPVersion
+d	1	all
+d	2	ipv4
+d	3	ipv6
+D	hwAPGrpAutoBandwidthSelectSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpAutoChannelSelectSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpAutoTxPowerSelectSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpCardConnType
+d	1	serial
+d	2	ethernet
+d	3	unknown
+D	hwAPGrpCardNetProtocolType
+d	1	udp
+d	2	tcp
+d	3	invalid
+D	hwAPGrpRadioBandwidth
+d	1	ht20
+d	2	ht40Plus
+d	255	invalid
+d	3	ht40Minus
+d	4	ht80
+d	5	ht160
+D	hwAPGrpRadioFrequency
+d	1	frequency2G
+d	2	frequency5G
+D	hwAPGrpRadioSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpRadioWorkMode
+d	1	normal
+d	2	monitor
+d	3	dualband
+d	4	proxyScan
+D	hwAPGrpReferenceDataAnalysis
+d	1	disable
+d	2	enable
+D	hwAPGrpSfnRoamBeaconSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpSfnRoamCtsSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpSpectrumAnalysisSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpWPInterfaceType
+d	1	fe
+d	2	ge
+d	3	trunk
+d	4	multige
+d	5	xge
+D	hwAPGrpWidsDeviceDetectSwitch
+d	1	disable
+d	2	enable
+D	hwAPGrpWidsRogueContainSwitch
+d	1	disable
+d	2	enable
+D	hwAPPortLinkProfileAdminStatus
+d	1	down
+d	2	up
+D	hwAPPortLinkProfileCrcAlarmEnable
+d	1	disable
+d	2	enable
+D	hwAPPortLinkProfileLldpEnable
+d	1	disable
+d	2	enable
+D	hwAPPortLinkProfileLldpLegacyPowerCapability
+d	1	enable
+d	2	disable
+D	hwAPPortLinkProfileLldpdot3PowerFormat
+d	1	default
+d	2	ab
+d	3	at
+d	4	bt
+D	hwAPPortLinkProfilePoeForcePowerSwitch
+d	1	disable
+d	2	enable
+D	hwAPPortLinkProfilePoeLegacySwitch
+d	1	disable
+d	2	enable
+D	hwAPPortLinkProfilePoePriority
+d	1	critical
+d	2	high
+d	3	low
+D	hwAPPortLinkProfilePoeSwitch
+d	1	disable
+d	2	enable
+D	hwAPSpApAddressMode
+d	1	static
+d	2	dhcp
+d	3	slaac
+D	hwAPSpAutoBandwidthSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwAPSpAutoChannelSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwAPSpAutoTxPowerSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwAPSpCardConnType
+d	1	serial
+d	2	ethernet
+d	3	unknown
+D	hwAPSpIoTNetProtocolType
+d	1	udp
+d	2	tcp
+d	3	invalid
+D	hwAPSpRadioBandwidth
+d	1	ht20
+d	2	ht40Plus
+d	255	invalid
+d	3	ht40Minus
+d	4	ht80
+d	5	ht160
+D	hwAPSpRadioCalibrateFlexibleRadio
+d	1	disable
+d	255	invalid
+D	hwAPSpRadioFrequency
+d	1	frequency2G
+d	2	frequency5G
+d	255	invalid
+D	hwAPSpRadioSwitch
+d	1	disable
+d	255	invalid
+D	hwAPSpRadioWorkMode
+d	1	normal
+d	2	monitor
+d	255	invalid
+d	3	dualband
+d	4	proxyScan
+D	hwAPSpReferenceDataAnalysis
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwAPSpSfnRoamBeaconSwitch
+d	1	disable
+d	255	invalid
+D	hwAPSpSfnRoamCtsSwitch
+d	1	disable
+d	255	invalid
+D	hwAPSpSpectrumAnalysisSwitch
+d	2	enable
+d	255	invalid
+D	hwAPSpWPInterfaceType
+d	1	fe
+d	2	ge
+d	3	trunk
+d	4	multige
+d	5	xge
+D	hwAPSpWidsDeviceDetectSwitch
+d	2	enable
+d	255	invalid
+D	hwAPSpWidsRogueContainSwitch
+d	2	enable
+d	255	invalid
+D	hwAPTrafficProfileFilterDirection
+d	1	inbound
+d	2	outbound
+D	hwAPTrafficProfileFilterType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+D	hwAPTrafficProfileIGMPSnooping
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileIGMPSnoopingReportSuppress
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileMcToUc
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileMcToUcDynamicAdatptive
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileMldSnooping
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeBcMcDenyAll
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeBcMcMismatchAct
+d	1	traverse
+d	2	drop
+D	hwAPTrafficProfileOptimizeProxyARP
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeProxyND
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeStaBridgeForward
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeUcSendARP
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeUcSendDHCP
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileOptimizeUcSendND
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfilePriorityMapDnTrustMode
+d	1	trustDSCP
+d	2	trust8021P
+D	hwAPTrafficProfilePriorityMapUpPayloadTrustMode
+d	1	trust80211E
+d	2	trustDSCP
+D	hwAPTrafficProfilePriorityMapUpTrustMode
+d	1	trust80211e
+d	2	trustdscp
+D	hwAPTrafficProfileRateLimitClientDynamic
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileRemarkDirection
+d	1	inbound
+d	2	outbound
+D	hwAPTrafficProfileRemarkIPType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+D	hwAPTrafficProfileRemarkType
+d	1	dscp
+d	3	dot11e
+D	hwAPTrafficProfileSvpVoice
+d	1	disable
+d	2	enable
+D	hwAPTrafficProfileUserIsolate
+d	1	disable
+d	2	l3Isolate
+d	3	l2Isolate
+D	hwAPWiredPortProfileArpBindCheck
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileDhcpTrust
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileIGMPSnooping
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileIpBindCheck
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileLearnAddress
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileLearnIpv6Address
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileMLDSnooping
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileNdTrust
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfilePortForwardMode
+d	1	directForward
+d	2	tunnel
+D	hwAPWiredPortProfilePortMode
+d	1	root
+d	2	endpoint
+d	256	null
+d	3	middle
+D	hwAPWiredPortProfilePortSTPSwitch
+d	1	disable
+d	2	enable
+d	3	auto
+D	hwAPWiredPortProfilePortSec
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfilePortSecProtectAction
+d	1	restrict
+d	2	protect
+D	hwAPWiredPortProfilePortSecStickyMac
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileSTPAutoShutdown
+d	1	disable
+d	2	enable
+D	hwAPWiredPortProfileTrafficFilterDirection
+d	1	inbound
+d	2	outbound
+D	hwAPWiredPortProfileTrafficFilterType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+D	hwAPWiredPortProfileTrafficRemarkDirection
+d	1	inbond
+d	2	outbond
+D	hwAPWiredPortProfileTrafficRemarkIPType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+D	hwAPWiredPortProfileTrafficRemarkType
+d	1	dscp
+d	2	dot1p
+D	hwAPWiredPortProfileUserIsolate
+d	1	disable
+d	2	l3Isolate
+d	3	l2Isolate
+D	hwAirScanChannelSet
+d	1	countryChannel
+d	2	dcaChannel
+d	3	workChannel
+D	hwAirScanEnhancement
+d	1	disable
+d	2	enable
+D	hwAirScanSwitch
+d	1	disable
+d	2	enable
+D	hwAirScanVideoAware
+d	1	disable
+d	2	enable
+D	hwAirScanVoiceAware
+d	1	disable
+d	2	enable
+D	hwApProfAlarmRestrictionSwitch
+d	1	disable
+d	2	enable
+D	hwApProfAntennaOutputMode
+d	1	combine
+d	2	split
+D	hwApProfBroadcastSuppressionAllEnable
+d	1	disable
+d	2	enable
+D	hwApProfBroadcastSuppressionArpEnable
+d	1	disable
+d	2	enable
+D	hwApProfBroadcastSuppressionIgmpEnable
+d	1	disable
+d	2	enable
+D	hwApProfBroadcastSuppressionNdEnable
+d	1	disable
+d	2	enable
+D	hwApProfBroadcastSuppressionOtherEnable
+d	1	disable
+d	2	enable
+D	hwApProfCapwapDtlsDataSwitch
+d	1	disable
+d	2	enable
+d	3	notconfig
+D	hwApProfCardConnectType
+d	1	serial
+d	2	ethernet
+D	hwApProfChannelLoadMode
+d	1	indoor
+d	2	outdoor
+D	hwApProfConsoleBLEMode
+d	1	disable
+d	2	dynamic
+d	3	persistent
+D	hwApProfConsoleSwitch
+d	1	disable
+d	2	enable
+D	hwApProfDhcpv4Option12
+d	1	apTypeApMac
+d	2	apName
+d	3	disable
+D	hwApProfEapResponseMode
+d	1	broadcast
+d	2	multicast
+d	3	specific
+d	4	learnling
+D	hwApProfEapResponseTransform
+d	1	equalBssid
+d	2	always
+D	hwApProfEapStartMode
+d	1	broadcast
+d	2	multicast
+d	3	unicast
+D	hwApProfEapStartTransform
+d	1	equalBssid
+d	2	always
+D	hwApProfKeepServiceSwitch
+d	1	enable
+d	2	disable
+d	3	allowaccess
+d	4	allowAccessAlsoNoauth
+D	hwApProfLedSwitch
+d	1	off
+d	2	on
+D	hwApProfLldpAdminStatus
+d	1	txrx
+d	2	rx
+d	3	tx
+D	hwApProfLldpReportEnable
+d	1	disable
+d	2	enable
+D	hwApProfLogRecordLevel
+d	1	emergency
+d	2	alert
+d	3	critical
+d	4	error
+d	5	warning
+d	6	notice
+d	7	info
+d	8	debug
+D	hwApProfMeshRole
+d	1	mp
+d	2	mpp
+D	hwApProfMppActiveReselectionSwitch
+d	1	disable
+d	2	enable
+D	hwApProfPkiCertFileType
+d	1	pem
+d	2	pkcs12
+d	255	invalid
+D	hwApProfPoeAfInrushSwitch
+d	1	disable
+d	2	enable
+D	hwApProfPoeHighInrushSwitch
+d	1	disable
+d	2	enable
+D	hwApProfProtectLinkSwitchMode
+d	1	priority
+d	2	networkstabilization
+D	hwApProfSFTPSwitch
+d	1	disable
+d	2	enable
+D	hwApProfSTelnetSwitch
+d	1	disable
+d	2	enable
+D	hwApProfSpectrumViaACSwitch
+d	1	disable
+d	2	enable
+D	hwApProfStaAccessMode
+d	1	disable
+d	2	blacklist
+d	3	whitelist
+D	hwApProfStaArpNDProxyBeforeAssoc
+d	1	no
+d	2	yes
+D	hwApProfStationConnectivityDetectSwitch
+d	1	disable
+d	2	enable
+D	hwApProfTelnetSwitch
+d	1	disable
+d	2	enable
+D	hwApProfTemporaryManagement
+d	1	disable
+d	2	enable
+D	hwApProfUcSuppressionAutoDetectSwitch
+d	1	disable
+d	2	enable
+D	hwApProfUsbSwitch
+d	1	disable
+d	2	enable
+D	hwApPwdIsExpired
+d	1	notexpired
+d	2	expired
+D	hwApPwdIsOrginal
+d	1	notoriginal
+d	2	original
+D	hwApPwdPolicyAlertOriginal
+d	1	disable
+d	2	enable
+D	hwApPwdPolicyEnable
+d	1	disable
+d	2	enable
+D	hwApSysBCMCSuppressionPktType
+d	1	otherBroadcast
+d	2	arp
+d	3	igmp
+d	4	nd
+d	5	dhcp
+d	6	dhcpv6
+d	7	mdns
+d	8	otherMulticast
+D	hwApSysBCMCSuppressionSwitch
+d	1	disable
+d	2	enable
+D	hwApSystemProfileNPCapwapReassemblySwitch
+d	1	enable
+d	2	disable
+D	hwApSystemProfileNPFastForwardingSwitch
+d	1	enable
+d	2	disable
+D	hwBranchGroupFileLoadOper
+d	1	start
+d	2	cancel
+D	hwBranchGroupFileStatus
+d	1	success
+d	2	exception
+d	3	none
+d	4	loading
+d	5	unload
+D	hwBranchGroupServerCertFileType
+d	1	der
+d	3	pem
+d	4	na
+D	hwBranchGroupServerPSKType
+d	1	pem
+d	2	pkcs12
+d	3	der
+d	4	na
+D	hwConnectionCapabilityEsp
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityIcmp
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpFtp
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpHttp
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpPptpVpn
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpSsh
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpTlsVpn
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityTcpVoip
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityUdpIke2Port4500
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityUdpIke2Port500
+d	1	unknown
+d	2	on
+d	3	off
+D	hwConnectionCapabilityUdpVoip
+d	1	unknown
+d	2	on
+d	3	off
+D	hwDcaChannel5GBandwidth
+d	1	bw20Mhz
+d	2	bw40Mhz
+d	3	bw80Mhz
+D	hwFatApAntennaOutputMode
+d	1	combine
+d	2	split
+D	hwFatApAutoBandwidthSelectSwitch
+d	1	disable
+d	2	enable
+D	hwFatApAutoChannelSelectSwitch
+d	1	disable
+d	2	enable
+D	hwFatApAutoTxPowerSelectSwitch
+d	1	disable
+d	2	enable
+D	hwFatApCalibrateFlexibleRadioSwitch
+d	1	disable
+d	2	enable
+D	hwFatApChannelLoadMode
+d	1	indoor
+d	2	outdoor
+D	hwFatApDcaChannel5GBandwidth
+d	1	ht20
+d	2	ht40
+d	3	ht80
+D	hwFatApRadio0Frequency
+d	1	frequency5G
+d	2	frequency2G
+D	hwFatApRadioBandwidth
+d	1	ht20
+d	2	ht40Plus
+d	255	invalid
+d	3	ht40Minus
+d	4	ht80
+d	5	ht160
+D	hwFatApRadioServiceIdxBandwidth
+d	1	ht20
+d	2	ht40Plus
+d	255	invalid
+d	3	ht40Minus
+d	4	ht80
+d	5	ht160
+D	hwFatApRadioSwitch
+d	1	disable
+d	2	enable
+D	hwFatApRadioWorkMode
+d	1	normal
+d	2	monitor
+d	3	dualband
+d	4	proxyScan
+D	hwFatApReferenceDataAnalysis
+d	1	disable
+d	2	enable
+D	hwFatApStaAccessMode
+d	1	disable
+d	2	blacklist
+d	3	whitelist
+D	hwFatApStaArpNDProxyBeforeAssoc
+d	1	no
+d	2	yes
+D	hwFatApWidsDeviceDetectSwitch
+d	1	disable
+d	2	enable
+D	hwFatApWidsRogueContainSwitch
+d	1	disable
+d	2	enable
+D	hwHighwayDeloyType
+d	1	b2b
+d	2	f2f
+D	hwHighwayDirection
+d	1	positive
+d	2	reverse
+D	hwHighwayMemberStatus
+d	1	notExist
+d	2	abnormal
+d	3	normal
+d	4	notConfig
+d	5	other
+D	hwHighwayMemberType
+d	1	start
+d	2	middle
+d	3	end
+D	hwHighwayRadioType
+d	1	radio2G
+d	2	radio5G
+D	hwHotspot2CarryP2PCrossConnectInfo
+d	1	disable
+d	2	enable
+D	hwHotspot2InternetAccess
+d	1	allowAcess
+d	2	unallowedAcess
+D	hwIDIndexedAPSpAutoBandwidthSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpAutoChannelSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpAutoTxPowerSelectSwitch
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpRadioBandwidth
+d	1	ht20
+d	2	ht40Plus
+d	255	invalid
+d	3	ht40Minus
+d	4	ht80
+d	5	ht160
+D	hwIDIndexedAPSpRadioCalibrateFlexibleRadio
+d	1	disable
+d	255	invalid
+D	hwIDIndexedAPSpRadioFrequency
+d	1	frequency2G
+d	2	frequency5G
+d	255	invalid
+D	hwIDIndexedAPSpRadioSwitch
+d	1	disable
+d	255	invalid
+D	hwIDIndexedAPSpRadioWorkMode
+d	1	normal
+d	2	monitor
+d	255	invalid
+d	3	dualband
+d	4	proxyScan
+D	hwIDIndexedAPSpReferenceDataAnalysis
+d	1	disable
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpSfnRoamBeaconSwitch
+d	1	disable
+d	255	invalid
+D	hwIDIndexedAPSpSfnRoamCtsSwitch
+d	1	disable
+d	255	invalid
+D	hwIDIndexedAPSpSpectrumAnalysisSwitch
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpWPInterfaceType
+d	1	fe
+d	2	ge
+d	3	trunk
+d	4	multige
+d	5	xge
+D	hwIDIndexedAPSpWidsDeviceDetectSwitch
+d	2	enable
+d	255	invalid
+D	hwIDIndexedAPSpWidsRogueContainSwitch
+d	2	enable
+d	255	invalid
+D	hwIoTProfileAntennaStatus
+d	1	external
+d	2	internal
+d	3	invalid
+D	hwIoTProfileType
+d	0	common
+d	1	casEdu
+D	hwIoTSerialFrameFormat
+d	1	fixedLength
+d	2	frameBeginEnd
+D	hwIoTSerialParity
+d	1	none
+d	2	odd
+d	3	even
+d	4	space
+d	5	mark
+D	hwIoTSerialStopbits
+d	1	one
+d	2	two
+D	hwLocationAeroscoutMuSwitch
+d	1	disable
+d	2	enable
+D	hwLocationAeroscoutTagSwitch
+d	1	disable
+d	2	enable
+D	hwLocationAeroscoutViaACSwitch
+d	1	disable
+d	2	enable
+D	hwLocationCollectLocationDataSwitch
+d	1	disable
+d	2	enable
+D	hwLocationEkahauTagEnable
+d	1	disable
+d	2	enable
+D	hwLocationEkahauViaACEnable
+d	1	disable
+d	2	enable
+D	hwLocationPaiboMuEnable
+d	1	disable
+d	2	enable
+D	hwLocationPrivateMuEnable
+d	1	disable
+d	2	enable
+D	hwLocationPrivateProtocol
+d	1	udp
+d	2	https
+d	3	http
+D	hwLocationPrivateViaACEnable
+d	1	disable
+d	2	enable
+D	hwLocationSurFilterCompress
+d	1	compress
+d	2	uncompress
+D	hwLocationSurFilterMuEnable
+d	1	disable
+d	2	enable
+D	hwLocationSurFilterReportProtocol
+d	1	sftp
+d	2	ftp
+D	hwRadio2GProfileAmsduSwitch
+d	1	disable
+d	2	enable
+D	hwRrmAirtimeFairSchduleSwitch
+d	1	disable
+d	2	enable
+D	hwRrmAutoChannelSelectSwitch
+d	1	disable
+d	2	enable
+D	hwRrmAutoTxPowerSelectSwitch
+d	1	disable
+d	2	enable
+D	hwRrmBssColorSwitch
+d	1	disable
+d	2	enable
+D	hwRrmDFSSmartSelectionSwitch
+d	1	disable
+d	2	enable
+D	hwRrmDynamicEdcaSwitch
+d	1	disable
+d	2	enable
+D	hwRrmHighDensityAmcOptimizeSwitch
+d	1	disable
+d	2	enable
+D	hwRrmInterferenceImmuneSwitch
+d	1	disable
+d	2	enable
+D	hwRrmLinkMeasurementSwitch
+d	1	disable
+d	2	enable
+D	hwRrmLoadBalanceMode
+d	1	staNumber
+d	2	channelUtilization
+D	hwRrmLoadBalanceSwitch
+d	1	disable
+d	2	enable
+D	hwRrmMultimediaAirOptimize
+d	1	disable
+d	2	enable
+D	hwRrmSmartRoamAdvancedScan
+d	1	disable
+d	2	enable
+D	hwRrmSmartRoamCheckType
+d	1	checkSnr
+d	2	checkRate
+d	3	checkAll
+D	hwRrmSmartRoamQuickKickoffCheckType
+d	1	checkSnr
+d	2	checkRate
+d	3	checkAll
+D	hwRrmSmartRoamQuickKickoffSwitch
+d	1	disable
+d	2	enable
+D	hwRrmSmartRoamSwitch
+d	1	disable
+d	2	enable
+D	hwRrmSpatialReuseSwitch
+d	1	disable
+d	2	enable
+D	hwRrmTpcRequestSwitch
+d	1	disable
+d	2	enable
+D	hwRrmUacLimitClientSnrSwitch
+d	1	disable
+d	2	enable
+D	hwRrmUacPolicySwitch
+d	1	disable
+d	2	enable
+D	hwRrmUacPolicyType
+d	1	users
+d	2	channelUtilization
+d	255	unknown
+D	hwRrmUacReachThresholdHideSsidSwitch
+d	1	advertiseSSID
+d	2	hideSSID
+d	3	replaceBasedOnPriority
+D	hwSACProfUserStat
+d	1	disable
+d	2	enable
+D	hwSACProfVapStat
+d	1	disable
+d	2	enable
+D	hwSACProfileActProtocolType
+d	0	unknown
+d	1	application
+d	2	applicationGroup
+D	hwSACProfileActionType
+d	0	unknown
+d	1	deny
+d	2	car
+d	3	remarkDscp
+d	4	remark8021p
+D	hwSecurityPolicy
+d	1	wapiCert
+d	10	wpaWpa2Dot1x
+d	11	wepNoauth
+d	12	wepDynamic
+d	13	wpaPpsk
+d	14	wpa2Ppsk
+d	15	wpaWpa2Ppsk
+d	16	wpa3Sae
+d	17	wpa2Wpa3PskSae
+d	18	wpa3Dot1x
+d	2	wapiPsk
+d	3	wpaDot1x
+d	4	wpaPsk
+d	5	wpa2Dot1x
+d	6	wpa2Psk
+d	7	wepShareKey
+d	8	open
+d	9	wpaWpa2Psk
+D	hwSecurityWapiMskUpdateMethod
+d	1	disabled
+d	2	timeBased
+d	3	packetBased
+d	4	timepacketBased
+D	hwSecurityWapiPskMode
+d	1	pskPassphase
+d	2	pskHex
+D	hwSecurityWapiUskUpdateMethod
+d	1	disabled
+d	2	timeBased
+d	3	packetBased
+d	4	timepacketBased
+D	hwSecurityWpaEncrypt
+d	0	unknown
+d	1	wpaAes
+d	2	wpaTkip
+d	3	wpaAesTkip
+d	4	wpaTkipWpa2Aes
+d	5	wpaGcmp256
+D	hwSecurityWpaPskMode
+d	1	pskPassphase
+d	2	pskHex
+D	hwSecurityWpaPtkUpdateSwitch
+d	1	disable
+d	2	enable
+D	hwSoftgreKeepaliveFlag
+d	1	disable
+d	2	enable
+D	hwSsidActiveDullClient
+d	1	disable
+d	2	enable
+D	hwSsidAdvertiseApNameSwitch
+d	1	disable
+d	2	enable
+D	hwSsidBeacon2gRate
+d	1	one
+d	11	eleven
+d	12	twelve
+d	18	eighteen
+d	2	two
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	5	five
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwSsidBeacon5gRate
+d	12	twelve
+d	18	eighteen
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwSsidBeamformingSwitch
+d	1	disable
+d	2	enable
+D	hwSsidDenyBroadcastProbe
+d	1	disable
+d	2	enable
+D	hwSsidHide
+d	1	disable
+d	2	enable
+D	hwSsidHideWhileReachMaxSta
+d	1	advertiseSSID
+d	2	hideSSID
+d	3	replaceBasedOnPriority
+D	hwSsidInterAcRoamSwitch
+d	1	enable
+d	2	disable
+D	hwSsidLegacyStaSwitch
+d	1	disable
+d	2	enable
+d	3	onlyDot11bDisable
+D	hwSsidMuMIMOOptimizeSwitch
+d	1	disable
+d	2	enable
+D	hwSsidMuMIMOSwitch
+d	1	disable
+d	2	enable
+D	hwSsidProfile80211rEnable
+d	1	disable
+d	2	enable
+D	hwSsidProfile80211rMode
+d	0	unknown
+d	1	overtheair
+d	2	overtheds
+D	hwSsidProfile80211rPrivateSwitch
+d	1	disable
+d	2	enable
+D	hwSsidProfileOfdmaDownlinkSwitch
+d	1	disable
+d	2	enable
+D	hwSsidProfileOfdmaUplinkSwitch
+d	1	disable
+d	2	enable
+D	hwSsidProfilePartialMumimoDownlinkSwitch
+d	1	disable
+d	2	enable
+D	hwSsidQbssLoadSwitch
+d	1	disable
+d	2	enable
+D	hwSsidServiceGuarantee
+d	1	performanceFirst
+d	2	reliabilityFirst
+D	hwSsidSingleTxchainSwitch
+d	1	disable
+d	2	enable
+D	hwSsidTwtSwitch
+d	1	disable
+d	2	enable
+D	hwSsidUapsd
+d	1	disable
+d	2	enable
+D	hwTrafficProfileTrafficFilterDirection
+d	1	inbound
+d	2	outbound
+D	hwTrafficProfileTrafficFilterTpye
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+d	4	ipv4L2
+D	hwTrafficProfileTrafficRemarkDirection
+d	1	inbound
+d	2	outbound
+D	hwTrafficProfileTrafficRemarkIPType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+d	4	ipv4L2
+D	hwTrafficProfileTrafficRemarkType
+d	1	dscp
+d	3	dot11e
+D	hwUCCProfLyncFileTransfer8021p
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncFileTransferDscp
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncShare8021p
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncShareDscp
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncVideo8021p
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncVideoDscp
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncVoice8021p
+d	1	disable
+d	2	enable
+D	hwUCCProfLyncVoiceDscp
+d	1	disable
+d	2	enable
+D	hwVAPProfileAntiAttackBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVAPProfileAntiAttackPacketType
+d	1	otherBroadcast
+d	2	arp
+d	3	igmp
+d	4	nd
+d	5	dhcp
+d	6	dhcpv6
+d	7	mdns
+d	8	otherMulticast
+D	hwVAPProfileAntiAttackSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackARPFloodBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackARPFloodSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackBroadcastFloodBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackBroadcastFloodSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackDefFloodBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackDefFloodProtocolType
+d	0	unknown
+d	1	l2
+d	2	ipv4
+d	3	ipv6
+d	4	tcp
+d	5	udp
+D	hwVapAntiAttackIGMPFloodBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackIGMPFloodSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackNDFloodBlacklistSwitch
+d	1	disable
+d	2	enable
+D	hwVapAntiAttackNDFloodSwitch
+d	1	disable
+d	2	enable
+D	hwVapArpBindCheck
+d	1	disable
+d	2	enable
+D	hwVapAutonavigationRoamOptimizeSwitch
+d	1	disable
+d	2	enable
+D	hwVapBackUpMode
+d	1	manual
+d	2	auto
+d	3	invalid
+D	hwVapBackUpState
+d	1	off
+d	2	on
+d	3	invalid
+D	hwVapBandSteerSwitch
+d	1	disable
+d	2	enable
+D	hwVapDhcpTrustPort
+d	1	disable
+d	2	enable
+D	hwVapForwardMode
+d	1	unknown
+d	2	directForward
+d	3	tunnel
+d	4	softgre
+D	hwVapHighwayEnable
+d	1	disable
+d	2	enable
+D	hwVapIpBindCheck
+d	1	disable
+d	2	enable
+D	hwVapKeepServiceSwitch
+d	1	enable
+d	2	disable
+d	3	allowaccess
+d	4	allowAccessAlsoNoauth
+D	hwVapLearnIpv4Address
+d	1	disable
+d	2	enable
+D	hwVapLearnIpv4AddressIpconflictuncheck
+d	1	disable
+d	2	enable
+D	hwVapLearnIpv4AddressStrict
+d	1	disable
+d	2	enable
+d	3	enableBlacklist
+D	hwVapLearnIpv6Address
+d	1	disable
+d	2	enable
+D	hwVapLearnIpv6AddressIpconflictuncheck
+d	1	disable
+d	2	enable
+D	hwVapLearnIpv6AddressStrict
+d	1	disable
+d	2	enable
+d	3	enableBlacklist
+D	hwVapMdnsPolicyLocalACSwitch
+d	1	disable
+d	2	enable
+D	hwVapNdTrustPort
+d	1	disable
+d	2	enable
+D	hwVapOptinon82CidMacFormat
+d	0	default
+d	1	normal
+d	2	compact
+d	3	hex
+D	hwVapOptinon82InsertCidFormat
+d	1	apMac
+d	2	apMacSsid
+d	3	userDefined
+d	4	apName
+d	5	apNameSsid
+d	6	apLocation
+d	7	apLocationSsid
+D	hwVapOptinon82InsertRidFormat
+d	1	apMac
+d	2	apMacSsid
+d	3	userDefined
+d	4	apName
+d	5	apNameSsid
+d	6	apLocation
+d	7	apLocationSsid
+D	hwVapOptinon82InsertSwitch
+d	1	disable
+d	2	enable
+D	hwVapOptinon82RidMacFormat
+d	0	default
+d	1	normal
+d	2	compact
+d	3	hex
+D	hwVapProfileMdnsSnooping
+d	1	disable
+d	2	enable
+D	hwVapProfileMuBaTriggerMode
+d	1	basictrigger
+d	2	mubar
+D	hwVapRadiusState
+d	1	up
+d	2	down
+d	3	invalid
+D	hwVapRoamHomeAgent
+d	1	ap
+d	2	ac
+D	hwVapRoamLayer3Switch
+d	1	disable
+d	2	enable
+D	hwVapServiceExpAnalysisSwitch
+d	1	disable
+d	2	enable
+D	hwVapServiceSwitch
+d	1	disable
+d	2	enable
+D	hwVapSfnRoamSwitch
+d	1	disable
+d	2	enable
+D	hwVapStaAccessMode
+d	1	disable
+d	2	blacklist
+d	3	whitelist
+D	hwVapStaNetworkDetectSwitch
+d	1	disable
+d	2	enable
+D	hwVapTemporaryManagementSwitch
+d	1	disable
+d	2	enable
+D	hwVapType
+d	1	service
+d	2	managementAp
+d	3	managementAc
+d	4	serviceBackupApOffline
+d	5	radiusdownBackup
+d	6	serviceNaviAc
+d	7	managementLeaderAp
+D	hwVlanPoolAssignMethod
+d	1	hash
+d	2	even
+D	hwWdsDhcpTrustPort
+d	1	disable
+d	2	enable
+D	hwWdsMode
+d	1	middle
+d	2	root
+d	3	leaf
+D	hwWdsMuMIMOSwitch
+d	1	disable
+d	2	enable
+D	hwWdsNdTrustPort
+d	1	disable
+d	2	enable
+D	hwWdsProfileBeacon2gRate
+d	1	one
+d	11	eleven
+d	12	twelve
+d	18	eighteen
+d	2	two
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	5	five
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwWdsProfileBeacon5gRate
+d	12	twelve
+d	18	eighteen
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwWdsProfilePriorityMapTrustMode
+d	1	trustDSCP
+d	2	trust8021P
+D	hwWidsDynamicBlackListSwitch
+d	1	disable
+d	2	enable
+D	hwWiredPortProfileTrafficFilterDirection
+d	1	inbound
+d	2	outbound
+D	hwWiredPortProfileTrafficFilterType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+d	4	ipv4L2
+D	hwWiredPortProfileTrafficRemarkDirection
+d	1	inbound
+d	2	outbound
+D	hwWiredPortProfileTrafficRemarkIPType
+d	1	ipv4
+d	2	ipv6
+d	3	l2
+d	4	ipv4L2
+D	hwWiredPortProfileTrafficRemarkType
+d	1	dscp
+d	2	dot1p
+D	hwWlanAPProvisionAPMode
+d	1	fat
+d	2	cloud
+D	hwWlanAPProvisionAddressMode
+d	1	static
+d	2	dhcp
+d	3	slaac
+D	hwWlanAcState
+d	1	normal
+d	2	fault
+D	hwWlanApAuthMode
+d	1	macAuth
+d	2	snAuth
+d	3	noAuth
+D	hwWlanBLEBroadcasterEnable
+d	1	disable
+d	2	enable
+D	hwWlanBLEReportEnable
+d	1	disable
+d	2	enable
+D	hwWlanBLEReportMode
+d	1	periodic
+d	2	immediate
+D	hwWlanBLEReportServerViaACEnable
+d	1	disable
+d	2	enable
+D	hwWlanBLESnifferEnable
+d	1	disable
+d	2	enable
+D	hwWlanBLESnifferMode
+d	1	disable
+d	2	ibeacon
+d	3	tag
+d	4	transparent
+D	hwWlanCfgHsbServiceType
+d	1	disable
+d	2	hsbGroup
+d	3	hsbService
+D	hwWlanClusterACRole
+d	1	master
+d	2	slave
+d	3	backup
+D	hwWlanClusterACStatus
+d	1	down
+d	2	up
+d	3	pskmismatch
+d	4	vermismatch
+d	5	cfgmismatch
+d	6	devmismatch
+d	7	initial
+D	hwWlanClusterRedundancyTrackVRRPType
+d	1	vrrpv4
+d	2	vrrpv6
+d	3	invalid
+D	hwWlanClusterSynConfigScheduleEnable
+d	1	disable
+d	2	enable
+D	hwWlanClusterSynConfigurationOper
+d	1	synConfig
+D	hwWlanConnectMasterControllerSwitch
+d	1	disconnect
+d	2	connect
+D	hwWlanGlobalAntiInterferencePerPacketTpcSwitch
+d	1	disable
+d	2	enable
+D	hwWlanGlobalAntiInterferenceSwitch
+d	1	disable
+d	2	enable
+D	hwWlanGlobalApLldpSwitch
+d	1	disable
+d	2	enable
+D	hwWlanGlobalIpv6Enable
+d	1	disable
+d	2	enable
+D	hwWlanGlobalRogueDeviceLogSwitch
+d	1	disable
+d	2	enable
+D	hwWlanIDIndexedSpApAddressMode
+d	1	static
+d	2	dhcp
+d	3	slaac
+D	hwWlanIotOperateType
+d	1	reboot
+d	2	resetfactoryconfiguration
+d	3	switchfirmware
+d	4	resetnetworkconfiguration
+D	hwWlanLBMode
+d	1	staNumber
+d	2	channelUtilization
+D	hwWlanLicenseCentralizedRole
+d	1	server
+d	2	client
+D	hwWlanLicenseCentralizedSwitch
+d	1	disable
+d	2	enable
+D	hwWlanLicenseClientRole
+d	1	server
+d	2	serverBackup
+d	3	client
+D	hwWlanLicenseClientState
+d	1	fault
+d	2	normal
+D	hwWlanMasterControllerSwitch
+d	1	disable
+d	2	enable
+D	hwWlanMeshDhcpTrustPort
+d	1	disable
+d	2	enable
+D	hwWlanMeshFwaEdcaMode
+d	1	auto
+d	2	manual
+D	hwWlanMeshFwaSwitch
+d	1	disable
+d	2	enable
+D	hwWlanMeshHOLocationBasedAlgorithmEnable
+d	1	disable
+d	2	enable
+D	hwWlanMeshHOMovingDirection
+d	1	forward
+d	2	backward
+d	3	undetermined
+D	hwWlanMeshNdTrustPort
+d	1	disable
+d	2	enable
+D	hwWlanMeshProfileBeacon2gRate
+d	1	one
+d	11	eleven
+d	12	twelve
+d	18	eighteen
+d	2	two
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	5	five
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwWlanMeshProfileBeacon5gRate
+d	12	twelve
+d	18	eighteen
+d	24	twentyfour
+d	36	thirtysix
+d	48	fortyeight
+d	54	fiftyfour
+d	6	six
+d	9	nine
+D	hwWlanMeshProfileClientModeSwitch
+d	1	disable
+d	2	enable
+D	hwWlanMeshProfilePriorityMapTrustMode
+d	1	trustDSCP
+d	2	trust8021P
+D	hwWlanMobilityClientIPv4State
+d	1	fault
+d	2	normal
+d	3	vmiss
+D	hwWlanMobilityClientIPv6State
+d	1	fault
+d	2	normal
+d	3	vmiss
+D	hwWlanMobilityMemberIPv4State
+d	1	fault
+d	2	normal
+d	3	vmiss
+d	4	invalid
+D	hwWlanMobilityMemberIPv6State
+d	1	fault
+d	2	normal
+d	3	vmiss
+d	4	invalid
+D	hwWlanMobilityServerState
+d	1	fault
+d	2	vmiss
+d	3	normal
+D	hwWlanMobilityServerSwitch
+d	1	disable
+d	2	enable
+D	hwWlanNaviACRemoteEnable
+d	1	disable
+d	2	enable
+D	hwWlanNaviLocalACState
+d	1	fault
+d	2	vmiss
+d	3	normal
+D	hwWlanNaviRemoteACState
+d	1	fault
+d	2	vmiss
+d	3	normal
+D	hwWlanPPSKPskMode
+d	1	passPhrase
+d	2	hex
+D	hwWlanProtectRestoreSwitch
+d	1	enable
+d	2	disable
+D	hwWlanProtectSwitch
+d	1	enable
+d	2	disable
+D	hwWlanRadioCalibrateFlexRadioManualRecognize
+d	1	enable
+D	hwWlanRadioCalibrateFlexibleRadio
+d	1	disable
+d	2	autoSwitch
+d	3	autoOff
+D	hwWlanRadioCalibrateFlexibleRadioProcess
+d	1	identifying
+d	2	nonidentifying
+D	hwWlanRadioCalibrateMode
+d	1	auto
+d	2	manual
+d	3	schedule
+D	hwWlanRadioCalibrateReferenceDataAnalysis
+d	1	disable
+d	2	enable
+D	hwWlanRadioCalibrateSensitivity
+d	1	medium
+d	2	high
+d	3	low
+d	4	insensitivity
+d	5	custom
+D	hwWlanReportStaAssocInfo
+d	1	disable
+d	2	enable
+D	hwWlanReportStaInfo
+d	1	disable
+d	2	enable
+D	hwWlanStaDelayOffLineNewStaOnlineSwitch
+d	1	disable
+d	2	enable
+D	hwWlanStaDelayOffLineSwitch
+d	1	disable
+d	2	enable
+D	hwWlanStationIpv6Enable
+d	1	disable
+d	2	enable
+D	hwWlanWideBandEnable
+d	1	disable
+d	2	enable

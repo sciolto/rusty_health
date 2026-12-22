@@ -1,0 +1,20 @@
+M	ARUBAWIRED-TEMPSENSOR-MIB
+I	1.3.6.1.4.1.47196.4.1.1.3.11.3
+K
+O	arubaWiredTempSensor	1.3.6.1.4.1.47196.4.1.1.3.11.3
+O	arubaWiredTempSensorCompliances	1.3.6.1.4.1.47196.4.1.1.3.11.3.99.1
+O	arubaWiredTempSensorConformance	1.3.6.1.4.1.47196.4.1.1.3.11.3.99
+O	arubaWiredTempSensorEntry	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1
+O	arubaWiredTempSensorGroupIndex	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.1
+O	arubaWiredTempSensorGroups	1.3.6.1.4.1.47196.4.1.1.3.11.3.99.2
+O	arubaWiredTempSensorIndex	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.4
+O	arubaWiredTempSensorMaxTemp	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.9
+O	arubaWiredTempSensorMinTemp	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.8
+O	arubaWiredTempSensorName	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.5
+O	arubaWiredTempSensorNotifications	1.3.6.1.4.1.47196.4.1.1.3.11.3.0
+O	arubaWiredTempSensorSlotIndex	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.3
+O	arubaWiredTempSensorSlotTypeIndex	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.2
+O	arubaWiredTempSensorState	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.6
+O	arubaWiredTempSensorTable	1.3.6.1.4.1.47196.4.1.1.3.11.3.1
+O	arubaWiredTempSensorTemperature	1.3.6.1.4.1.47196.4.1.1.3.11.3.1.1.7
+X
