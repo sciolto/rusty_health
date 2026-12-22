@@ -51,7 +51,8 @@ ported for this type of device".
   for Juniper devices by the original. It then checks nothing and always says OK.
   Here they are generic devices: uptime and interfaces work, other modes are
   UNKNOWN.
-* `-V` prints an additional line with the version of the port.
+* `-V` prints an additional line with the version and git commit of the port. A +
+  after the commit means that the source had uncommitted changes.
 * `--mode walk` with both `--hostname` and `--snmpwalk` prints a command with
   working credentials.
 * Not supported: `my-*` modes and other extensions written in Perl, executable

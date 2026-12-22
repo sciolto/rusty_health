@@ -101,7 +101,7 @@ fn main() {
     let o = match Opts::parse(&args) {
         Outcome::Run(o) => o,
         Outcome::Help => quit(&help(), 0),
-        Outcome::Version => quit(&format!("{}Rust port {}\n", version(), env!("CARGO_PKG_VERSION")), 0),
+        Outcome::Version => quit(&format!("{}Rust port {}{}\n", version(), env!("CARGO_PKG_VERSION"), env!("GIT_COMMIT")), 0),
         Outcome::Usage => quit(
             &format!(
                 "Usage: {NAME} [ -v|--verbose ] [ -t <timeout> ] --mode <what-to-do> --hostname <network-component> --community <snmp-community>  ...]\n"

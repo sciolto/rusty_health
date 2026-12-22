@@ -2,10 +2,30 @@
 //! that a plugin run only has to unpack the few MIBs it really needs.
 use flate2::{write::DeflateEncoder, Compression};
 use std::io::Write;
-use std::{env, fs, path::Path};
+use std::{env, fs, path::Path, process::Command};
+
+/// The git commit for -V, with a + if there are uncommitted changes.
+fn commit() -> Option<String> {
+    let git = |args: &[&str]| {
+        let o = Command::new("git").args(args).output().ok().filter(|o| o.status.success())?;
+        Some(String::from_utf8_lossy(&o.stdout).trim().to_string())
+    };
+    // not the commit of another repository around an unpacked archive
+    if !Path::new(".git").exists() {
+        return None;
+    }
+    let id = git(&["rev-parse", "--short=7", "HEAD"])?;
+    let changed = git(&["status", "--porcelain", "--untracked-files=no"])?;
+    Some(if changed.is_empty() { id } else { id + "+" })
+}
 
 fn main() {
-    println!("cargo:rerun-if-changed=data/mibs");
+    for f in ["build.rs", "Cargo.toml", "Cargo.lock", "src", "data", ".git/logs/HEAD"] {
+        if Path::new(f).exists() {
+            println!("cargo:rerun-if-changed={f}");
+        }
+    }
+    println!("cargo:rustc-env=GIT_COMMIT={}", commit().map_or(String::new(), |c| format!(" ({c})")));
     let out = env::var("OUT_DIR").unwrap();
     let mut files: Vec<_> = fs::read_dir("data/mibs").unwrap().map(|e| e.unwrap().path()).collect();
     files.sort();
