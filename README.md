@@ -23,6 +23,7 @@ not need Perl or any modules. It follows version 12.18 (commit 3325035).
 
 * [INSTRUCTIONS.md](INSTRUCTIONS.md): build, use, compare with Perl, test
 * [PLAN.md](PLAN.md): what is done, what is next
+* [SECURITY.md](SECURITY.md): report a vulnerability, what not to post, safe use
 
 ## Quick start
 
